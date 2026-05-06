@@ -1,0 +1,79 @@
+1. Найден баг (test1)
+monitor не может засечь транзакуиб изза бага в DUT, тк изза лишнего регистра сигнал data_out_en проходит слишком поздно.
+
+else if(data_in_en)
+        begin
+             data_out    <= scr_data_out;
+             data_out_en <= data_in_en_reg;
+        end
+
+               Заменен на:
+
+else if(data_in_en)
+        begin
+             data_out    <= scr_data_out;
+             data_out_en <= data_in_en;
+        end
+
+
+2. Найден баг (test2)
+Алгоритм нахождения результата не соответствует спецификации
+
+ assign next_scr_reg[5] = scr_reg[4] ^ scr_reg[3];
+
+               Заменен на:
+
+ assign next_scr_reg[5] = scr_reg[4];
+
+
+
+ assign scr_data_out[0] = data_in[0] || scr_seq[0];
+
+               Заменен на:
+
+ assign scr_data_out[0] = data_in[0] ^ scr_seq[0];
+
+3. Найден баг (test3)
+Неправильно описан случай, когда приходяят data_in и init_val одновременно
+
+ scr_reg     <= init_val;
+
+               Заменен на:
+
+scr_reg     <= (data_in_en) ? ((init_val << 1) | (init_val[5] ^ init_val[6])) : (init_val);
+
+
+
+ assign scr_seq = (scr_en) ? next_scr_reg : '0;
+
+ assign scr_data_out[0] = data_in[0] ^ scr_seq[0];
+
+               Заменены на:
+
+ always_comb begin
+        if (scr_en) begin
+            if (init_val_en) begin
+                scr_data_out = data_in ^ init_val[0];
+            end else begin
+                scr_data_out = data_in ^ scr_reg[0];
+            end
+        end else begin
+            scr_data_out = data_in;
+        end
+    end
+
+
+4. Тест прошел успешно (test4)
+
+
+5. Сбор кодового и функционального покрытия (coverage_report)
+
+Достигнуто функциональное и кодовое покрытие 100%. Верификация окончена
+
+
+
+
+
+
+
+

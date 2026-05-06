@@ -1,0 +1,26 @@
+var g_data = {
+g741:[{dummy:0},
+{name:'cg',f:1,type:1,id:746,tb:'24',h:'24',m:'0',hp:'100.00%',cov:['100.00%','G'],g:'100.00%',gp:['100.00%','G'],opts:[[],['merge_instance','auto(true)']],lnk:'__HDL_srcfile_5.htm#7',parent:'741'}],
+c746:{name:'cg',type:1,pHash:'741',pPath:'/fulladder_pkg/coverage_collector',totals:[12,12,'100.00%','G',12,12,'100.00%','G'],cvp:[{dummy:0},
+{name:'cp_A_i',f:1,type:4,id:747,tb:'2',h:'2',m:'0',hp:'100.00%',cov:['100.00%','G'],g:'100.00%',gp:['100.00%','G'],hasb:1,lnk:'__HDL_srcfile_5.htm#8',parent:'746'},
+{name:'cp_B_i',f:1,type:4,id:748,tb:'2',h:'2',m:'0',hp:'100.00%',cov:['100.00%','G'],g:'100.00%',gp:['100.00%','G'],hasb:1,lnk:'__HDL_srcfile_5.htm#12',parent:'746'},
+{name:'cp_Cin_i',f:1,type:4,id:749,tb:'2',h:'2',m:'0',hp:'100.00%',cov:['100.00%','G'],g:'100.00%',gp:['100.00%','G'],hasb:1,lnk:'__HDL_srcfile_5.htm#16',parent:'746'},
+{name:'cp_S_o',f:1,type:4,id:750,tb:'2',h:'2',m:'0',hp:'100.00%',cov:['100.00%','G'],g:'100.00%',gp:['100.00%','G'],hasb:1,lnk:'__HDL_srcfile_5.htm#20',parent:'746'},
+{name:'cp_Cout_o',f:1,type:4,id:751,tb:'2',h:'2',m:'0',hp:'100.00%',cov:['100.00%','G'],g:'100.00%',gp:['100.00%','G'],hasb:1,lnk:'__HDL_srcfile_5.htm#24',parent:'746'},
+{name:'cp_areset_i',f:1,type:4,id:752,tb:'2',h:'2',m:'0',hp:'100.00%',cov:['100.00%','G'],g:'100.00%',gp:['100.00%','G'],hasb:1,lnk:'__HDL_srcfile_5.htm#28',parent:'746'}],crx:[{dummy:0},
+{name:'input_cross',f:1,type:5,id:753,tb:'8',h:'8',m:'0',hp:'100.00%',cov:['100.00%','G'],g:'100.00%',gp:['100.00%','G'],hasb:1,lnk:'__HDL_srcfile_5.htm#32',parent:'746',cross:['cp_A_i','cp_B_i','cp_Cin_i']},
+{name:'output_cross',f:1,type:5,id:754,tb:'4',h:'4',m:'0',hp:'100.00%',cov:['100.00%','G'],g:'100.00%',gp:['100.00%','G'],hasb:1,lnk:'__HDL_srcfile_5.htm#33',parent:'746',cross:['cp_S_o','cp_Cout_o']}]},
+g900:[{dummy:0},
+{name:'cg',f:1,type:1,id:905,tb:'24',h:'24',m:'0',hp:'100.00%',cov:['100.00%','G'],g:'100.00%',gp:['100.00%','G'],opts:[[],['merge_instance','true']],lnk:'__HDL_srcfile_5.htm#7',parent:'900'}],
+c905:{name:'cg',type:1,pHash:'900',pPath:'work.fulladder_pkg::coverage_collector',totals:[12,12,'100.00%','G',12,12,'100.00%','G'],cvp:[{dummy:0},
+{name:'cp_A_i',f:1,type:4,id:906,tb:'2',h:'2',m:'0',hp:'100.00%',cov:['100.00%','G'],g:'100.00%',gp:['100.00%','G'],hasb:1,lnk:'__HDL_srcfile_5.htm#8',parent:'905'},
+{name:'cp_B_i',f:1,type:4,id:907,tb:'2',h:'2',m:'0',hp:'100.00%',cov:['100.00%','G'],g:'100.00%',gp:['100.00%','G'],hasb:1,lnk:'__HDL_srcfile_5.htm#12',parent:'905'},
+{name:'cp_Cin_i',f:1,type:4,id:908,tb:'2',h:'2',m:'0',hp:'100.00%',cov:['100.00%','G'],g:'100.00%',gp:['100.00%','G'],hasb:1,lnk:'__HDL_srcfile_5.htm#16',parent:'905'},
+{name:'cp_S_o',f:1,type:4,id:909,tb:'2',h:'2',m:'0',hp:'100.00%',cov:['100.00%','G'],g:'100.00%',gp:['100.00%','G'],hasb:1,lnk:'__HDL_srcfile_5.htm#20',parent:'905'},
+{name:'cp_Cout_o',f:1,type:4,id:910,tb:'2',h:'2',m:'0',hp:'100.00%',cov:['100.00%','G'],g:'100.00%',gp:['100.00%','G'],hasb:1,lnk:'__HDL_srcfile_5.htm#24',parent:'905'},
+{name:'cp_areset_i',f:1,type:4,id:911,tb:'2',h:'2',m:'0',hp:'100.00%',cov:['100.00%','G'],g:'100.00%',gp:['100.00%','G'],hasb:1,lnk:'__HDL_srcfile_5.htm#28',parent:'905'}],crx:[{dummy:0},
+{name:'input_cross',f:1,type:5,id:912,tb:'8',h:'8',m:'0',hp:'100.00%',cov:['100.00%','G'],g:'100.00%',gp:['100.00%','G'],hasb:1,lnk:'__HDL_srcfile_5.htm#32',parent:'905',cross:['cp_A_i','cp_B_i','cp_Cin_i']},
+{name:'output_cross',f:1,type:5,id:913,tb:'4',h:'4',m:'0',hp:'100.00%',cov:['100.00%','G'],g:'100.00%',gp:['100.00%','G'],hasb:1,lnk:'__HDL_srcfile_5.htm#33',parent:'905',cross:['cp_S_o','cp_Cout_o']}]},
+dummyEnd:0
+};
+processCovergroupsData(g_data);

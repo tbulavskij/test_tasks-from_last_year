@@ -1,0 +1,43 @@
+
+<html>
+<head>
+  <meta http-equiv="Content-Type" content="text/html;charset=utf-8"/>
+  <title>Questa Coverage Report</title>
+  <link rel="StyleSheet" media="screen" href="../css/hdl2html.css"/>
+</head>
+<body id="hdl2html">
+  <tt>
+<pre>
+<a name="1"><q-n>     1  </q-n></a><q-w>class</q-w> item <q-w>extends</q-w> uvm_sequence_item;
+<a name="2"><q-n>     2  </q-n></a>  `uvm_object_utils(item)
+<a name="3"><q-n>     3  </q-n></a>
+<a name="4"><q-n>     4  </q-n></a>  <q-w>rand</q-w> <q-w>logic</q-w>  A_i;
+<a name="5"><q-n>     5  </q-n></a>  <q-w>rand</q-w> <q-w>logic</q-w>  B_i;
+<a name="6"><q-n>     6  </q-n></a>  <q-w>rand</q-w> <q-w>logic</q-w>  Cin_i;
+<a name="7"><q-n>     7  </q-n></a>  <q-w>logic</q-w>  S_o;
+<a name="8"><q-n>     8  </q-n></a>  <q-w>logic</q-w>  Cout_o; 
+<a name="9"><q-n>     9  </q-n></a>  <q-w>rand</q-w> <q-w>logic</q-w> areset_i; 
+<a name="10"><q-n>     10  </q-n></a>  <q-w>rand</q-w> <q-w>logic</q-w> areset_i_delay;
+<a name="11"><q-n>     11  </q-n></a>  <q-w>rand</q-w> <q-w>logic</q-w> areset_i_duration;
+<a name="12"><q-n>     12  </q-n></a>
+<a name="13"><q-n>     13  </q-n></a>  <q-w>function</q-w> <q-w>new</q-w>(<q-w>string</q-w> name = <q-l>"item"</q-l>);
+<a name="14"><q-n>     14  </q-n></a>    <q-w>super</q-w>.<q-w>new</q-w>(name);
+<a name="15"><q-n>     15  </q-n></a>  <q-w>endfunction</q-w>
+<a name="16"><q-n>     16  </q-n></a>
+<a name="17"><q-n>     17  </q-n></a>  <q-w>virtual</q-w> <q-w>function</q-w> <q-w>string</q-w> convert2string();
+<a name="18"><q-n>     18  </q-n></a>    <q-w>return</q-w> $sformatf(<q-l>"A_i = %0d, B_i = %0d, Cin_i= %0d, S_o = %0d, Cout_o = %0d, areset_i = %0d"</q-l>, A_i, B_i, Cin_i, S_o, Cout_o, areset_i);
+<a name="19"><q-n>     19  </q-n></a>  <q-w>endfunction</q-w>
+<a name="20"><q-n>     20  </q-n></a>
+<a name="21"><q-n>     21  </q-n></a>  <q-w>constraint</q-w> item_c{
+<a name="22"><q-n>     22  </q-n></a>    areset_i_delay <q-w>inside</q-w> {[0 : 100]};
+<a name="23"><q-n>     23  </q-n></a>    areset_i_duration <q-w>inside</q-w> {[0 : 100]};
+<a name="24"><q-n>     24  </q-n></a>    areset_i <q-w>dist</q-w> {0:= 40, 1:=60};
+<a name="25"><q-n>     25  </q-n></a>    Cin_i <q-w>dist</q-w> {0:=30, 1:=70};
+<a name="26"><q-n>     26  </q-n></a>  }
+<a name="27"><q-n>     27  </q-n></a><q-w>endclass</q-w>
+</pre>
+</tt>
+
+  
+</body>
+</html>

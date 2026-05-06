@@ -1,0 +1,306 @@
+var g_data = {
+b6:[{dummy:0},
+{anchor:'cvg19',items:[{z:'        if( ~areset_i ) begin\r',hf:'__HDL_srcfile_3.htm',f:'DUT/fulladder_sync.sv',l:'14',c:'G',p:'100.00'}
+,{cr:'c',t:'I',z:'        if( ~areset_i ) begin\r',hf:'__HDL_srcfile_3.htm',f:'DUT/fulladder_sync.sv',l:'14',h:'217',c:'g'}
+,{cr:'c',t:'E',z:'        else begin\r',hf:'__HDL_srcfile_3.htm',f:'DUT/fulladder_sync.sv',l:'17',h:'1095',c:'g'}
+]}],
+b18:[{dummy:0},
+{anchor:'cvg19',items:[{z:'        if( ~areset_i ) begin\r',hf:'__HDL_srcfile_3.htm',f:'DUT/fulladder_sync.sv',l:'14',c:'G',p:'100.00'}
+,{cr:'c',t:'I',z:'        if( ~areset_i ) begin\r',hf:'__HDL_srcfile_3.htm',f:'DUT/fulladder_sync.sv',l:'14',h:'217',c:'g'}
+,{cr:'c',t:'E',z:'        else begin\r',hf:'__HDL_srcfile_3.htm',f:'DUT/fulladder_sync.sv',l:'17',h:'1095',c:'g'}
+]}],
+b728:[{dummy:0},
+{anchor:'cvg729',items:[{z:'  `uvm_object_utils(item)',hf:'__HDL_srcfile_4.htm',f:'UVM_tb/item.sv',l:'2',c:'R',p:'0.00'}
+,{cr:'m',t:'I',z:'  `uvm_object_utils(item)',hf:'__HDL_srcfile_4.htm',f:'UVM_tb/item.sv',l:'2',h:'0',c:'r'}
+,{cr:'m',t:'A',z:'  `uvm_object_utils(item)',hf:'__HDL_srcfile_4.htm',f:'UVM_tb/item.sv',l:'2',h:'0',c:'r'}
+]}],
+b733:[{dummy:0},
+{anchor:'cvg734',items:[{z:'  `uvm_object_utils(item)',hf:'__HDL_srcfile_4.htm',f:'UVM_tb/item.sv',l:'2',c:'R',p:'0.00'}
+,{cr:'m',t:'I',z:'  `uvm_object_utils(item)',hf:'__HDL_srcfile_4.htm',f:'UVM_tb/item.sv',l:'2',h:'0',c:'r'}
+,{cr:'m',t:'A',z:'  `uvm_object_utils(item)',hf:'__HDL_srcfile_4.htm',f:'UVM_tb/item.sv',l:'2',h:'0',c:'r'}
+]},
+{anchor:'cvg735',items:[{z:'  `uvm_object_utils(item)',hf:'__HDL_srcfile_4.htm',f:'UVM_tb/item.sv',l:'2',c:'R',p:'0.00'}
+,{cr:'m',t:'I',z:'  `uvm_object_utils(item)',hf:'__HDL_srcfile_4.htm',f:'UVM_tb/item.sv',l:'2',h:'0',c:'r'}
+,{cr:'m',t:'E',z:'  `uvm_object_utils(item)',hf:'__HDL_srcfile_4.htm',f:'UVM_tb/item.sv',l:'2',h:'0',c:'r'}
+]},
+{anchor:'cvg736',items:[{z:'  `uvm_object_utils(item)',hf:'__HDL_srcfile_4.htm',f:'UVM_tb/item.sv',l:'2',c:'R',p:'0.00'}
+,{cr:'m',t:'I',z:'  `uvm_object_utils(item)',hf:'__HDL_srcfile_4.htm',f:'UVM_tb/item.sv',l:'2',h:'0',c:'r'}
+,{cr:'m',t:'A',z:'  `uvm_object_utils(item)',hf:'__HDL_srcfile_4.htm',f:'UVM_tb/item.sv',l:'2',h:'0',c:'r'}
+]},
+{anchor:'cvg737',items:[{z:'  `uvm_object_utils(item)',hf:'__HDL_srcfile_4.htm',f:'UVM_tb/item.sv',l:'2',c:'R',p:'0.00'}
+,{cr:'m',t:'I',z:'  `uvm_object_utils(item)',hf:'__HDL_srcfile_4.htm',f:'UVM_tb/item.sv',l:'2',h:'0',c:'r'}
+,{cr:'m',t:'A',z:'  `uvm_object_utils(item)',hf:'__HDL_srcfile_4.htm',f:'UVM_tb/item.sv',l:'2',h:'0',c:'r'}
+]}],
+b756:[{dummy:0},
+{anchor:'cvg757',items:[{z:'    `uvm_info(&#34;CoverageReport&#34;, $sformatf({&#34;\\n&#34;, \r',hf:'__HDL_srcfile_5.htm',f:'UVM_tb/coverage_collector.sv',l:'48',c:'Y',p:'50.00'}
+,{cr:'c',t:'I',z:'    `uvm_info(&#34;CoverageReport&#34;, $sformatf({&#34;\\n&#34;, \r',hf:'__HDL_srcfile_5.htm',f:'UVM_tb/coverage_collector.sv',l:'48',h:'1',c:'g'}
+,{cr:'m',t:'A',z:'    `uvm_info(&#34;CoverageReport&#34;, $sformatf({&#34;\\n&#34;, \r',hf:'__HDL_srcfile_5.htm',f:'UVM_tb/coverage_collector.sv',l:'48',h:'0',c:'r'}
+]}],
+b763:[{dummy:0},
+{anchor:'cvg764',items:[{z:'    if (!uvm_config_db#(virtual fulladder_if)::get(this, &#34;&#34;, &#34;fulladder_v...',hf:'__HDL_srcfile_6.htm',f:'UVM_tb/driver.sv',l:'13',c:'Y',p:'50.00'}
+,{cr:'m',t:'I',z:'    if (!uvm_config_db#(virtual fulladder_if)::get(this, &#34;&#34;, &#34;fulladder_v...',hf:'__HDL_srcfile_6.htm',f:'UVM_tb/driver.sv',l:'13',h:'0',c:'r'}
+,{cr:'c',t:'A',z:'    if (!uvm_config_db#(virtual fulladder_if)::get(this, &#34;&#34;, &#34;fulladder_v...',hf:'__HDL_srcfile_6.htm',f:'UVM_tb/driver.sv',l:'13',h:'1',c:'g'}
+]},
+{anchor:'cvg765',items:[{z:'      `uvm_fatal(&#34;DRV&#34;, &#34;Could not get vif&#34;)',hf:'__HDL_srcfile_6.htm',f:'UVM_tb/driver.sv',l:'14',c:'R',p:'0.00'}
+,{cr:'m',t:'I',z:'      `uvm_fatal(&#34;DRV&#34;, &#34;Could not get vif&#34;)',hf:'__HDL_srcfile_6.htm',f:'UVM_tb/driver.sv',l:'14',h:'0',c:'r'}
+,{cr:'m',t:'A',z:'      `uvm_fatal(&#34;DRV&#34;, &#34;Could not get vif&#34;)',hf:'__HDL_srcfile_6.htm',f:'UVM_tb/driver.sv',l:'14',h:'0',c:'r'}
+]}],
+b766:[{dummy:0},
+{anchor:'cvg767',items:[{z:'      `uvm_info(&#34;DRV&#34;,$sformatf(&#34;Generated xact\\n%s&#34;, m_item.convert2stri...',hf:'__HDL_srcfile_6.htm',f:'UVM_tb/driver.sv',l:'29',c:'Y',p:'50.00'}
+,{cr:'c',t:'I',z:'      `uvm_info(&#34;DRV&#34;,$sformatf(&#34;Generated xact\\n%s&#34;, m_item.convert2stri...',hf:'__HDL_srcfile_6.htm',f:'UVM_tb/driver.sv',l:'29',h:'1137',c:'g'}
+,{cr:'m',t:'A',z:'      `uvm_info(&#34;DRV&#34;,$sformatf(&#34;Generated xact\\n%s&#34;, m_item.convert2stri...',hf:'__HDL_srcfile_6.htm',f:'UVM_tb/driver.sv',l:'29',h:'0',c:'r'}
+]}],
+b768:[{dummy:0},
+{anchor:'cvg769',items:[{z:'      if (reset_q.size() &gt; 0) begin',hf:'__HDL_srcfile_6.htm',f:'UVM_tb/driver.sv',l:'37',c:'G',p:'100.00'}
+,{cr:'c',t:'I',z:'      if (reset_q.size() &gt; 0) begin',hf:'__HDL_srcfile_6.htm',f:'UVM_tb/driver.sv',l:'37',h:'444',c:'g'}
+,{cr:'c',t:'A',z:'      if (reset_q.size() &gt; 0) begin',hf:'__HDL_srcfile_6.htm',f:'UVM_tb/driver.sv',l:'37',h:'21845',c:'g'}
+]}],
+b773:[{dummy:0},
+{anchor:'cvg774',items:[{z:'    if (!m_item.areset_i) begin',hf:'__HDL_srcfile_6.htm',f:'UVM_tb/driver.sv',l:'60',c:'G',p:'100.00'}
+,{cr:'c',t:'I',z:'    if (!m_item.areset_i) begin',hf:'__HDL_srcfile_6.htm',f:'UVM_tb/driver.sv',l:'60',h:'444',c:'g'}
+,{cr:'c',t:'A',z:'    if (!m_item.areset_i) begin',hf:'__HDL_srcfile_6.htm',f:'UVM_tb/driver.sv',l:'60',h:'693',c:'g'}
+]}],
+b780:[{dummy:0},
+{anchor:'cvg781',items:[{z:'    if (!uvm_config_db#(virtual fulladder_if)::get(this, &#34;&#34;, &#34;fulladder_v...',hf:'__HDL_srcfile_7.htm',f:'UVM_tb/monitor.sv',l:'13',c:'Y',p:'50.00'}
+,{cr:'m',t:'I',z:'    if (!uvm_config_db#(virtual fulladder_if)::get(this, &#34;&#34;, &#34;fulladder_v...',hf:'__HDL_srcfile_7.htm',f:'UVM_tb/monitor.sv',l:'13',h:'0',c:'r'}
+,{cr:'c',t:'A',z:'    if (!uvm_config_db#(virtual fulladder_if)::get(this, &#34;&#34;, &#34;fulladder_v...',hf:'__HDL_srcfile_7.htm',f:'UVM_tb/monitor.sv',l:'13',h:'1',c:'g'}
+]},
+{anchor:'cvg782',items:[{z:'      `uvm_fatal(&#34;MON&#34;, &#34;Could not get vif&#34;)',hf:'__HDL_srcfile_7.htm',f:'UVM_tb/monitor.sv',l:'14',c:'R',p:'0.00'}
+,{cr:'m',t:'I',z:'      `uvm_fatal(&#34;MON&#34;, &#34;Could not get vif&#34;)',hf:'__HDL_srcfile_7.htm',f:'UVM_tb/monitor.sv',l:'14',h:'0',c:'r'}
+,{cr:'m',t:'A',z:'      `uvm_fatal(&#34;MON&#34;, &#34;Could not get vif&#34;)',hf:'__HDL_srcfile_7.htm',f:'UVM_tb/monitor.sv',l:'14',h:'0',c:'r'}
+]}],
+b783:[{dummy:0},
+{anchor:'cvg784',items:[{z:'          if (item_queue.size() &gt; 0) begin',hf:'__HDL_srcfile_7.htm',f:'UVM_tb/monitor.sv',l:'33',c:'G',p:'100.00'}
+,{cr:'c',t:'I',z:'          if (item_queue.size() &gt; 0) begin',hf:'__HDL_srcfile_7.htm',f:'UVM_tb/monitor.sv',l:'33',h:'1136',c:'g'}
+,{cr:'c',t:'A',z:'          if (item_queue.size() &gt; 0) begin',hf:'__HDL_srcfile_7.htm',f:'UVM_tb/monitor.sv',l:'33',h:'1',c:'g'}
+]},
+{anchor:'cvg785',items:[{z:'            `uvm_info(&#34;MON&#34;,$sformatf(&#34;Detected input xact\\n%s&#34;...',hf:'__HDL_srcfile_7.htm',f:'UVM_tb/monitor.sv',l:'39',c:'Y',p:'50.00'}
+,{cr:'c',t:'I',z:'            `uvm_info(&#34;MON&#34;,$sformatf(&#34;Detected input xact\\n%s&#34;...',hf:'__HDL_srcfile_7.htm',f:'UVM_tb/monitor.sv',l:'39',h:'1136',c:'g'}
+,{cr:'m',t:'A',z:'            `uvm_info(&#34;MON&#34;,$sformatf(&#34;Detected input xact\\n%s&#34;...',hf:'__HDL_srcfile_7.htm',f:'UVM_tb/monitor.sv',l:'39',h:'0',c:'r'}
+]}],
+b794:[{dummy:0},
+{anchor:'cvg795',items:[{z:'    if (m_item.areset_i) begin',hf:'__HDL_srcfile_8.htm',f:'UVM_tb/scoreboard.sv',l:'21',c:'G',p:'100.00'}
+,{cr:'c',t:'I',z:'    if (m_item.areset_i) begin',hf:'__HDL_srcfile_8.htm',f:'UVM_tb/scoreboard.sv',l:'21',h:'1136',c:'g'}
+,{cr:'c',t:'E',z:'    else begin',hf:'__HDL_srcfile_8.htm',f:'UVM_tb/scoreboard.sv',l:'37',h:'216',c:'g'}
+]},
+{anchor:'cvg796',items:[{z:'      if (reset_active) begin',hf:'__HDL_srcfile_8.htm',f:'UVM_tb/scoreboard.sv',l:'22',c:'G',p:'100.00'}
+,{cr:'c',t:'I',z:'      if (reset_active) begin',hf:'__HDL_srcfile_8.htm',f:'UVM_tb/scoreboard.sv',l:'22',h:'216',c:'g'}
+,{cr:'c',t:'E',z:'      else begin',hf:'__HDL_srcfile_8.htm',f:'UVM_tb/scoreboard.sv',l:'28',h:'920',c:'g'}
+]},
+{anchor:'cvg797',items:[{z:'        if ((m_item.S_o != 0) || (m_item.Cout_o != 0)) begin',hf:'__HDL_srcfile_8.htm',f:'UVM_tb/scoreboard.sv',l:'23',c:'Y',p:'50.00'}
+,{cr:'m',t:'I',z:'        if ((m_item.S_o != 0) || (m_item.Cout_o != 0)) begin',hf:'__HDL_srcfile_8.htm',f:'UVM_tb/scoreboard.sv',l:'23',h:'0',c:'r'}
+,{cr:'c',t:'A',z:'        if ((m_item.S_o != 0) || (m_item.Cout_o != 0)) begin',hf:'__HDL_srcfile_8.htm',f:'UVM_tb/scoreboard.sv',l:'23',h:'216',c:'g'}
+]},
+{anchor:'cvg798',items:[{z:'          `uvm_fatal(&#34;SB&#34;, $sformatf(&#34;Invalid reset\\nTransaction: %s\\n&#34;...',hf:'__HDL_srcfile_8.htm',f:'UVM_tb/scoreboard.sv',l:'24',c:'R',p:'0.00'}
+,{cr:'m',t:'I',z:'          `uvm_fatal(&#34;SB&#34;, $sformatf(&#34;Invalid reset\\nTransaction: %s\\n&#34;...',hf:'__HDL_srcfile_8.htm',f:'UVM_tb/scoreboard.sv',l:'24',h:'0',c:'r'}
+,{cr:'m',t:'A',z:'          `uvm_fatal(&#34;SB&#34;, $sformatf(&#34;Invalid reset\\nTransaction: %s\\n&#34;...',hf:'__HDL_srcfile_8.htm',f:'UVM_tb/scoreboard.sv',l:'24',h:'0',c:'r'}
+]},
+{anchor:'cvg799',items:[{z:'        if (m_item.S_o != S_o_test)begin',hf:'__HDL_srcfile_8.htm',f:'UVM_tb/scoreboard.sv',l:'29',c:'Y',p:'50.00'}
+,{cr:'m',t:'I',z:'        if (m_item.S_o != S_o_test)begin',hf:'__HDL_srcfile_8.htm',f:'UVM_tb/scoreboard.sv',l:'29',h:'0',c:'r'}
+,{cr:'c',t:'A',z:'        if (m_item.S_o != S_o_test)begin',hf:'__HDL_srcfile_8.htm',f:'UVM_tb/scoreboard.sv',l:'29',h:'920',c:'g'}
+]},
+{anchor:'cvg800',items:[{z:'          `uvm_fatal(&#34;SB&#34;, $sformatf(&#34;Invalid sum\\nTransaction: %s\\nPredi...',hf:'__HDL_srcfile_8.htm',f:'UVM_tb/scoreboard.sv',l:'30',c:'R',p:'0.00'}
+,{cr:'m',t:'I',z:'          `uvm_fatal(&#34;SB&#34;, $sformatf(&#34;Invalid sum\\nTransaction: %s\\nPredi...',hf:'__HDL_srcfile_8.htm',f:'UVM_tb/scoreboard.sv',l:'30',h:'0',c:'r'}
+,{cr:'m',t:'A',z:'          `uvm_fatal(&#34;SB&#34;, $sformatf(&#34;Invalid sum\\nTransaction: %s\\nPredi...',hf:'__HDL_srcfile_8.htm',f:'UVM_tb/scoreboard.sv',l:'30',h:'0',c:'r'}
+]},
+{anchor:'cvg801',items:[{z:'        if (m_item.Cout_o != Cout_o_test) begin',hf:'__HDL_srcfile_8.htm',f:'UVM_tb/scoreboard.sv',l:'32',c:'Y',p:'50.00'}
+,{cr:'m',t:'I',z:'        if (m_item.Cout_o != Cout_o_test) begin',hf:'__HDL_srcfile_8.htm',f:'UVM_tb/scoreboard.sv',l:'32',h:'0',c:'r'}
+,{cr:'c',t:'A',z:'        if (m_item.Cout_o != Cout_o_test) begin',hf:'__HDL_srcfile_8.htm',f:'UVM_tb/scoreboard.sv',l:'32',h:'920',c:'g'}
+]},
+{anchor:'cvg802',items:[{z:'        `uvm_fatal(&#34;SB&#34;, $sformatf(&#34;Invalid Carry bit\\nTransaction: %s\\nP...',hf:'__HDL_srcfile_8.htm',f:'UVM_tb/scoreboard.sv',l:'33',c:'R',p:'0.00'}
+,{cr:'m',t:'I',z:'        `uvm_fatal(&#34;SB&#34;, $sformatf(&#34;Invalid Carry bit\\nTransaction: %s\\nP...',hf:'__HDL_srcfile_8.htm',f:'UVM_tb/scoreboard.sv',l:'33',h:'0',c:'r'}
+,{cr:'m',t:'A',z:'        `uvm_fatal(&#34;SB&#34;, $sformatf(&#34;Invalid Carry bit\\nTransaction: %s\\nP...',hf:'__HDL_srcfile_8.htm',f:'UVM_tb/scoreboard.sv',l:'33',h:'0',c:'r'}
+]},
+{anchor:'cvg803',items:[{z:'      if (((m_item.S_o != 0) || (m_item.Cout_o != 0)) && ((m_item.S_o != ...',hf:'__HDL_srcfile_8.htm',f:'UVM_tb/scoreboard.sv',l:'39',c:'Y',p:'50.00'}
+,{cr:'m',t:'I',z:'      if (((m_item.S_o != 0) || (m_item.Cout_o != 0)) && ((m_item.S_o != ...',hf:'__HDL_srcfile_8.htm',f:'UVM_tb/scoreboard.sv',l:'39',h:'0',c:'r'}
+,{cr:'c',t:'A',z:'      if (((m_item.S_o != 0) || (m_item.Cout_o != 0)) && ((m_item.S_o != ...',hf:'__HDL_srcfile_8.htm',f:'UVM_tb/scoreboard.sv',l:'39',h:'216',c:'g'}
+]},
+{anchor:'cvg804',items:[{z:'      `uvm_fatal(&#34;SB&#34;, $sformatf(&#34;Invalid reset\\nTransaction: %s\\n&#34;...',hf:'__HDL_srcfile_8.htm',f:'UVM_tb/scoreboard.sv',l:'40',c:'R',p:'0.00'}
+,{cr:'m',t:'I',z:'      `uvm_fatal(&#34;SB&#34;, $sformatf(&#34;Invalid reset\\nTransaction: %s\\n&#34;...',hf:'__HDL_srcfile_8.htm',f:'UVM_tb/scoreboard.sv',l:'40',h:'0',c:'r'}
+,{cr:'m',t:'A',z:'      `uvm_fatal(&#34;SB&#34;, $sformatf(&#34;Invalid reset\\nTransaction: %s\\n&#34;...',hf:'__HDL_srcfile_8.htm',f:'UVM_tb/scoreboard.sv',l:'40',h:'0',c:'r'}
+]}],
+b833:[{dummy:0},
+{anchor:'cvg834',items:[{z:'  `uvm_object_utils(gen_item_seq)',hf:'__HDL_srcfile_11.htm',f:'UVM_tb/sequence.sv',l:'2',c:'R',p:'0.00'}
+,{cr:'m',t:'I',z:'  `uvm_object_utils(gen_item_seq)',hf:'__HDL_srcfile_11.htm',f:'UVM_tb/sequence.sv',l:'2',h:'0',c:'r'}
+,{cr:'m',t:'A',z:'  `uvm_object_utils(gen_item_seq)',hf:'__HDL_srcfile_11.htm',f:'UVM_tb/sequence.sv',l:'2',h:'0',c:'r'}
+]}],
+b838:[{dummy:0},
+{anchor:'cvg839',items:[{z:'  `uvm_object_utils(gen_item_seq)',hf:'__HDL_srcfile_11.htm',f:'UVM_tb/sequence.sv',l:'2',c:'R',p:'0.00'}
+,{cr:'m',t:'I',z:'  `uvm_object_utils(gen_item_seq)',hf:'__HDL_srcfile_11.htm',f:'UVM_tb/sequence.sv',l:'2',h:'0',c:'r'}
+,{cr:'m',t:'A',z:'  `uvm_object_utils(gen_item_seq)',hf:'__HDL_srcfile_11.htm',f:'UVM_tb/sequence.sv',l:'2',h:'0',c:'r'}
+]},
+{anchor:'cvg840',items:[{z:'  `uvm_object_utils(gen_item_seq)',hf:'__HDL_srcfile_11.htm',f:'UVM_tb/sequence.sv',l:'2',c:'R',p:'0.00'}
+,{cr:'m',t:'I',z:'  `uvm_object_utils(gen_item_seq)',hf:'__HDL_srcfile_11.htm',f:'UVM_tb/sequence.sv',l:'2',h:'0',c:'r'}
+,{cr:'m',t:'E',z:'  `uvm_object_utils(gen_item_seq)',hf:'__HDL_srcfile_11.htm',f:'UVM_tb/sequence.sv',l:'2',h:'0',c:'r'}
+]},
+{anchor:'cvg841',items:[{z:'  `uvm_object_utils(gen_item_seq)',hf:'__HDL_srcfile_11.htm',f:'UVM_tb/sequence.sv',l:'2',c:'R',p:'0.00'}
+,{cr:'m',t:'I',z:'  `uvm_object_utils(gen_item_seq)',hf:'__HDL_srcfile_11.htm',f:'UVM_tb/sequence.sv',l:'2',h:'0',c:'r'}
+,{cr:'m',t:'A',z:'  `uvm_object_utils(gen_item_seq)',hf:'__HDL_srcfile_11.htm',f:'UVM_tb/sequence.sv',l:'2',h:'0',c:'r'}
+]},
+{anchor:'cvg842',items:[{z:'  `uvm_object_utils(gen_item_seq)',hf:'__HDL_srcfile_11.htm',f:'UVM_tb/sequence.sv',l:'2',c:'R',p:'0.00'}
+,{cr:'m',t:'I',z:'  `uvm_object_utils(gen_item_seq)',hf:'__HDL_srcfile_11.htm',f:'UVM_tb/sequence.sv',l:'2',h:'0',c:'r'}
+,{cr:'m',t:'A',z:'  `uvm_object_utils(gen_item_seq)',hf:'__HDL_srcfile_11.htm',f:'UVM_tb/sequence.sv',l:'2',h:'0',c:'r'}
+]}],
+b845:[{dummy:0},
+{anchor:'cvg846',items:[{z:'    `uvm_info(&#34;SEQ&#34;, $sformatf(&#34;Done generation of %0d items&#34;...',hf:'__HDL_srcfile_11.htm',f:'UVM_tb/sequence.sv',l:'20',c:'Y',p:'50.00'}
+,{cr:'c',t:'I',z:'    `uvm_info(&#34;SEQ&#34;, $sformatf(&#34;Done generation of %0d items&#34;...',hf:'__HDL_srcfile_11.htm',f:'UVM_tb/sequence.sv',l:'20',h:'1',c:'g'}
+,{cr:'m',t:'A',z:'    `uvm_info(&#34;SEQ&#34;, $sformatf(&#34;Done generation of %0d items&#34;...',hf:'__HDL_srcfile_11.htm',f:'UVM_tb/sequence.sv',l:'20',h:'0',c:'r'}
+]}],
+b852:[{dummy:0},
+{anchor:'cvg853',items:[{z:'    if (!uvm_config_db#(virtual fulladder_if)::get(this, &#34;&#34;, &#34;fulladder_v...',hf:'__HDL_srcfile_12.htm',f:'UVM_tb/test.sv',l:'17',c:'Y',p:'50.00'}
+,{cr:'m',t:'I',z:'    if (!uvm_config_db#(virtual fulladder_if)::get(this, &#34;&#34;, &#34;fulladder_v...',hf:'__HDL_srcfile_12.htm',f:'UVM_tb/test.sv',l:'17',h:'0',c:'r'}
+,{cr:'c',t:'A',z:'    if (!uvm_config_db#(virtual fulladder_if)::get(this, &#34;&#34;, &#34;fulladder_v...',hf:'__HDL_srcfile_12.htm',f:'UVM_tb/test.sv',l:'17',h:'1',c:'g'}
+]},
+{anchor:'cvg854',items:[{z:'      `uvm_fatal(&#34;TEST&#34;, &#34;Did not get vif&#34;)',hf:'__HDL_srcfile_12.htm',f:'UVM_tb/test.sv',l:'18',c:'R',p:'0.00'}
+,{cr:'m',t:'I',z:'      `uvm_fatal(&#34;TEST&#34;, &#34;Did not get vif&#34;)',hf:'__HDL_srcfile_12.htm',f:'UVM_tb/test.sv',l:'18',h:'0',c:'r'}
+,{cr:'m',t:'A',z:'      `uvm_fatal(&#34;TEST&#34;, &#34;Did not get vif&#34;)',hf:'__HDL_srcfile_12.htm',f:'UVM_tb/test.sv',l:'18',h:'0',c:'r'}
+]}],
+b887:[{dummy:0},
+{anchor:'cvg888',items:[{z:'  `uvm_object_utils(item)',hf:'__HDL_srcfile_4.htm',f:'UVM_tb/item.sv',l:'2',c:'R',p:'0.00'}
+,{cr:'m',t:'I',z:'  `uvm_object_utils(item)',hf:'__HDL_srcfile_4.htm',f:'UVM_tb/item.sv',l:'2',h:'0',c:'r'}
+,{cr:'m',t:'A',z:'  `uvm_object_utils(item)',hf:'__HDL_srcfile_4.htm',f:'UVM_tb/item.sv',l:'2',h:'0',c:'r'}
+]}],
+b892:[{dummy:0},
+{anchor:'cvg893',items:[{z:'  `uvm_object_utils(item)',hf:'__HDL_srcfile_4.htm',f:'UVM_tb/item.sv',l:'2',c:'R',p:'0.00'}
+,{cr:'m',t:'I',z:'  `uvm_object_utils(item)',hf:'__HDL_srcfile_4.htm',f:'UVM_tb/item.sv',l:'2',h:'0',c:'r'}
+,{cr:'m',t:'A',z:'  `uvm_object_utils(item)',hf:'__HDL_srcfile_4.htm',f:'UVM_tb/item.sv',l:'2',h:'0',c:'r'}
+]},
+{anchor:'cvg894',items:[{z:'  `uvm_object_utils(item)',hf:'__HDL_srcfile_4.htm',f:'UVM_tb/item.sv',l:'2',c:'R',p:'0.00'}
+,{cr:'m',t:'I',z:'  `uvm_object_utils(item)',hf:'__HDL_srcfile_4.htm',f:'UVM_tb/item.sv',l:'2',h:'0',c:'r'}
+,{cr:'m',t:'E',z:'  `uvm_object_utils(item)',hf:'__HDL_srcfile_4.htm',f:'UVM_tb/item.sv',l:'2',h:'0',c:'r'}
+]},
+{anchor:'cvg895',items:[{z:'  `uvm_object_utils(item)',hf:'__HDL_srcfile_4.htm',f:'UVM_tb/item.sv',l:'2',c:'R',p:'0.00'}
+,{cr:'m',t:'I',z:'  `uvm_object_utils(item)',hf:'__HDL_srcfile_4.htm',f:'UVM_tb/item.sv',l:'2',h:'0',c:'r'}
+,{cr:'m',t:'A',z:'  `uvm_object_utils(item)',hf:'__HDL_srcfile_4.htm',f:'UVM_tb/item.sv',l:'2',h:'0',c:'r'}
+]},
+{anchor:'cvg896',items:[{z:'  `uvm_object_utils(item)',hf:'__HDL_srcfile_4.htm',f:'UVM_tb/item.sv',l:'2',c:'R',p:'0.00'}
+,{cr:'m',t:'I',z:'  `uvm_object_utils(item)',hf:'__HDL_srcfile_4.htm',f:'UVM_tb/item.sv',l:'2',h:'0',c:'r'}
+,{cr:'m',t:'A',z:'  `uvm_object_utils(item)',hf:'__HDL_srcfile_4.htm',f:'UVM_tb/item.sv',l:'2',h:'0',c:'r'}
+]}],
+b915:[{dummy:0},
+{anchor:'cvg916',items:[{z:'    `uvm_info(&#34;CoverageReport&#34;, $sformatf({&#34;\\n&#34;, \r',hf:'__HDL_srcfile_5.htm',f:'UVM_tb/coverage_collector.sv',l:'48',c:'Y',p:'50.00'}
+,{cr:'c',t:'I',z:'    `uvm_info(&#34;CoverageReport&#34;, $sformatf({&#34;\\n&#34;, \r',hf:'__HDL_srcfile_5.htm',f:'UVM_tb/coverage_collector.sv',l:'48',h:'1',c:'g'}
+,{cr:'m',t:'A',z:'    `uvm_info(&#34;CoverageReport&#34;, $sformatf({&#34;\\n&#34;, \r',hf:'__HDL_srcfile_5.htm',f:'UVM_tb/coverage_collector.sv',l:'48',h:'0',c:'r'}
+]}],
+b922:[{dummy:0},
+{anchor:'cvg923',items:[{z:'    if (!uvm_config_db#(virtual fulladder_if)::get(this, &#34;&#34;, &#34;fulladder_v...',hf:'__HDL_srcfile_6.htm',f:'UVM_tb/driver.sv',l:'13',c:'Y',p:'50.00'}
+,{cr:'m',t:'I',z:'    if (!uvm_config_db#(virtual fulladder_if)::get(this, &#34;&#34;, &#34;fulladder_v...',hf:'__HDL_srcfile_6.htm',f:'UVM_tb/driver.sv',l:'13',h:'0',c:'r'}
+,{cr:'c',t:'A',z:'    if (!uvm_config_db#(virtual fulladder_if)::get(this, &#34;&#34;, &#34;fulladder_v...',hf:'__HDL_srcfile_6.htm',f:'UVM_tb/driver.sv',l:'13',h:'1',c:'g'}
+]},
+{anchor:'cvg924',items:[{z:'      `uvm_fatal(&#34;DRV&#34;, &#34;Could not get vif&#34;)',hf:'__HDL_srcfile_6.htm',f:'UVM_tb/driver.sv',l:'14',c:'R',p:'0.00'}
+,{cr:'m',t:'I',z:'      `uvm_fatal(&#34;DRV&#34;, &#34;Could not get vif&#34;)',hf:'__HDL_srcfile_6.htm',f:'UVM_tb/driver.sv',l:'14',h:'0',c:'r'}
+,{cr:'m',t:'A',z:'      `uvm_fatal(&#34;DRV&#34;, &#34;Could not get vif&#34;)',hf:'__HDL_srcfile_6.htm',f:'UVM_tb/driver.sv',l:'14',h:'0',c:'r'}
+]}],
+b925:[{dummy:0},
+{anchor:'cvg926',items:[{z:'      `uvm_info(&#34;DRV&#34;,$sformatf(&#34;Generated xact\\n%s&#34;, m_item.convert2stri...',hf:'__HDL_srcfile_6.htm',f:'UVM_tb/driver.sv',l:'29',c:'Y',p:'50.00'}
+,{cr:'c',t:'I',z:'      `uvm_info(&#34;DRV&#34;,$sformatf(&#34;Generated xact\\n%s&#34;, m_item.convert2stri...',hf:'__HDL_srcfile_6.htm',f:'UVM_tb/driver.sv',l:'29',h:'1137',c:'g'}
+,{cr:'m',t:'A',z:'      `uvm_info(&#34;DRV&#34;,$sformatf(&#34;Generated xact\\n%s&#34;, m_item.convert2stri...',hf:'__HDL_srcfile_6.htm',f:'UVM_tb/driver.sv',l:'29',h:'0',c:'r'}
+]}],
+b927:[{dummy:0},
+{anchor:'cvg928',items:[{z:'      if (reset_q.size() &gt; 0) begin',hf:'__HDL_srcfile_6.htm',f:'UVM_tb/driver.sv',l:'37',c:'G',p:'100.00'}
+,{cr:'c',t:'I',z:'      if (reset_q.size() &gt; 0) begin',hf:'__HDL_srcfile_6.htm',f:'UVM_tb/driver.sv',l:'37',h:'444',c:'g'}
+,{cr:'c',t:'A',z:'      if (reset_q.size() &gt; 0) begin',hf:'__HDL_srcfile_6.htm',f:'UVM_tb/driver.sv',l:'37',h:'21845',c:'g'}
+]}],
+b932:[{dummy:0},
+{anchor:'cvg933',items:[{z:'    if (!m_item.areset_i) begin',hf:'__HDL_srcfile_6.htm',f:'UVM_tb/driver.sv',l:'60',c:'G',p:'100.00'}
+,{cr:'c',t:'I',z:'    if (!m_item.areset_i) begin',hf:'__HDL_srcfile_6.htm',f:'UVM_tb/driver.sv',l:'60',h:'444',c:'g'}
+,{cr:'c',t:'A',z:'    if (!m_item.areset_i) begin',hf:'__HDL_srcfile_6.htm',f:'UVM_tb/driver.sv',l:'60',h:'693',c:'g'}
+]}],
+b939:[{dummy:0},
+{anchor:'cvg940',items:[{z:'    if (!uvm_config_db#(virtual fulladder_if)::get(this, &#34;&#34;, &#34;fulladder_v...',hf:'__HDL_srcfile_7.htm',f:'UVM_tb/monitor.sv',l:'13',c:'Y',p:'50.00'}
+,{cr:'m',t:'I',z:'    if (!uvm_config_db#(virtual fulladder_if)::get(this, &#34;&#34;, &#34;fulladder_v...',hf:'__HDL_srcfile_7.htm',f:'UVM_tb/monitor.sv',l:'13',h:'0',c:'r'}
+,{cr:'c',t:'A',z:'    if (!uvm_config_db#(virtual fulladder_if)::get(this, &#34;&#34;, &#34;fulladder_v...',hf:'__HDL_srcfile_7.htm',f:'UVM_tb/monitor.sv',l:'13',h:'1',c:'g'}
+]},
+{anchor:'cvg941',items:[{z:'      `uvm_fatal(&#34;MON&#34;, &#34;Could not get vif&#34;)',hf:'__HDL_srcfile_7.htm',f:'UVM_tb/monitor.sv',l:'14',c:'R',p:'0.00'}
+,{cr:'m',t:'I',z:'      `uvm_fatal(&#34;MON&#34;, &#34;Could not get vif&#34;)',hf:'__HDL_srcfile_7.htm',f:'UVM_tb/monitor.sv',l:'14',h:'0',c:'r'}
+,{cr:'m',t:'A',z:'      `uvm_fatal(&#34;MON&#34;, &#34;Could not get vif&#34;)',hf:'__HDL_srcfile_7.htm',f:'UVM_tb/monitor.sv',l:'14',h:'0',c:'r'}
+]}],
+b942:[{dummy:0},
+{anchor:'cvg943',items:[{z:'          if (item_queue.size() &gt; 0) begin',hf:'__HDL_srcfile_7.htm',f:'UVM_tb/monitor.sv',l:'33',c:'G',p:'100.00'}
+,{cr:'c',t:'I',z:'          if (item_queue.size() &gt; 0) begin',hf:'__HDL_srcfile_7.htm',f:'UVM_tb/monitor.sv',l:'33',h:'1136',c:'g'}
+,{cr:'c',t:'A',z:'          if (item_queue.size() &gt; 0) begin',hf:'__HDL_srcfile_7.htm',f:'UVM_tb/monitor.sv',l:'33',h:'1',c:'g'}
+]},
+{anchor:'cvg944',items:[{z:'            `uvm_info(&#34;MON&#34;,$sformatf(&#34;Detected input xact\\n%s&#34;...',hf:'__HDL_srcfile_7.htm',f:'UVM_tb/monitor.sv',l:'39',c:'Y',p:'50.00'}
+,{cr:'c',t:'I',z:'            `uvm_info(&#34;MON&#34;,$sformatf(&#34;Detected input xact\\n%s&#34;...',hf:'__HDL_srcfile_7.htm',f:'UVM_tb/monitor.sv',l:'39',h:'1136',c:'g'}
+,{cr:'m',t:'A',z:'            `uvm_info(&#34;MON&#34;,$sformatf(&#34;Detected input xact\\n%s&#34;...',hf:'__HDL_srcfile_7.htm',f:'UVM_tb/monitor.sv',l:'39',h:'0',c:'r'}
+]}],
+b953:[{dummy:0},
+{anchor:'cvg954',items:[{z:'    if (m_item.areset_i) begin',hf:'__HDL_srcfile_8.htm',f:'UVM_tb/scoreboard.sv',l:'21',c:'G',p:'100.00'}
+,{cr:'c',t:'I',z:'    if (m_item.areset_i) begin',hf:'__HDL_srcfile_8.htm',f:'UVM_tb/scoreboard.sv',l:'21',h:'1136',c:'g'}
+,{cr:'c',t:'E',z:'    else begin',hf:'__HDL_srcfile_8.htm',f:'UVM_tb/scoreboard.sv',l:'37',h:'216',c:'g'}
+]},
+{anchor:'cvg955',items:[{z:'      if (reset_active) begin',hf:'__HDL_srcfile_8.htm',f:'UVM_tb/scoreboard.sv',l:'22',c:'G',p:'100.00'}
+,{cr:'c',t:'I',z:'      if (reset_active) begin',hf:'__HDL_srcfile_8.htm',f:'UVM_tb/scoreboard.sv',l:'22',h:'216',c:'g'}
+,{cr:'c',t:'E',z:'      else begin',hf:'__HDL_srcfile_8.htm',f:'UVM_tb/scoreboard.sv',l:'28',h:'920',c:'g'}
+]},
+{anchor:'cvg956',items:[{z:'        if ((m_item.S_o != 0) || (m_item.Cout_o != 0)) begin',hf:'__HDL_srcfile_8.htm',f:'UVM_tb/scoreboard.sv',l:'23',c:'Y',p:'50.00'}
+,{cr:'m',t:'I',z:'        if ((m_item.S_o != 0) || (m_item.Cout_o != 0)) begin',hf:'__HDL_srcfile_8.htm',f:'UVM_tb/scoreboard.sv',l:'23',h:'0',c:'r'}
+,{cr:'c',t:'A',z:'        if ((m_item.S_o != 0) || (m_item.Cout_o != 0)) begin',hf:'__HDL_srcfile_8.htm',f:'UVM_tb/scoreboard.sv',l:'23',h:'216',c:'g'}
+]},
+{anchor:'cvg957',items:[{z:'          `uvm_fatal(&#34;SB&#34;, $sformatf(&#34;Invalid reset\\nTransaction: %s\\n&#34;...',hf:'__HDL_srcfile_8.htm',f:'UVM_tb/scoreboard.sv',l:'24',c:'R',p:'0.00'}
+,{cr:'m',t:'I',z:'          `uvm_fatal(&#34;SB&#34;, $sformatf(&#34;Invalid reset\\nTransaction: %s\\n&#34;...',hf:'__HDL_srcfile_8.htm',f:'UVM_tb/scoreboard.sv',l:'24',h:'0',c:'r'}
+,{cr:'m',t:'A',z:'          `uvm_fatal(&#34;SB&#34;, $sformatf(&#34;Invalid reset\\nTransaction: %s\\n&#34;...',hf:'__HDL_srcfile_8.htm',f:'UVM_tb/scoreboard.sv',l:'24',h:'0',c:'r'}
+]},
+{anchor:'cvg958',items:[{z:'        if (m_item.S_o != S_o_test)begin',hf:'__HDL_srcfile_8.htm',f:'UVM_tb/scoreboard.sv',l:'29',c:'Y',p:'50.00'}
+,{cr:'m',t:'I',z:'        if (m_item.S_o != S_o_test)begin',hf:'__HDL_srcfile_8.htm',f:'UVM_tb/scoreboard.sv',l:'29',h:'0',c:'r'}
+,{cr:'c',t:'A',z:'        if (m_item.S_o != S_o_test)begin',hf:'__HDL_srcfile_8.htm',f:'UVM_tb/scoreboard.sv',l:'29',h:'920',c:'g'}
+]},
+{anchor:'cvg959',items:[{z:'          `uvm_fatal(&#34;SB&#34;, $sformatf(&#34;Invalid sum\\nTransaction: %s\\nPredi...',hf:'__HDL_srcfile_8.htm',f:'UVM_tb/scoreboard.sv',l:'30',c:'R',p:'0.00'}
+,{cr:'m',t:'I',z:'          `uvm_fatal(&#34;SB&#34;, $sformatf(&#34;Invalid sum\\nTransaction: %s\\nPredi...',hf:'__HDL_srcfile_8.htm',f:'UVM_tb/scoreboard.sv',l:'30',h:'0',c:'r'}
+,{cr:'m',t:'A',z:'          `uvm_fatal(&#34;SB&#34;, $sformatf(&#34;Invalid sum\\nTransaction: %s\\nPredi...',hf:'__HDL_srcfile_8.htm',f:'UVM_tb/scoreboard.sv',l:'30',h:'0',c:'r'}
+]},
+{anchor:'cvg960',items:[{z:'        if (m_item.Cout_o != Cout_o_test) begin',hf:'__HDL_srcfile_8.htm',f:'UVM_tb/scoreboard.sv',l:'32',c:'Y',p:'50.00'}
+,{cr:'m',t:'I',z:'        if (m_item.Cout_o != Cout_o_test) begin',hf:'__HDL_srcfile_8.htm',f:'UVM_tb/scoreboard.sv',l:'32',h:'0',c:'r'}
+,{cr:'c',t:'A',z:'        if (m_item.Cout_o != Cout_o_test) begin',hf:'__HDL_srcfile_8.htm',f:'UVM_tb/scoreboard.sv',l:'32',h:'920',c:'g'}
+]},
+{anchor:'cvg961',items:[{z:'        `uvm_fatal(&#34;SB&#34;, $sformatf(&#34;Invalid Carry bit\\nTransaction: %s\\nP...',hf:'__HDL_srcfile_8.htm',f:'UVM_tb/scoreboard.sv',l:'33',c:'R',p:'0.00'}
+,{cr:'m',t:'I',z:'        `uvm_fatal(&#34;SB&#34;, $sformatf(&#34;Invalid Carry bit\\nTransaction: %s\\nP...',hf:'__HDL_srcfile_8.htm',f:'UVM_tb/scoreboard.sv',l:'33',h:'0',c:'r'}
+,{cr:'m',t:'A',z:'        `uvm_fatal(&#34;SB&#34;, $sformatf(&#34;Invalid Carry bit\\nTransaction: %s\\nP...',hf:'__HDL_srcfile_8.htm',f:'UVM_tb/scoreboard.sv',l:'33',h:'0',c:'r'}
+]},
+{anchor:'cvg962',items:[{z:'      if (((m_item.S_o != 0) || (m_item.Cout_o != 0)) && ((m_item.S_o != ...',hf:'__HDL_srcfile_8.htm',f:'UVM_tb/scoreboard.sv',l:'39',c:'Y',p:'50.00'}
+,{cr:'m',t:'I',z:'      if (((m_item.S_o != 0) || (m_item.Cout_o != 0)) && ((m_item.S_o != ...',hf:'__HDL_srcfile_8.htm',f:'UVM_tb/scoreboard.sv',l:'39',h:'0',c:'r'}
+,{cr:'c',t:'A',z:'      if (((m_item.S_o != 0) || (m_item.Cout_o != 0)) && ((m_item.S_o != ...',hf:'__HDL_srcfile_8.htm',f:'UVM_tb/scoreboard.sv',l:'39',h:'216',c:'g'}
+]},
+{anchor:'cvg963',items:[{z:'      `uvm_fatal(&#34;SB&#34;, $sformatf(&#34;Invalid reset\\nTransaction: %s\\n&#34;...',hf:'__HDL_srcfile_8.htm',f:'UVM_tb/scoreboard.sv',l:'40',c:'R',p:'0.00'}
+,{cr:'m',t:'I',z:'      `uvm_fatal(&#34;SB&#34;, $sformatf(&#34;Invalid reset\\nTransaction: %s\\n&#34;...',hf:'__HDL_srcfile_8.htm',f:'UVM_tb/scoreboard.sv',l:'40',h:'0',c:'r'}
+,{cr:'m',t:'A',z:'      `uvm_fatal(&#34;SB&#34;, $sformatf(&#34;Invalid reset\\nTransaction: %s\\n&#34;...',hf:'__HDL_srcfile_8.htm',f:'UVM_tb/scoreboard.sv',l:'40',h:'0',c:'r'}
+]}],
+b992:[{dummy:0},
+{anchor:'cvg993',items:[{z:'  `uvm_object_utils(gen_item_seq)',hf:'__HDL_srcfile_11.htm',f:'UVM_tb/sequence.sv',l:'2',c:'R',p:'0.00'}
+,{cr:'m',t:'I',z:'  `uvm_object_utils(gen_item_seq)',hf:'__HDL_srcfile_11.htm',f:'UVM_tb/sequence.sv',l:'2',h:'0',c:'r'}
+,{cr:'m',t:'A',z:'  `uvm_object_utils(gen_item_seq)',hf:'__HDL_srcfile_11.htm',f:'UVM_tb/sequence.sv',l:'2',h:'0',c:'r'}
+]}],
+b997:[{dummy:0},
+{anchor:'cvg998',items:[{z:'  `uvm_object_utils(gen_item_seq)',hf:'__HDL_srcfile_11.htm',f:'UVM_tb/sequence.sv',l:'2',c:'R',p:'0.00'}
+,{cr:'m',t:'I',z:'  `uvm_object_utils(gen_item_seq)',hf:'__HDL_srcfile_11.htm',f:'UVM_tb/sequence.sv',l:'2',h:'0',c:'r'}
+,{cr:'m',t:'A',z:'  `uvm_object_utils(gen_item_seq)',hf:'__HDL_srcfile_11.htm',f:'UVM_tb/sequence.sv',l:'2',h:'0',c:'r'}
+]},
+{anchor:'cvg999',items:[{z:'  `uvm_object_utils(gen_item_seq)',hf:'__HDL_srcfile_11.htm',f:'UVM_tb/sequence.sv',l:'2',c:'R',p:'0.00'}
+,{cr:'m',t:'I',z:'  `uvm_object_utils(gen_item_seq)',hf:'__HDL_srcfile_11.htm',f:'UVM_tb/sequence.sv',l:'2',h:'0',c:'r'}
+,{cr:'m',t:'E',z:'  `uvm_object_utils(gen_item_seq)',hf:'__HDL_srcfile_11.htm',f:'UVM_tb/sequence.sv',l:'2',h:'0',c:'r'}
+]},
+{anchor:'cvg1000',items:[{z:'  `uvm_object_utils(gen_item_seq)',hf:'__HDL_srcfile_11.htm',f:'UVM_tb/sequence.sv',l:'2',c:'R',p:'0.00'}
+,{cr:'m',t:'I',z:'  `uvm_object_utils(gen_item_seq)',hf:'__HDL_srcfile_11.htm',f:'UVM_tb/sequence.sv',l:'2',h:'0',c:'r'}
+,{cr:'m',t:'A',z:'  `uvm_object_utils(gen_item_seq)',hf:'__HDL_srcfile_11.htm',f:'UVM_tb/sequence.sv',l:'2',h:'0',c:'r'}
+]},
+{anchor:'cvg1001',items:[{z:'  `uvm_object_utils(gen_item_seq)',hf:'__HDL_srcfile_11.htm',f:'UVM_tb/sequence.sv',l:'2',c:'R',p:'0.00'}
+,{cr:'m',t:'I',z:'  `uvm_object_utils(gen_item_seq)',hf:'__HDL_srcfile_11.htm',f:'UVM_tb/sequence.sv',l:'2',h:'0',c:'r'}
+,{cr:'m',t:'A',z:'  `uvm_object_utils(gen_item_seq)',hf:'__HDL_srcfile_11.htm',f:'UVM_tb/sequence.sv',l:'2',h:'0',c:'r'}
+]}],
+b1004:[{dummy:0},
+{anchor:'cvg1005',items:[{z:'    `uvm_info(&#34;SEQ&#34;, $sformatf(&#34;Done generation of %0d items&#34;...',hf:'__HDL_srcfile_11.htm',f:'UVM_tb/sequence.sv',l:'20',c:'Y',p:'50.00'}
+,{cr:'c',t:'I',z:'    `uvm_info(&#34;SEQ&#34;, $sformatf(&#34;Done generation of %0d items&#34;...',hf:'__HDL_srcfile_11.htm',f:'UVM_tb/sequence.sv',l:'20',h:'1',c:'g'}
+,{cr:'m',t:'A',z:'    `uvm_info(&#34;SEQ&#34;, $sformatf(&#34;Done generation of %0d items&#34;...',hf:'__HDL_srcfile_11.htm',f:'UVM_tb/sequence.sv',l:'20',h:'0',c:'r'}
+]}],
+b1011:[{dummy:0},
+{anchor:'cvg1012',items:[{z:'    if (!uvm_config_db#(virtual fulladder_if)::get(this, &#34;&#34;, &#34;fulladder_v...',hf:'__HDL_srcfile_12.htm',f:'UVM_tb/test.sv',l:'17',c:'Y',p:'50.00'}
+,{cr:'m',t:'I',z:'    if (!uvm_config_db#(virtual fulladder_if)::get(this, &#34;&#34;, &#34;fulladder_v...',hf:'__HDL_srcfile_12.htm',f:'UVM_tb/test.sv',l:'17',h:'0',c:'r'}
+,{cr:'c',t:'A',z:'    if (!uvm_config_db#(virtual fulladder_if)::get(this, &#34;&#34;, &#34;fulladder_v...',hf:'__HDL_srcfile_12.htm',f:'UVM_tb/test.sv',l:'17',h:'1',c:'g'}
+]},
+{anchor:'cvg1013',items:[{z:'      `uvm_fatal(&#34;TEST&#34;, &#34;Did not get vif&#34;)',hf:'__HDL_srcfile_12.htm',f:'UVM_tb/test.sv',l:'18',c:'R',p:'0.00'}
+,{cr:'m',t:'I',z:'      `uvm_fatal(&#34;TEST&#34;, &#34;Did not get vif&#34;)',hf:'__HDL_srcfile_12.htm',f:'UVM_tb/test.sv',l:'18',h:'0',c:'r'}
+,{cr:'m',t:'A',z:'      `uvm_fatal(&#34;TEST&#34;, &#34;Did not get vif&#34;)',hf:'__HDL_srcfile_12.htm',f:'UVM_tb/test.sv',l:'18',h:'0',c:'r'}
+]}],
+dummyEnd:0
+};
+processBranchesData(g_data);

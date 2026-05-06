@@ -1,0 +1,828 @@
+# //  Questa Sim-64
+# //  Version 10.7c linux_x86_64 Aug 17 2018
+# //
+# //  Copyright 1991-2018 Mentor Graphics Corporation
+# //  All Rights Reserved.
+# //
+# //  QuestaSim and its associated documentation contain trade
+# //  secrets and commercial or financial information that are the property of
+# //  Mentor Graphics Corporation and are privileged, confidential,
+# //  and exempt from disclosure under the Freedom of Information Act,
+# //  5 U.S.C. Section 552. Furthermore, this information
+# //  is prohibited from disclosure under the Trade Secrets Act,
+# //  18 U.S.C. Section 1905.
+# //
+# vsim build.top "+UVM_TESTNAME=scr_test" -voptargs="+acc" 
+# Start time: 20:50:55 on May 04,2025
+# ** Note: (vsim-3812) Design is being optimized...
+# Loading sv_std.std
+# Loading work.scr_if(fast)
+# Loading mtiUvm.uvm_pkg
+# Loading work.scr_pkg(fast)
+# Loading work.top(fast)
+# Loading work.scr_if(fast)
+# Loading work.scr_1dim_core(fast)
+# Loading mtiUvm.questa_uvm_pkg(fast)
+# Loading /home/user/questasim/questasim/uvm-1.1d/linux_x86_64/uvm_dpi.so
+add wave -position insertpoint sim:/top/u0/*
+run -al
+# ----------------------------------------------------------------
+# UVM-1.1d
+# (C) 2007-2013 Mentor Graphics Corporation
+# (C) 2007-2013 Cadence Design Systems, Inc.
+# (C) 2006-2013 Synopsys, Inc.
+# (C) 2011-2013 Cypress Semiconductor Corp.
+# ----------------------------------------------------------------
+# 
+#   ***********       IMPORTANT RELEASE NOTES         ************
+# 
+#   You are using a version of the UVM library that has been compiled
+#   with `UVM_NO_DEPRECATED undefined.
+#   See http://www.eda.org/svdb/view.php?id=3313 for more details.
+# 
+#   You are using a version of the UVM library that has been compiled
+#   with `UVM_OBJECT_MUST_HAVE_CONSTRUCTOR undefined.
+#   See http://www.eda.org/svdb/view.php?id=3770 for more details.
+# 
+#       (Specify +UVM_NO_RELNOTES to turn off this notice)
+# 
+# UVM_INFO verilog_src/questa_uvm_pkg-1.2/src/questa_uvm_pkg.sv(215) @ 0: reporter [Questa UVM] QUESTA_UVM-1.2.3
+# UVM_INFO verilog_src/questa_uvm_pkg-1.2/src/questa_uvm_pkg.sv(216) @ 0: reporter [Questa UVM]  questa_uvm::init(+struct)
+# UVM_INFO @ 0: reporter [RNTST] Running test scr_test...
+# UVM_INFO /home/user/task1_tb/UVM_tb/monitor.sv(47) @ 210: uvm_test_top.e0.a0.m0 [MON] Detected input xact
+# data_in = 0, data_out = 0, init_val = x, scr_en = 1
+# UVM_INFO /home/user/task1_tb/UVM_tb/monitor.sv(47) @ 330: uvm_test_top.e0.a0.m0 [MON] Detected input xact
+# data_in = 1, data_out = 1, init_val = x, scr_en = 1
+# UVM_INFO /home/user/task1_tb/UVM_tb/monitor.sv(47) @ 550: uvm_test_top.e0.a0.m0 [MON] Detected input xact
+# data_in = 0, data_out = 0, init_val = x, scr_en = 1
+# UVM_INFO /home/user/task1_tb/UVM_tb/monitor.sv(47) @ 790: uvm_test_top.e0.a0.m0 [MON] Detected input xact
+# data_in = 1, data_out = 1, init_val = x, scr_en = 1
+# UVM_INFO /home/user/task1_tb/UVM_tb/monitor.sv(47) @ 890: uvm_test_top.e0.a0.m0 [MON] Detected input xact
+# data_in = 1, data_out = 1, init_val = x, scr_en = 1
+# UVM_INFO /home/user/task1_tb/UVM_tb/monitor.sv(47) @ 1030: uvm_test_top.e0.a0.m0 [MON] Detected input xact
+# data_in = 0, data_out = 0, init_val = x, scr_en = 1
+# UVM_INFO /home/user/task1_tb/UVM_tb/monitor.sv(47) @ 1130: uvm_test_top.e0.a0.m0 [MON] Detected input xact
+# data_in = 1, data_out = 1, init_val = x, scr_en = 1
+# UVM_INFO /home/user/task1_tb/UVM_tb/monitor.sv(47) @ 1330: uvm_test_top.e0.a0.m0 [MON] Detected input xact
+# data_in = 0, data_out = 0, init_val = x, scr_en = 1
+# UVM_INFO /home/user/task1_tb/UVM_tb/monitor.sv(47) @ 1390: uvm_test_top.e0.a0.m0 [MON] Detected input xact
+# data_in = 0, data_out = 0, init_val = x, scr_en = 1
+# UVM_INFO /home/user/task1_tb/UVM_tb/monitor.sv(47) @ 1630: uvm_test_top.e0.a0.m0 [MON] Detected input xact
+# data_in = 1, data_out = 1, init_val = x, scr_en = 1
+# UVM_INFO /home/user/task1_tb/UVM_tb/monitor.sv(47) @ 1830: uvm_test_top.e0.a0.m0 [MON] Detected input xact
+# data_in = 1, data_out = 1, init_val = x, scr_en = 1
+# UVM_INFO /home/user/task1_tb/UVM_tb/monitor.sv(47) @ 1990: uvm_test_top.e0.a0.m0 [MON] Detected input xact
+# data_in = 1, data_out = 1, init_val = x, scr_en = 1
+# UVM_INFO /home/user/task1_tb/UVM_tb/monitor.sv(47) @ 2190: uvm_test_top.e0.a0.m0 [MON] Detected input xact
+# data_in = 0, data_out = 0, init_val = x, scr_en = 1
+# UVM_INFO /home/user/task1_tb/UVM_tb/monitor.sv(47) @ 2390: uvm_test_top.e0.a0.m0 [MON] Detected input xact
+# data_in = 1, data_out = 1, init_val = x, scr_en = 1
+# UVM_INFO /home/user/task1_tb/UVM_tb/monitor.sv(47) @ 2450: uvm_test_top.e0.a0.m0 [MON] Detected input xact
+# data_in = 1, data_out = 1, init_val = x, scr_en = 1
+# UVM_INFO /home/user/task1_tb/UVM_tb/monitor.sv(47) @ 2530: uvm_test_top.e0.a0.m0 [MON] Detected input xact
+# data_in = 0, data_out = 0, init_val = x, scr_en = 1
+# UVM_INFO /home/user/task1_tb/UVM_tb/monitor.sv(47) @ 2730: uvm_test_top.e0.a0.m0 [MON] Detected input xact
+# data_in = 0, data_out = 0, init_val = x, scr_en = 1
+# UVM_INFO /home/user/task1_tb/UVM_tb/monitor.sv(47) @ 2950: uvm_test_top.e0.a0.m0 [MON] Detected input xact
+# data_in = 1, data_out = 1, init_val = x, scr_en = 1
+# UVM_INFO /home/user/task1_tb/UVM_tb/monitor.sv(47) @ 2990: uvm_test_top.e0.a0.m0 [MON] Detected input xact
+# data_in = 0, data_out = 1, init_val = x, scr_en = 1
+# UVM_INFO /home/user/task1_tb/UVM_tb/monitor.sv(47) @ 3130: uvm_test_top.e0.a0.m0 [MON] Detected input xact
+# data_in = 0, data_out = 1, init_val = x, scr_en = 1
+# UVM_INFO /home/user/task1_tb/UVM_tb/monitor.sv(47) @ 3230: uvm_test_top.e0.a0.m0 [MON] Detected input xact
+# data_in = 0, data_out = 0, init_val = x, scr_en = 1
+# UVM_INFO /home/user/task1_tb/UVM_tb/monitor.sv(47) @ 3290: uvm_test_top.e0.a0.m0 [MON] Detected input xact
+# data_in = 0, data_out = 0, init_val = x, scr_en = 1
+# UVM_INFO /home/user/task1_tb/UVM_tb/monitor.sv(47) @ 3490: uvm_test_top.e0.a0.m0 [MON] Detected input xact
+# data_in = 1, data_out = 0, init_val = x, scr_en = 1
+# UVM_INFO /home/user/task1_tb/UVM_tb/monitor.sv(47) @ 3590: uvm_test_top.e0.a0.m0 [MON] Detected input xact
+# data_in = 0, data_out = 1, init_val = x, scr_en = 1
+# UVM_INFO /home/user/task1_tb/UVM_tb/monitor.sv(47) @ 3650: uvm_test_top.e0.a0.m0 [MON] Detected input xact
+# data_in = 1, data_out = 1, init_val = x, scr_en = 1
+# UVM_INFO /home/user/task1_tb/UVM_tb/monitor.sv(47) @ 3710: uvm_test_top.e0.a0.m0 [MON] Detected input xact
+# data_in = 1, data_out = 1, init_val = x, scr_en = 1
+# UVM_INFO /home/user/task1_tb/UVM_tb/monitor.sv(47) @ 3850: uvm_test_top.e0.a0.m0 [MON] Detected input xact
+# data_in = 1, data_out = 1, init_val = x, scr_en = 1
+# UVM_INFO /home/user/task1_tb/UVM_tb/monitor.sv(47) @ 3930: uvm_test_top.e0.a0.m0 [MON] Detected input xact
+# data_in = 0, data_out = 1, init_val = x, scr_en = 1
+# UVM_INFO /home/user/task1_tb/UVM_tb/monitor.sv(47) @ 3970: uvm_test_top.e0.a0.m0 [MON] Detected input xact
+# data_in = 0, data_out = 1, init_val = x, scr_en = 1
+# UVM_INFO /home/user/task1_tb/UVM_tb/monitor.sv(47) @ 4210: uvm_test_top.e0.a0.m0 [MON] Detected input xact
+# data_in = 1, data_out = 0, init_val = x, scr_en = 1
+# UVM_INFO /home/user/task1_tb/UVM_tb/monitor.sv(47) @ 4370: uvm_test_top.e0.a0.m0 [MON] Detected input xact
+# data_in = 1, data_out = 0, init_val = x, scr_en = 1
+# UVM_INFO /home/user/task1_tb/UVM_tb/monitor.sv(47) @ 4470: uvm_test_top.e0.a0.m0 [MON] Detected input xact
+# data_in = 1, data_out = 1, init_val = x, scr_en = 1
+# UVM_INFO /home/user/task1_tb/UVM_tb/monitor.sv(47) @ 4610: uvm_test_top.e0.a0.m0 [MON] Detected input xact
+# data_in = 0, data_out = 0, init_val = x, scr_en = 1
+# UVM_INFO /home/user/task1_tb/UVM_tb/monitor.sv(47) @ 4810: uvm_test_top.e0.a0.m0 [MON] Detected input xact
+# data_in = 0, data_out = 1, init_val = x, scr_en = 1
+# UVM_INFO /home/user/task1_tb/UVM_tb/monitor.sv(47) @ 4850: uvm_test_top.e0.a0.m0 [MON] Detected input xact
+# data_in = 1, data_out = 1, init_val = x, scr_en = 1
+# UVM_INFO /home/user/task1_tb/UVM_tb/monitor.sv(47) @ 4990: uvm_test_top.e0.a0.m0 [MON] Detected input xact
+# data_in = 1, data_out = 1, init_val = x, scr_en = 1
+# UVM_INFO /home/user/task1_tb/UVM_tb/monitor.sv(47) @ 5230: uvm_test_top.e0.a0.m0 [MON] Detected input xact
+# data_in = 1, data_out = 1, init_val = x, scr_en = 1
+# UVM_INFO /home/user/task1_tb/UVM_tb/monitor.sv(47) @ 5450: uvm_test_top.e0.a0.m0 [MON] Detected input xact
+# data_in = 0, data_out = 1, init_val = x, scr_en = 1
+# UVM_INFO /home/user/task1_tb/UVM_tb/monitor.sv(47) @ 5670: uvm_test_top.e0.a0.m0 [MON] Detected input xact
+# data_in = 1, data_out = 0, init_val = x, scr_en = 1
+# UVM_INFO /home/user/task1_tb/UVM_tb/monitor.sv(47) @ 5830: uvm_test_top.e0.a0.m0 [MON] Detected input xact
+# data_in = 0, data_out = 1, init_val = x, scr_en = 1
+# UVM_INFO /home/user/task1_tb/UVM_tb/monitor.sv(47) @ 5910: uvm_test_top.e0.a0.m0 [MON] Detected input xact
+# data_in = 0, data_out = 0, init_val = x, scr_en = 1
+# UVM_INFO /home/user/task1_tb/UVM_tb/monitor.sv(47) @ 5970: uvm_test_top.e0.a0.m0 [MON] Detected input xact
+# data_in = 1, data_out = 0, init_val = x, scr_en = 1
+# UVM_INFO /home/user/task1_tb/UVM_tb/monitor.sv(47) @ 6170: uvm_test_top.e0.a0.m0 [MON] Detected input xact
+# data_in = 0, data_out = 0, init_val = x, scr_en = 1
+# UVM_INFO /home/user/task1_tb/UVM_tb/monitor.sv(47) @ 6390: uvm_test_top.e0.a0.m0 [MON] Detected input xact
+# data_in = 1, data_out = 1, init_val = x, scr_en = 1
+# UVM_INFO /home/user/task1_tb/UVM_tb/monitor.sv(47) @ 6490: uvm_test_top.e0.a0.m0 [MON] Detected input xact
+# data_in = 0, data_out = 1, init_val = x, scr_en = 1
+# UVM_INFO /home/user/task1_tb/UVM_tb/monitor.sv(47) @ 6710: uvm_test_top.e0.a0.m0 [MON] Detected input xact
+# data_in = 1, data_out = 1, init_val = x, scr_en = 1
+# UVM_INFO /home/user/task1_tb/UVM_tb/monitor.sv(47) @ 6830: uvm_test_top.e0.a0.m0 [MON] Detected input xact
+# data_in = 0, data_out = 1, init_val = x, scr_en = 1
+# UVM_INFO /home/user/task1_tb/UVM_tb/monitor.sv(47) @ 7030: uvm_test_top.e0.a0.m0 [MON] Detected input xact
+# data_in = 0, data_out = 1, init_val = x, scr_en = 1
+# UVM_INFO /home/user/task1_tb/UVM_tb/monitor.sv(47) @ 7250: uvm_test_top.e0.a0.m0 [MON] Detected input xact
+# data_in = 0, data_out = 1, init_val = x, scr_en = 1
+# UVM_INFO /home/user/task1_tb/UVM_tb/monitor.sv(47) @ 7390: uvm_test_top.e0.a0.m0 [MON] Detected input xact
+# data_in = 1, data_out = 1, init_val = x, scr_en = 1
+# UVM_INFO /home/user/task1_tb/UVM_tb/monitor.sv(47) @ 7570: uvm_test_top.e0.a0.m0 [MON] Detected input xact
+# data_in = 1, data_out = 0, init_val = x, scr_en = 1
+# UVM_INFO /home/user/task1_tb/UVM_tb/monitor.sv(47) @ 7650: uvm_test_top.e0.a0.m0 [MON] Detected input xact
+# data_in = 1, data_out = 1, init_val = x, scr_en = 1
+# UVM_INFO /home/user/task1_tb/UVM_tb/monitor.sv(47) @ 7710: uvm_test_top.e0.a0.m0 [MON] Detected input xact
+# data_in = 1, data_out = 0, init_val = x, scr_en = 1
+# UVM_INFO /home/user/task1_tb/UVM_tb/monitor.sv(47) @ 7830: uvm_test_top.e0.a0.m0 [MON] Detected input xact
+# data_in = 0, data_out = 1, init_val = x, scr_en = 1
+# UVM_INFO /home/user/task1_tb/UVM_tb/monitor.sv(47) @ 8050: uvm_test_top.e0.a0.m0 [MON] Detected input xact
+# data_in = 1, data_out = 1, init_val = x, scr_en = 0
+# UVM_INFO /home/user/task1_tb/UVM_tb/monitor.sv(47) @ 8250: uvm_test_top.e0.a0.m0 [MON] Detected input xact
+# data_in = 0, data_out = 0, init_val = x, scr_en = 1
+# UVM_INFO /home/user/task1_tb/UVM_tb/monitor.sv(47) @ 8430: uvm_test_top.e0.a0.m0 [MON] Detected input xact
+# data_in = 1, data_out = 0, init_val = x, scr_en = 1
+# UVM_INFO /home/user/task1_tb/UVM_tb/monitor.sv(47) @ 8630: uvm_test_top.e0.a0.m0 [MON] Detected input xact
+# data_in = 1, data_out = 0, init_val = x, scr_en = 1
+# UVM_INFO /home/user/task1_tb/UVM_tb/monitor.sv(47) @ 8710: uvm_test_top.e0.a0.m0 [MON] Detected input xact
+# data_in = 1, data_out = 0, init_val = x, scr_en = 1
+# UVM_INFO /home/user/task1_tb/UVM_tb/monitor.sv(47) @ 8810: uvm_test_top.e0.a0.m0 [MON] Detected input xact
+# data_in = 1, data_out = 1, init_val = x, scr_en = 1
+# UVM_INFO /home/user/task1_tb/UVM_tb/monitor.sv(47) @ 9030: uvm_test_top.e0.a0.m0 [MON] Detected input xact
+# data_in = 0, data_out = 1, init_val = x, scr_en = 1
+# UVM_INFO /home/user/task1_tb/UVM_tb/monitor.sv(47) @ 9210: uvm_test_top.e0.a0.m0 [MON] Detected input xact
+# data_in = 0, data_out = 0, init_val = x, scr_en = 1
+# UVM_INFO /home/user/task1_tb/UVM_tb/monitor.sv(47) @ 9390: uvm_test_top.e0.a0.m0 [MON] Detected input xact
+# data_in = 0, data_out = 0, init_val = x, scr_en = 1
+# UVM_INFO /home/user/task1_tb/UVM_tb/monitor.sv(47) @ 9530: uvm_test_top.e0.a0.m0 [MON] Detected input xact
+# data_in = 1, data_out = 1, init_val = x, scr_en = 1
+# UVM_INFO /home/user/task1_tb/UVM_tb/monitor.sv(47) @ 9610: uvm_test_top.e0.a0.m0 [MON] Detected input xact
+# data_in = 0, data_out = 0, init_val = x, scr_en = 1
+# UVM_INFO /home/user/task1_tb/UVM_tb/monitor.sv(47) @ 9850: uvm_test_top.e0.a0.m0 [MON] Detected input xact
+# data_in = 1, data_out = 0, init_val = x, scr_en = 1
+# UVM_INFO /home/user/task1_tb/UVM_tb/monitor.sv(47) @ 9930: uvm_test_top.e0.a0.m0 [MON] Detected input xact
+# data_in = 1, data_out = 0, init_val = x, scr_en = 1
+# UVM_INFO /home/user/task1_tb/UVM_tb/monitor.sv(47) @ 10170: uvm_test_top.e0.a0.m0 [MON] Detected input xact
+# data_in = 0, data_out = 1, init_val = x, scr_en = 1
+# UVM_INFO /home/user/task1_tb/UVM_tb/monitor.sv(47) @ 10290: uvm_test_top.e0.a0.m0 [MON] Detected input xact
+# data_in = 0, data_out = 0, init_val = x, scr_en = 1
+# UVM_INFO /home/user/task1_tb/UVM_tb/monitor.sv(47) @ 10450: uvm_test_top.e0.a0.m0 [MON] Detected input xact
+# data_in = 1, data_out = 0, init_val = x, scr_en = 1
+# UVM_INFO /home/user/task1_tb/UVM_tb/monitor.sv(47) @ 10630: uvm_test_top.e0.a0.m0 [MON] Detected input xact
+# data_in = 1, data_out = 0, init_val = x, scr_en = 1
+# UVM_INFO /home/user/task1_tb/UVM_tb/monitor.sv(47) @ 10770: uvm_test_top.e0.a0.m0 [MON] Detected input xact
+# data_in = 1, data_out = 1, init_val = x, scr_en = 1
+# UVM_INFO /home/user/task1_tb/UVM_tb/monitor.sv(47) @ 10990: uvm_test_top.e0.a0.m0 [MON] Detected input xact
+# data_in = 1, data_out = 0, init_val = x, scr_en = 1
+# UVM_INFO /home/user/task1_tb/UVM_tb/monitor.sv(47) @ 11070: uvm_test_top.e0.a0.m0 [MON] Detected input xact
+# data_in = 1, data_out = 1, init_val = x, scr_en = 1
+# UVM_INFO /home/user/task1_tb/UVM_tb/monitor.sv(47) @ 11170: uvm_test_top.e0.a0.m0 [MON] Detected input xact
+# data_in = 1, data_out = 0, init_val = x, scr_en = 1
+# UVM_INFO /home/user/task1_tb/UVM_tb/monitor.sv(47) @ 11390: uvm_test_top.e0.a0.m0 [MON] Detected input xact
+# data_in = 1, data_out = 0, init_val = x, scr_en = 1
+# UVM_INFO /home/user/task1_tb/UVM_tb/monitor.sv(47) @ 11510: uvm_test_top.e0.a0.m0 [MON] Detected input xact
+# data_in = 0, data_out = 0, init_val = x, scr_en = 1
+# UVM_INFO /home/user/task1_tb/UVM_tb/monitor.sv(47) @ 11690: uvm_test_top.e0.a0.m0 [MON] Detected input xact
+# data_in = 0, data_out = 1, init_val = x, scr_en = 1
+# UVM_INFO /home/user/task1_tb/UVM_tb/monitor.sv(47) @ 11910: uvm_test_top.e0.a0.m0 [MON] Detected input xact
+# data_in = 0, data_out = 1, init_val = x, scr_en = 1
+# UVM_INFO /home/user/task1_tb/UVM_tb/monitor.sv(47) @ 12010: uvm_test_top.e0.a0.m0 [MON] Detected input xact
+# data_in = 1, data_out = 0, init_val = x, scr_en = 1
+# UVM_INFO /home/user/task1_tb/UVM_tb/monitor.sv(47) @ 12210: uvm_test_top.e0.a0.m0 [MON] Detected input xact
+# data_in = 0, data_out = 1, init_val = x, scr_en = 1
+# UVM_INFO /home/user/task1_tb/UVM_tb/monitor.sv(47) @ 12250: uvm_test_top.e0.a0.m0 [MON] Detected input xact
+# data_in = 0, data_out = 0, init_val = x, scr_en = 1
+# UVM_INFO /home/user/task1_tb/UVM_tb/monitor.sv(47) @ 12490: uvm_test_top.e0.a0.m0 [MON] Detected input xact
+# data_in = 1, data_out = 0, init_val = x, scr_en = 1
+# UVM_INFO /home/user/task1_tb/UVM_tb/monitor.sv(47) @ 12670: uvm_test_top.e0.a0.m0 [MON] Detected input xact
+# data_in = 1, data_out = 0, init_val = x, scr_en = 1
+# UVM_INFO /home/user/task1_tb/UVM_tb/monitor.sv(47) @ 12710: uvm_test_top.e0.a0.m0 [MON] Detected input xact
+# data_in = 0, data_out = 0, init_val = x, scr_en = 1
+# UVM_INFO /home/user/task1_tb/UVM_tb/monitor.sv(47) @ 12750: uvm_test_top.e0.a0.m0 [MON] Detected input xact
+# data_in = 0, data_out = 0, init_val = x, scr_en = 1
+# UVM_INFO /home/user/task1_tb/UVM_tb/monitor.sv(47) @ 12850: uvm_test_top.e0.a0.m0 [MON] Detected input xact
+# data_in = 1, data_out = 1, init_val = x, scr_en = 1
+# UVM_INFO /home/user/task1_tb/UVM_tb/monitor.sv(47) @ 12950: uvm_test_top.e0.a0.m0 [MON] Detected input xact
+# data_in = 0, data_out = 0, init_val = x, scr_en = 1
+# UVM_INFO /home/user/task1_tb/UVM_tb/monitor.sv(47) @ 13030: uvm_test_top.e0.a0.m0 [MON] Detected input xact
+# data_in = 1, data_out = 1, init_val = x, scr_en = 1
+# UVM_INFO /home/user/task1_tb/UVM_tb/monitor.sv(47) @ 13190: uvm_test_top.e0.a0.m0 [MON] Detected input xact
+# data_in = 1, data_out = 0, init_val = x, scr_en = 1
+# UVM_INFO /home/user/task1_tb/UVM_tb/monitor.sv(47) @ 13370: uvm_test_top.e0.a0.m0 [MON] Detected input xact
+# data_in = 1, data_out = 0, init_val = x, scr_en = 1
+# UVM_INFO /home/user/task1_tb/UVM_tb/monitor.sv(47) @ 13550: uvm_test_top.e0.a0.m0 [MON] Detected input xact
+# data_in = 1, data_out = 1, init_val = x, scr_en = 1
+# UVM_INFO /home/user/task1_tb/UVM_tb/monitor.sv(47) @ 13670: uvm_test_top.e0.a0.m0 [MON] Detected input xact
+# data_in = 1, data_out = 1, init_val = x, scr_en = 1
+# UVM_INFO /home/user/task1_tb/UVM_tb/monitor.sv(47) @ 13890: uvm_test_top.e0.a0.m0 [MON] Detected input xact
+# data_in = 0, data_out = 0, init_val = x, scr_en = 1
+# UVM_INFO /home/user/task1_tb/UVM_tb/monitor.sv(47) @ 14030: uvm_test_top.e0.a0.m0 [MON] Detected input xact
+# data_in = 1, data_out = 1, init_val = x, scr_en = 1
+# UVM_INFO /home/user/task1_tb/UVM_tb/monitor.sv(47) @ 14250: uvm_test_top.e0.a0.m0 [MON] Detected input xact
+# data_in = 1, data_out = 0, init_val = x, scr_en = 1
+# UVM_INFO /home/user/task1_tb/UVM_tb/monitor.sv(47) @ 14390: uvm_test_top.e0.a0.m0 [MON] Detected input xact
+# data_in = 1, data_out = 1, init_val = x, scr_en = 1
+# UVM_INFO /home/user/task1_tb/UVM_tb/monitor.sv(47) @ 14490: uvm_test_top.e0.a0.m0 [MON] Detected input xact
+# data_in = 1, data_out = 0, init_val = x, scr_en = 1
+# UVM_INFO /home/user/task1_tb/UVM_tb/monitor.sv(47) @ 14670: uvm_test_top.e0.a0.m0 [MON] Detected input xact
+# data_in = 1, data_out = 1, init_val = x, scr_en = 1
+# UVM_INFO /home/user/task1_tb/UVM_tb/monitor.sv(47) @ 14790: uvm_test_top.e0.a0.m0 [MON] Detected input xact
+# data_in = 0, data_out = 0, init_val = x, scr_en = 1
+# UVM_INFO /home/user/task1_tb/UVM_tb/monitor.sv(47) @ 14970: uvm_test_top.e0.a0.m0 [MON] Detected input xact
+# data_in = 1, data_out = 1, init_val = x, scr_en = 1
+# UVM_INFO /home/user/task1_tb/UVM_tb/monitor.sv(47) @ 15150: uvm_test_top.e0.a0.m0 [MON] Detected input xact
+# data_in = 1, data_out = 0, init_val = x, scr_en = 1
+# UVM_INFO /home/user/task1_tb/UVM_tb/monitor.sv(47) @ 15190: uvm_test_top.e0.a0.m0 [MON] Detected input xact
+# data_in = 1, data_out = 0, init_val = x, scr_en = 1
+# UVM_INFO /home/user/task1_tb/UVM_tb/monitor.sv(47) @ 15410: uvm_test_top.e0.a0.m0 [MON] Detected input xact
+# data_in = 0, data_out = 1, init_val = x, scr_en = 1
+# UVM_INFO /home/user/task1_tb/UVM_tb/monitor.sv(47) @ 15510: uvm_test_top.e0.a0.m0 [MON] Detected input xact
+# data_in = 1, data_out = 1, init_val = x, scr_en = 0
+# UVM_INFO /home/user/task1_tb/UVM_tb/monitor.sv(47) @ 15650: uvm_test_top.e0.a0.m0 [MON] Detected input xact
+# data_in = 1, data_out = 1, init_val = x, scr_en = 1
+# UVM_INFO /home/user/task1_tb/UVM_tb/monitor.sv(47) @ 15890: uvm_test_top.e0.a0.m0 [MON] Detected input xact
+# data_in = 0, data_out = 0, init_val = x, scr_en = 1
+# UVM_INFO /home/user/task1_tb/UVM_tb/monitor.sv(47) @ 16070: uvm_test_top.e0.a0.m0 [MON] Detected input xact
+# data_in = 1, data_out = 0, init_val = x, scr_en = 1
+# UVM_INFO /home/user/task1_tb/UVM_tb/monitor.sv(47) @ 16130: uvm_test_top.e0.a0.m0 [MON] Detected input xact
+# data_in = 0, data_out = 0, init_val = x, scr_en = 1
+# UVM_INFO /home/user/task1_tb/UVM_tb/monitor.sv(47) @ 16310: uvm_test_top.e0.a0.m0 [MON] Detected input xact
+# data_in = 1, data_out = 1, init_val = x, scr_en = 1
+# UVM_INFO /home/user/task1_tb/UVM_tb/monitor.sv(47) @ 16370: uvm_test_top.e0.a0.m0 [MON] Detected input xact
+# data_in = 0, data_out = 1, init_val = x, scr_en = 1
+# UVM_INFO /home/user/task1_tb/UVM_tb/monitor.sv(47) @ 16570: uvm_test_top.e0.a0.m0 [MON] Detected input xact
+# data_in = 0, data_out = 1, init_val = x, scr_en = 1
+# UVM_INFO /home/user/task1_tb/UVM_tb/monitor.sv(47) @ 17090: uvm_test_top.e0.a0.m0 [MON] Detected input xact
+# data_in = 0, data_out = 0, init_val = x, scr_en = 1
+# UVM_INFO /home/user/task1_tb/UVM_tb/monitor.sv(47) @ 17270: uvm_test_top.e0.a0.m0 [MON] Detected input xact
+# data_in = 0, data_out = 0, init_val = x, scr_en = 1
+# UVM_INFO /home/user/task1_tb/UVM_tb/monitor.sv(47) @ 17510: uvm_test_top.e0.a0.m0 [MON] Detected input xact
+# data_in = 0, data_out = 0, init_val = x, scr_en = 1
+# UVM_INFO /home/user/task1_tb/UVM_tb/monitor.sv(47) @ 17690: uvm_test_top.e0.a0.m0 [MON] Detected input xact
+# data_in = 1, data_out = 1, init_val = x, scr_en = 1
+# UVM_INFO /home/user/task1_tb/UVM_tb/monitor.sv(47) @ 17870: uvm_test_top.e0.a0.m0 [MON] Detected input xact
+# data_in = 0, data_out = 1, init_val = x, scr_en = 1
+# UVM_INFO /home/user/task1_tb/UVM_tb/monitor.sv(47) @ 18290: uvm_test_top.e0.a0.m0 [MON] Detected input xact
+# data_in = 1, data_out = 1, init_val = x, scr_en = 1
+# UVM_INFO /home/user/task1_tb/UVM_tb/monitor.sv(47) @ 18430: uvm_test_top.e0.a0.m0 [MON] Detected input xact
+# data_in = 1, data_out = 1, init_val = x, scr_en = 1
+# UVM_INFO /home/user/task1_tb/UVM_tb/monitor.sv(47) @ 18470: uvm_test_top.e0.a0.m0 [MON] Detected input xact
+# data_in = 0, data_out = 0, init_val = x, scr_en = 1
+# UVM_INFO /home/user/task1_tb/UVM_tb/monitor.sv(47) @ 18690: uvm_test_top.e0.a0.m0 [MON] Detected input xact
+# data_in = 1, data_out = 0, init_val = x, scr_en = 1
+# UVM_INFO /home/user/task1_tb/UVM_tb/monitor.sv(47) @ 18890: uvm_test_top.e0.a0.m0 [MON] Detected input xact
+# data_in = 1, data_out = 1, init_val = x, scr_en = 1
+# UVM_INFO /home/user/task1_tb/UVM_tb/monitor.sv(47) @ 18950: uvm_test_top.e0.a0.m0 [MON] Detected input xact
+# data_in = 0, data_out = 1, init_val = x, scr_en = 1
+# UVM_INFO /home/user/task1_tb/UVM_tb/monitor.sv(47) @ 19010: uvm_test_top.e0.a0.m0 [MON] Detected input xact
+# data_in = 0, data_out = 0, init_val = x, scr_en = 1
+# UVM_INFO /home/user/task1_tb/UVM_tb/monitor.sv(47) @ 19170: uvm_test_top.e0.a0.m0 [MON] Detected input xact
+# data_in = 0, data_out = 0, init_val = x, scr_en = 0
+# UVM_INFO /home/user/task1_tb/UVM_tb/monitor.sv(47) @ 19370: uvm_test_top.e0.a0.m0 [MON] Detected input xact
+# data_in = 0, data_out = 0, init_val = x, scr_en = 0
+# UVM_INFO /home/user/task1_tb/UVM_tb/monitor.sv(47) @ 19490: uvm_test_top.e0.a0.m0 [MON] Detected input xact
+# data_in = 1, data_out = 0, init_val = x, scr_en = 1
+# UVM_INFO /home/user/task1_tb/UVM_tb/monitor.sv(47) @ 19650: uvm_test_top.e0.a0.m0 [MON] Detected input xact
+# data_in = 1, data_out = 1, init_val = x, scr_en = 1
+# UVM_INFO /home/user/task1_tb/UVM_tb/monitor.sv(47) @ 19730: uvm_test_top.e0.a0.m0 [MON] Detected input xact
+# data_in = 0, data_out = 1, init_val = x, scr_en = 1
+# UVM_INFO /home/user/task1_tb/UVM_tb/monitor.sv(47) @ 19950: uvm_test_top.e0.a0.m0 [MON] Detected input xact
+# data_in = 1, data_out = 0, init_val = x, scr_en = 1
+# UVM_INFO /home/user/task1_tb/UVM_tb/monitor.sv(47) @ 20190: uvm_test_top.e0.a0.m0 [MON] Detected input xact
+# data_in = 1, data_out = 1, init_val = x, scr_en = 1
+# UVM_INFO /home/user/task1_tb/UVM_tb/monitor.sv(47) @ 20230: uvm_test_top.e0.a0.m0 [MON] Detected input xact
+# data_in = 0, data_out = 1, init_val = x, scr_en = 1
+# UVM_INFO /home/user/task1_tb/UVM_tb/monitor.sv(47) @ 20310: uvm_test_top.e0.a0.m0 [MON] Detected input xact
+# data_in = 0, data_out = 0, init_val = x, scr_en = 1
+# UVM_INFO /home/user/task1_tb/UVM_tb/monitor.sv(47) @ 20510: uvm_test_top.e0.a0.m0 [MON] Detected input xact
+# data_in = 1, data_out = 0, init_val = x, scr_en = 1
+# UVM_INFO /home/user/task1_tb/UVM_tb/monitor.sv(47) @ 20730: uvm_test_top.e0.a0.m0 [MON] Detected input xact
+# data_in = 1, data_out = 1, init_val = x, scr_en = 1
+# UVM_INFO /home/user/task1_tb/UVM_tb/monitor.sv(47) @ 20910: uvm_test_top.e0.a0.m0 [MON] Detected input xact
+# data_in = 0, data_out = 0, init_val = x, scr_en = 1
+# UVM_INFO /home/user/task1_tb/UVM_tb/monitor.sv(47) @ 21130: uvm_test_top.e0.a0.m0 [MON] Detected input xact
+# data_in = 1, data_out = 1, init_val = x, scr_en = 1
+# UVM_INFO /home/user/task1_tb/UVM_tb/monitor.sv(47) @ 21190: uvm_test_top.e0.a0.m0 [MON] Detected input xact
+# data_in = 1, data_out = 0, init_val = x, scr_en = 1
+# UVM_INFO /home/user/task1_tb/UVM_tb/monitor.sv(47) @ 21270: uvm_test_top.e0.a0.m0 [MON] Detected input xact
+# data_in = 1, data_out = 0, init_val = x, scr_en = 1
+# UVM_INFO /home/user/task1_tb/UVM_tb/monitor.sv(47) @ 21510: uvm_test_top.e0.a0.m0 [MON] Detected input xact
+# data_in = 0, data_out = 1, init_val = x, scr_en = 1
+# UVM_INFO /home/user/task1_tb/UVM_tb/monitor.sv(47) @ 21670: uvm_test_top.e0.a0.m0 [MON] Detected input xact
+# data_in = 0, data_out = 1, init_val = x, scr_en = 1
+# UVM_INFO /home/user/task1_tb/UVM_tb/monitor.sv(47) @ 21750: uvm_test_top.e0.a0.m0 [MON] Detected input xact
+# data_in = 0, data_out = 0, init_val = x, scr_en = 1
+# UVM_INFO /home/user/task1_tb/UVM_tb/monitor.sv(47) @ 21870: uvm_test_top.e0.a0.m0 [MON] Detected input xact
+# data_in = 0, data_out = 0, init_val = x, scr_en = 1
+# UVM_INFO /home/user/task1_tb/UVM_tb/monitor.sv(47) @ 22010: uvm_test_top.e0.a0.m0 [MON] Detected input xact
+# data_in = 0, data_out = 0, init_val = x, scr_en = 0
+# UVM_INFO /home/user/task1_tb/UVM_tb/monitor.sv(47) @ 22210: uvm_test_top.e0.a0.m0 [MON] Detected input xact
+# data_in = 1, data_out = 1, init_val = x, scr_en = 1
+# UVM_INFO /home/user/task1_tb/UVM_tb/monitor.sv(47) @ 22350: uvm_test_top.e0.a0.m0 [MON] Detected input xact
+# data_in = 0, data_out = 0, init_val = x, scr_en = 1
+# UVM_INFO /home/user/task1_tb/UVM_tb/monitor.sv(47) @ 22550: uvm_test_top.e0.a0.m0 [MON] Detected input xact
+# data_in = 0, data_out = 0, init_val = x, scr_en = 1
+# UVM_INFO /home/user/task1_tb/UVM_tb/monitor.sv(47) @ 22730: uvm_test_top.e0.a0.m0 [MON] Detected input xact
+# data_in = 1, data_out = 1, init_val = x, scr_en = 1
+# UVM_INFO /home/user/task1_tb/UVM_tb/monitor.sv(47) @ 22850: uvm_test_top.e0.a0.m0 [MON] Detected input xact
+# data_in = 1, data_out = 1, init_val = x, scr_en = 1
+# UVM_INFO /home/user/task1_tb/UVM_tb/monitor.sv(47) @ 23030: uvm_test_top.e0.a0.m0 [MON] Detected input xact
+# data_in = 0, data_out = 0, init_val = x, scr_en = 1
+# UVM_INFO /home/user/task1_tb/UVM_tb/monitor.sv(47) @ 23550: uvm_test_top.e0.a0.m0 [MON] Detected input xact
+# data_in = 0, data_out = 0, init_val = x, scr_en = 1
+# UVM_INFO /home/user/task1_tb/UVM_tb/monitor.sv(47) @ 23730: uvm_test_top.e0.a0.m0 [MON] Detected input xact
+# data_in = 0, data_out = 1, init_val = x, scr_en = 1
+# UVM_INFO /home/user/task1_tb/UVM_tb/monitor.sv(47) @ 23970: uvm_test_top.e0.a0.m0 [MON] Detected input xact
+# data_in = 1, data_out = 1, init_val = x, scr_en = 1
+# UVM_INFO /home/user/task1_tb/UVM_tb/monitor.sv(47) @ 24190: uvm_test_top.e0.a0.m0 [MON] Detected input xact
+# data_in = 1, data_out = 1, init_val = x, scr_en = 1
+# UVM_INFO /home/user/task1_tb/UVM_tb/monitor.sv(47) @ 24250: uvm_test_top.e0.a0.m0 [MON] Detected input xact
+# data_in = 1, data_out = 0, init_val = x, scr_en = 1
+# UVM_INFO /home/user/task1_tb/UVM_tb/monitor.sv(47) @ 24390: uvm_test_top.e0.a0.m0 [MON] Detected input xact
+# data_in = 1, data_out = 1, init_val = x, scr_en = 1
+# UVM_INFO /home/user/task1_tb/UVM_tb/monitor.sv(47) @ 24490: uvm_test_top.e0.a0.m0 [MON] Detected input xact
+# data_in = 1, data_out = 0, init_val = x, scr_en = 1
+# UVM_INFO /home/user/task1_tb/UVM_tb/monitor.sv(47) @ 24530: uvm_test_top.e0.a0.m0 [MON] Detected input xact
+# data_in = 1, data_out = 0, init_val = x, scr_en = 1
+# UVM_INFO /home/user/task1_tb/UVM_tb/monitor.sv(47) @ 24610: uvm_test_top.e0.a0.m0 [MON] Detected input xact
+# data_in = 0, data_out = 0, init_val = x, scr_en = 1
+# UVM_INFO /home/user/task1_tb/UVM_tb/monitor.sv(47) @ 24790: uvm_test_top.e0.a0.m0 [MON] Detected input xact
+# data_in = 0, data_out = 1, init_val = x, scr_en = 1
+# UVM_INFO /home/user/task1_tb/UVM_tb/monitor.sv(47) @ 24930: uvm_test_top.e0.a0.m0 [MON] Detected input xact
+# data_in = 0, data_out = 1, init_val = x, scr_en = 1
+# UVM_INFO /home/user/task1_tb/UVM_tb/monitor.sv(47) @ 24970: uvm_test_top.e0.a0.m0 [MON] Detected input xact
+# data_in = 1, data_out = 1, init_val = x, scr_en = 1
+# UVM_INFO /home/user/task1_tb/UVM_tb/monitor.sv(47) @ 25130: uvm_test_top.e0.a0.m0 [MON] Detected input xact
+# data_in = 1, data_out = 0, init_val = x, scr_en = 1
+# UVM_INFO /home/user/task1_tb/UVM_tb/monitor.sv(47) @ 25310: uvm_test_top.e0.a0.m0 [MON] Detected input xact
+# data_in = 0, data_out = 1, init_val = x, scr_en = 1
+# UVM_INFO /home/user/task1_tb/UVM_tb/monitor.sv(47) @ 25530: uvm_test_top.e0.a0.m0 [MON] Detected input xact
+# data_in = 0, data_out = 1, init_val = x, scr_en = 1
+# UVM_INFO /home/user/task1_tb/UVM_tb/monitor.sv(47) @ 25670: uvm_test_top.e0.a0.m0 [MON] Detected input xact
+# data_in = 1, data_out = 0, init_val = x, scr_en = 1
+# UVM_INFO /home/user/task1_tb/UVM_tb/monitor.sv(47) @ 25730: uvm_test_top.e0.a0.m0 [MON] Detected input xact
+# data_in = 1, data_out = 1, init_val = x, scr_en = 1
+# UVM_INFO /home/user/task1_tb/UVM_tb/monitor.sv(47) @ 25910: uvm_test_top.e0.a0.m0 [MON] Detected input xact
+# data_in = 0, data_out = 1, init_val = x, scr_en = 1
+# UVM_INFO /home/user/task1_tb/UVM_tb/monitor.sv(47) @ 26110: uvm_test_top.e0.a0.m0 [MON] Detected input xact
+# data_in = 1, data_out = 0, init_val = x, scr_en = 1
+# UVM_INFO /home/user/task1_tb/UVM_tb/monitor.sv(47) @ 26330: uvm_test_top.e0.a0.m0 [MON] Detected input xact
+# data_in = 0, data_out = 0, init_val = x, scr_en = 1
+# UVM_INFO /home/user/task1_tb/UVM_tb/monitor.sv(47) @ 26530: uvm_test_top.e0.a0.m0 [MON] Detected input xact
+# data_in = 0, data_out = 0, init_val = x, scr_en = 1
+# UVM_INFO /home/user/task1_tb/UVM_tb/monitor.sv(47) @ 26590: uvm_test_top.e0.a0.m0 [MON] Detected input xact
+# data_in = 1, data_out = 1, init_val = x, scr_en = 1
+# UVM_INFO /home/user/task1_tb/UVM_tb/monitor.sv(47) @ 26690: uvm_test_top.e0.a0.m0 [MON] Detected input xact
+# data_in = 1, data_out = 0, init_val = x, scr_en = 1
+# UVM_INFO /home/user/task1_tb/UVM_tb/monitor.sv(47) @ 26930: uvm_test_top.e0.a0.m0 [MON] Detected input xact
+# data_in = 1, data_out = 0, init_val = x, scr_en = 1
+# UVM_INFO /home/user/task1_tb/UVM_tb/monitor.sv(47) @ 27130: uvm_test_top.e0.a0.m0 [MON] Detected input xact
+# data_in = 1, data_out = 1, init_val = x, scr_en = 1
+# UVM_INFO /home/user/task1_tb/UVM_tb/monitor.sv(47) @ 27350: uvm_test_top.e0.a0.m0 [MON] Detected input xact
+# data_in = 1, data_out = 0, init_val = x, scr_en = 1
+# UVM_INFO /home/user/task1_tb/UVM_tb/monitor.sv(47) @ 27510: uvm_test_top.e0.a0.m0 [MON] Detected input xact
+# data_in = 1, data_out = 1, init_val = x, scr_en = 1
+# UVM_INFO /home/user/task1_tb/UVM_tb/monitor.sv(47) @ 27710: uvm_test_top.e0.a0.m0 [MON] Detected input xact
+# data_in = 1, data_out = 1, init_val = x, scr_en = 1
+# UVM_INFO /home/user/task1_tb/UVM_tb/monitor.sv(47) @ 27890: uvm_test_top.e0.a0.m0 [MON] Detected input xact
+# data_in = 0, data_out = 1, init_val = x, scr_en = 1
+# UVM_INFO /home/user/task1_tb/UVM_tb/monitor.sv(47) @ 28090: uvm_test_top.e0.a0.m0 [MON] Detected input xact
+# data_in = 0, data_out = 0, init_val = x, scr_en = 1
+# UVM_INFO /home/user/task1_tb/UVM_tb/monitor.sv(47) @ 28210: uvm_test_top.e0.a0.m0 [MON] Detected input xact
+# data_in = 1, data_out = 1, init_val = x, scr_en = 1
+# UVM_INFO /home/user/task1_tb/UVM_tb/monitor.sv(47) @ 28390: uvm_test_top.e0.a0.m0 [MON] Detected input xact
+# data_in = 1, data_out = 1, init_val = x, scr_en = 1
+# UVM_INFO /home/user/task1_tb/UVM_tb/monitor.sv(47) @ 28570: uvm_test_top.e0.a0.m0 [MON] Detected input xact
+# data_in = 0, data_out = 0, init_val = x, scr_en = 1
+# UVM_INFO /home/user/task1_tb/UVM_tb/monitor.sv(47) @ 28690: uvm_test_top.e0.a0.m0 [MON] Detected input xact
+# data_in = 1, data_out = 0, init_val = x, scr_en = 1
+# UVM_INFO /home/user/task1_tb/UVM_tb/monitor.sv(47) @ 28770: uvm_test_top.e0.a0.m0 [MON] Detected input xact
+# data_in = 1, data_out = 1, init_val = x, scr_en = 1
+# UVM_INFO /home/user/task1_tb/UVM_tb/monitor.sv(47) @ 28910: uvm_test_top.e0.a0.m0 [MON] Detected input xact
+# data_in = 0, data_out = 0, init_val = x, scr_en = 0
+# UVM_INFO /home/user/task1_tb/UVM_tb/monitor.sv(47) @ 29070: uvm_test_top.e0.a0.m0 [MON] Detected input xact
+# data_in = 0, data_out = 0, init_val = x, scr_en = 1
+# UVM_INFO /home/user/task1_tb/UVM_tb/monitor.sv(47) @ 29230: uvm_test_top.e0.a0.m0 [MON] Detected input xact
+# data_in = 1, data_out = 0, init_val = x, scr_en = 1
+# UVM_INFO /home/user/task1_tb/UVM_tb/monitor.sv(47) @ 29450: uvm_test_top.e0.a0.m0 [MON] Detected input xact
+# data_in = 1, data_out = 1, init_val = x, scr_en = 1
+# UVM_INFO /home/user/task1_tb/UVM_tb/monitor.sv(47) @ 29630: uvm_test_top.e0.a0.m0 [MON] Detected input xact
+# data_in = 1, data_out = 1, init_val = x, scr_en = 0
+# UVM_INFO /home/user/task1_tb/UVM_tb/monitor.sv(47) @ 29810: uvm_test_top.e0.a0.m0 [MON] Detected input xact
+# data_in = 0, data_out = 0, init_val = x, scr_en = 1
+# UVM_INFO /home/user/task1_tb/UVM_tb/monitor.sv(47) @ 29950: uvm_test_top.e0.a0.m0 [MON] Detected input xact
+# data_in = 0, data_out = 1, init_val = x, scr_en = 1
+# UVM_INFO /home/user/task1_tb/UVM_tb/monitor.sv(47) @ 30090: uvm_test_top.e0.a0.m0 [MON] Detected input xact
+# data_in = 0, data_out = 1, init_val = x, scr_en = 1
+# UVM_INFO /home/user/task1_tb/UVM_tb/monitor.sv(47) @ 30250: uvm_test_top.e0.a0.m0 [MON] Detected input xact
+# data_in = 0, data_out = 0, init_val = x, scr_en = 1
+# UVM_INFO /home/user/task1_tb/UVM_tb/monitor.sv(47) @ 30310: uvm_test_top.e0.a0.m0 [MON] Detected input xact
+# data_in = 0, data_out = 0, init_val = x, scr_en = 1
+# UVM_INFO /home/user/task1_tb/UVM_tb/monitor.sv(47) @ 30470: uvm_test_top.e0.a0.m0 [MON] Detected input xact
+# data_in = 1, data_out = 1, init_val = x, scr_en = 1
+# UVM_INFO /home/user/task1_tb/UVM_tb/monitor.sv(47) @ 30530: uvm_test_top.e0.a0.m0 [MON] Detected input xact
+# data_in = 1, data_out = 1, init_val = x, scr_en = 1
+# UVM_INFO /home/user/task1_tb/UVM_tb/monitor.sv(47) @ 30630: uvm_test_top.e0.a0.m0 [MON] Detected input xact
+# data_in = 1, data_out = 0, init_val = x, scr_en = 1
+# UVM_INFO /home/user/task1_tb/UVM_tb/monitor.sv(47) @ 30830: uvm_test_top.e0.a0.m0 [MON] Detected input xact
+# data_in = 1, data_out = 1, init_val = x, scr_en = 1
+# UVM_INFO /home/user/task1_tb/UVM_tb/monitor.sv(47) @ 31070: uvm_test_top.e0.a0.m0 [MON] Detected input xact
+# data_in = 0, data_out = 1, init_val = x, scr_en = 1
+# UVM_INFO /home/user/task1_tb/UVM_tb/monitor.sv(47) @ 31230: uvm_test_top.e0.a0.m0 [MON] Detected input xact
+# data_in = 0, data_out = 0, init_val = x, scr_en = 1
+# UVM_INFO /home/user/task1_tb/UVM_tb/monitor.sv(47) @ 31470: uvm_test_top.e0.a0.m0 [MON] Detected input xact
+# data_in = 1, data_out = 1, init_val = x, scr_en = 1
+# UVM_INFO /home/user/task1_tb/UVM_tb/monitor.sv(47) @ 31630: uvm_test_top.e0.a0.m0 [MON] Detected input xact
+# data_in = 1, data_out = 1, init_val = x, scr_en = 1
+# UVM_INFO /home/user/task1_tb/UVM_tb/monitor.sv(47) @ 31870: uvm_test_top.e0.a0.m0 [MON] Detected input xact
+# data_in = 1, data_out = 0, init_val = x, scr_en = 1
+# UVM_INFO /home/user/task1_tb/UVM_tb/monitor.sv(47) @ 32090: uvm_test_top.e0.a0.m0 [MON] Detected input xact
+# data_in = 1, data_out = 0, init_val = x, scr_en = 1
+# UVM_INFO /home/user/task1_tb/UVM_tb/monitor.sv(47) @ 32270: uvm_test_top.e0.a0.m0 [MON] Detected input xact
+# data_in = 1, data_out = 0, init_val = x, scr_en = 1
+# UVM_INFO /home/user/task1_tb/UVM_tb/monitor.sv(47) @ 32410: uvm_test_top.e0.a0.m0 [MON] Detected input xact
+# data_in = 0, data_out = 1, init_val = x, scr_en = 1
+# UVM_INFO /home/user/task1_tb/UVM_tb/monitor.sv(47) @ 32470: uvm_test_top.e0.a0.m0 [MON] Detected input xact
+# data_in = 1, data_out = 1, init_val = x, scr_en = 1
+# UVM_INFO /home/user/task1_tb/UVM_tb/monitor.sv(47) @ 32550: uvm_test_top.e0.a0.m0 [MON] Detected input xact
+# data_in = 0, data_out = 1, init_val = x, scr_en = 1
+# UVM_INFO /home/user/task1_tb/UVM_tb/monitor.sv(47) @ 32750: uvm_test_top.e0.a0.m0 [MON] Detected input xact
+# data_in = 0, data_out = 0, init_val = x, scr_en = 1
+# UVM_INFO /home/user/task1_tb/UVM_tb/monitor.sv(47) @ 32990: uvm_test_top.e0.a0.m0 [MON] Detected input xact
+# data_in = 0, data_out = 0, init_val = x, scr_en = 1
+# UVM_INFO /home/user/task1_tb/UVM_tb/monitor.sv(47) @ 33230: uvm_test_top.e0.a0.m0 [MON] Detected input xact
+# data_in = 1, data_out = 1, init_val = x, scr_en = 0
+# UVM_INFO /home/user/task1_tb/UVM_tb/monitor.sv(47) @ 33370: uvm_test_top.e0.a0.m0 [MON] Detected input xact
+# data_in = 1, data_out = 0, init_val = x, scr_en = 1
+# UVM_INFO /home/user/task1_tb/UVM_tb/monitor.sv(47) @ 33490: uvm_test_top.e0.a0.m0 [MON] Detected input xact
+# data_in = 0, data_out = 1, init_val = x, scr_en = 1
+# UVM_INFO /home/user/task1_tb/UVM_tb/monitor.sv(47) @ 33630: uvm_test_top.e0.a0.m0 [MON] Detected input xact
+# data_in = 1, data_out = 0, init_val = x, scr_en = 1
+# UVM_INFO /home/user/task1_tb/UVM_tb/monitor.sv(47) @ 33790: uvm_test_top.e0.a0.m0 [MON] Detected input xact
+# data_in = 0, data_out = 0, init_val = x, scr_en = 1
+# UVM_INFO /home/user/task1_tb/UVM_tb/monitor.sv(47) @ 33910: uvm_test_top.e0.a0.m0 [MON] Detected input xact
+# data_in = 1, data_out = 0, init_val = x, scr_en = 1
+# UVM_INFO /home/user/task1_tb/UVM_tb/monitor.sv(47) @ 33970: uvm_test_top.e0.a0.m0 [MON] Detected input xact
+# data_in = 1, data_out = 1, init_val = x, scr_en = 1
+# UVM_INFO /home/user/task1_tb/UVM_tb/monitor.sv(47) @ 34050: uvm_test_top.e0.a0.m0 [MON] Detected input xact
+# data_in = 1, data_out = 1, init_val = x, scr_en = 1
+# UVM_INFO /home/user/task1_tb/UVM_tb/monitor.sv(47) @ 34270: uvm_test_top.e0.a0.m0 [MON] Detected input xact
+# data_in = 0, data_out = 1, init_val = x, scr_en = 1
+# UVM_INFO /home/user/task1_tb/UVM_tb/monitor.sv(47) @ 34410: uvm_test_top.e0.a0.m0 [MON] Detected input xact
+# data_in = 1, data_out = 1, init_val = x, scr_en = 1
+# UVM_INFO /home/user/task1_tb/UVM_tb/monitor.sv(47) @ 34590: uvm_test_top.e0.a0.m0 [MON] Detected input xact
+# data_in = 1, data_out = 1, init_val = x, scr_en = 1
+# UVM_INFO /home/user/task1_tb/UVM_tb/monitor.sv(47) @ 34830: uvm_test_top.e0.a0.m0 [MON] Detected input xact
+# data_in = 0, data_out = 0, init_val = x, scr_en = 1
+# UVM_INFO /home/user/task1_tb/UVM_tb/monitor.sv(47) @ 34930: uvm_test_top.e0.a0.m0 [MON] Detected input xact
+# data_in = 0, data_out = 1, init_val = x, scr_en = 1
+# UVM_INFO /home/user/task1_tb/UVM_tb/monitor.sv(47) @ 35050: uvm_test_top.e0.a0.m0 [MON] Detected input xact
+# data_in = 0, data_out = 0, init_val = x, scr_en = 1
+# UVM_INFO /home/user/task1_tb/UVM_tb/monitor.sv(47) @ 35090: uvm_test_top.e0.a0.m0 [MON] Detected input xact
+# data_in = 0, data_out = 1, init_val = x, scr_en = 1
+# UVM_INFO /home/user/task1_tb/UVM_tb/monitor.sv(47) @ 35250: uvm_test_top.e0.a0.m0 [MON] Detected input xact
+# data_in = 1, data_out = 0, init_val = x, scr_en = 1
+# UVM_INFO /home/user/task1_tb/UVM_tb/monitor.sv(47) @ 35470: uvm_test_top.e0.a0.m0 [MON] Detected input xact
+# data_in = 1, data_out = 1, init_val = x, scr_en = 1
+# UVM_INFO /home/user/task1_tb/UVM_tb/monitor.sv(47) @ 35630: uvm_test_top.e0.a0.m0 [MON] Detected input xact
+# data_in = 0, data_out = 0, init_val = x, scr_en = 1
+# UVM_INFO /home/user/task1_tb/UVM_tb/monitor.sv(47) @ 35810: uvm_test_top.e0.a0.m0 [MON] Detected input xact
+# data_in = 1, data_out = 0, init_val = x, scr_en = 1
+# UVM_INFO /home/user/task1_tb/UVM_tb/monitor.sv(47) @ 35950: uvm_test_top.e0.a0.m0 [MON] Detected input xact
+# data_in = 1, data_out = 1, init_val = x, scr_en = 1
+# UVM_INFO /home/user/task1_tb/UVM_tb/monitor.sv(47) @ 36150: uvm_test_top.e0.a0.m0 [MON] Detected input xact
+# data_in = 0, data_out = 1, init_val = x, scr_en = 1
+# UVM_INFO /home/user/task1_tb/UVM_tb/monitor.sv(47) @ 36190: uvm_test_top.e0.a0.m0 [MON] Detected input xact
+# data_in = 0, data_out = 0, init_val = x, scr_en = 0
+# UVM_INFO /home/user/task1_tb/UVM_tb/monitor.sv(47) @ 36290: uvm_test_top.e0.a0.m0 [MON] Detected input xact
+# data_in = 1, data_out = 0, init_val = x, scr_en = 1
+# UVM_INFO /home/user/task1_tb/UVM_tb/monitor.sv(47) @ 36470: uvm_test_top.e0.a0.m0 [MON] Detected input xact
+# data_in = 1, data_out = 1, init_val = x, scr_en = 1
+# UVM_INFO /home/user/task1_tb/UVM_tb/monitor.sv(47) @ 36510: uvm_test_top.e0.a0.m0 [MON] Detected input xact
+# data_in = 0, data_out = 1, init_val = x, scr_en = 1
+# UVM_INFO /home/user/task1_tb/UVM_tb/monitor.sv(47) @ 36710: uvm_test_top.e0.a0.m0 [MON] Detected input xact
+# data_in = 1, data_out = 0, init_val = x, scr_en = 1
+# UVM_INFO /home/user/task1_tb/UVM_tb/monitor.sv(47) @ 36890: uvm_test_top.e0.a0.m0 [MON] Detected input xact
+# data_in = 1, data_out = 1, init_val = x, scr_en = 0
+# UVM_INFO /home/user/task1_tb/UVM_tb/monitor.sv(47) @ 36990: uvm_test_top.e0.a0.m0 [MON] Detected input xact
+# data_in = 1, data_out = 0, init_val = x, scr_en = 1
+# UVM_INFO /home/user/task1_tb/UVM_tb/monitor.sv(47) @ 37030: uvm_test_top.e0.a0.m0 [MON] Detected input xact
+# data_in = 0, data_out = 0, init_val = x, scr_en = 1
+# UVM_INFO /home/user/task1_tb/UVM_tb/monitor.sv(47) @ 37150: uvm_test_top.e0.a0.m0 [MON] Detected input xact
+# data_in = 0, data_out = 0, init_val = x, scr_en = 0
+# UVM_INFO /home/user/task1_tb/UVM_tb/monitor.sv(47) @ 37190: uvm_test_top.e0.a0.m0 [MON] Detected input xact
+# data_in = 1, data_out = 0, init_val = x, scr_en = 1
+# UVM_INFO /home/user/task1_tb/UVM_tb/monitor.sv(47) @ 37430: uvm_test_top.e0.a0.m0 [MON] Detected input xact
+# data_in = 0, data_out = 0, init_val = x, scr_en = 1
+# UVM_INFO /home/user/task1_tb/UVM_tb/monitor.sv(47) @ 37530: uvm_test_top.e0.a0.m0 [MON] Detected input xact
+# data_in = 0, data_out = 1, init_val = x, scr_en = 1
+# UVM_INFO /home/user/task1_tb/UVM_tb/monitor.sv(47) @ 37770: uvm_test_top.e0.a0.m0 [MON] Detected input xact
+# data_in = 0, data_out = 0, init_val = x, scr_en = 1
+# UVM_INFO /home/user/task1_tb/UVM_tb/monitor.sv(47) @ 37850: uvm_test_top.e0.a0.m0 [MON] Detected input xact
+# data_in = 0, data_out = 0, init_val = x, scr_en = 1
+# UVM_INFO /home/user/task1_tb/UVM_tb/monitor.sv(47) @ 37950: uvm_test_top.e0.a0.m0 [MON] Detected input xact
+# data_in = 0, data_out = 0, init_val = x, scr_en = 1
+# UVM_INFO /home/user/task1_tb/UVM_tb/monitor.sv(47) @ 38130: uvm_test_top.e0.a0.m0 [MON] Detected input xact
+# data_in = 1, data_out = 1, init_val = x, scr_en = 1
+# UVM_INFO /home/user/task1_tb/UVM_tb/monitor.sv(47) @ 38190: uvm_test_top.e0.a0.m0 [MON] Detected input xact
+# data_in = 0, data_out = 1, init_val = x, scr_en = 1
+# UVM_INFO /home/user/task1_tb/UVM_tb/monitor.sv(47) @ 38250: uvm_test_top.e0.a0.m0 [MON] Detected input xact
+# data_in = 0, data_out = 0, init_val = x, scr_en = 1
+# UVM_INFO /home/user/task1_tb/UVM_tb/monitor.sv(47) @ 38410: uvm_test_top.e0.a0.m0 [MON] Detected input xact
+# data_in = 0, data_out = 1, init_val = x, scr_en = 1
+# UVM_INFO /home/user/task1_tb/UVM_tb/monitor.sv(47) @ 38450: uvm_test_top.e0.a0.m0 [MON] Detected input xact
+# data_in = 1, data_out = 0, init_val = x, scr_en = 1
+# UVM_INFO /home/user/task1_tb/UVM_tb/monitor.sv(47) @ 38650: uvm_test_top.e0.a0.m0 [MON] Detected input xact
+# data_in = 1, data_out = 0, init_val = x, scr_en = 1
+# UVM_INFO /home/user/task1_tb/UVM_tb/monitor.sv(47) @ 38750: uvm_test_top.e0.a0.m0 [MON] Detected input xact
+# data_in = 1, data_out = 0, init_val = x, scr_en = 1
+# UVM_INFO /home/user/task1_tb/UVM_tb/monitor.sv(47) @ 38950: uvm_test_top.e0.a0.m0 [MON] Detected input xact
+# data_in = 1, data_out = 1, init_val = x, scr_en = 1
+# UVM_INFO /home/user/task1_tb/UVM_tb/monitor.sv(47) @ 39030: uvm_test_top.e0.a0.m0 [MON] Detected input xact
+# data_in = 0, data_out = 1, init_val = x, scr_en = 1
+# UVM_INFO /home/user/task1_tb/UVM_tb/monitor.sv(47) @ 39070: uvm_test_top.e0.a0.m0 [MON] Detected input xact
+# data_in = 1, data_out = 0, init_val = x, scr_en = 1
+# UVM_INFO /home/user/task1_tb/UVM_tb/monitor.sv(47) @ 39250: uvm_test_top.e0.a0.m0 [MON] Detected input xact
+# data_in = 0, data_out = 0, init_val = x, scr_en = 1
+# UVM_INFO /home/user/task1_tb/UVM_tb/monitor.sv(47) @ 39330: uvm_test_top.e0.a0.m0 [MON] Detected input xact
+# data_in = 0, data_out = 1, init_val = x, scr_en = 1
+# UVM_INFO /home/user/task1_tb/UVM_tb/monitor.sv(47) @ 39430: uvm_test_top.e0.a0.m0 [MON] Detected input xact
+# data_in = 0, data_out = 0, init_val = x, scr_en = 1
+# UVM_INFO /home/user/task1_tb/UVM_tb/monitor.sv(47) @ 39590: uvm_test_top.e0.a0.m0 [MON] Detected input xact
+# data_in = 1, data_out = 0, init_val = x, scr_en = 1
+# UVM_INFO /home/user/task1_tb/UVM_tb/monitor.sv(47) @ 39630: uvm_test_top.e0.a0.m0 [MON] Detected input xact
+# data_in = 1, data_out = 0, init_val = x, scr_en = 1
+# UVM_INFO /home/user/task1_tb/UVM_tb/monitor.sv(47) @ 39870: uvm_test_top.e0.a0.m0 [MON] Detected input xact
+# data_in = 0, data_out = 0, init_val = x, scr_en = 1
+# UVM_INFO /home/user/task1_tb/UVM_tb/monitor.sv(47) @ 40110: uvm_test_top.e0.a0.m0 [MON] Detected input xact
+# data_in = 0, data_out = 1, init_val = x, scr_en = 1
+# UVM_INFO /home/user/task1_tb/UVM_tb/monitor.sv(47) @ 40230: uvm_test_top.e0.a0.m0 [MON] Detected input xact
+# data_in = 1, data_out = 0, init_val = x, scr_en = 1
+# UVM_INFO /home/user/task1_tb/UVM_tb/monitor.sv(47) @ 40730: uvm_test_top.e0.a0.m0 [MON] Detected input xact
+# data_in = 1, data_out = 1, init_val = x, scr_en = 1
+# UVM_INFO /home/user/task1_tb/UVM_tb/monitor.sv(47) @ 40830: uvm_test_top.e0.a0.m0 [MON] Detected input xact
+# data_in = 0, data_out = 0, init_val = x, scr_en = 1
+# UVM_INFO /home/user/task1_tb/UVM_tb/monitor.sv(47) @ 40910: uvm_test_top.e0.a0.m0 [MON] Detected input xact
+# data_in = 0, data_out = 0, init_val = x, scr_en = 1
+# UVM_INFO /home/user/task1_tb/UVM_tb/monitor.sv(47) @ 41010: uvm_test_top.e0.a0.m0 [MON] Detected input xact
+# data_in = 1, data_out = 1, init_val = x, scr_en = 1
+# UVM_INFO /home/user/task1_tb/UVM_tb/monitor.sv(47) @ 41130: uvm_test_top.e0.a0.m0 [MON] Detected input xact
+# data_in = 0, data_out = 0, init_val = x, scr_en = 1
+# UVM_INFO /home/user/task1_tb/UVM_tb/monitor.sv(47) @ 41250: uvm_test_top.e0.a0.m0 [MON] Detected input xact
+# data_in = 0, data_out = 0, init_val = x, scr_en = 1
+# UVM_INFO /home/user/task1_tb/UVM_tb/monitor.sv(47) @ 41310: uvm_test_top.e0.a0.m0 [MON] Detected input xact
+# data_in = 1, data_out = 1, init_val = x, scr_en = 1
+# UVM_INFO /home/user/task1_tb/UVM_tb/monitor.sv(47) @ 41390: uvm_test_top.e0.a0.m0 [MON] Detected input xact
+# data_in = 1, data_out = 1, init_val = x, scr_en = 1
+# UVM_INFO /home/user/task1_tb/UVM_tb/monitor.sv(47) @ 41570: uvm_test_top.e0.a0.m0 [MON] Detected input xact
+# data_in = 0, data_out = 0, init_val = x, scr_en = 1
+# UVM_INFO /home/user/task1_tb/UVM_tb/monitor.sv(47) @ 41690: uvm_test_top.e0.a0.m0 [MON] Detected input xact
+# data_in = 0, data_out = 0, init_val = x, scr_en = 1
+# UVM_INFO /home/user/task1_tb/UVM_tb/monitor.sv(47) @ 41750: uvm_test_top.e0.a0.m0 [MON] Detected input xact
+# data_in = 0, data_out = 1, init_val = x, scr_en = 1
+# UVM_INFO /home/user/task1_tb/UVM_tb/monitor.sv(47) @ 41890: uvm_test_top.e0.a0.m0 [MON] Detected input xact
+# data_in = 0, data_out = 0, init_val = x, scr_en = 1
+# UVM_INFO /home/user/task1_tb/UVM_tb/monitor.sv(47) @ 42130: uvm_test_top.e0.a0.m0 [MON] Detected input xact
+# data_in = 1, data_out = 0, init_val = x, scr_en = 1
+# UVM_INFO /home/user/task1_tb/UVM_tb/monitor.sv(47) @ 42190: uvm_test_top.e0.a0.m0 [MON] Detected input xact
+# data_in = 0, data_out = 0, init_val = x, scr_en = 1
+# UVM_INFO /home/user/task1_tb/UVM_tb/monitor.sv(47) @ 42410: uvm_test_top.e0.a0.m0 [MON] Detected input xact
+# data_in = 0, data_out = 1, init_val = x, scr_en = 1
+# UVM_INFO /home/user/task1_tb/UVM_tb/monitor.sv(47) @ 42650: uvm_test_top.e0.a0.m0 [MON] Detected input xact
+# data_in = 0, data_out = 0, init_val = x, scr_en = 1
+# UVM_INFO /home/user/task1_tb/UVM_tb/monitor.sv(47) @ 42870: uvm_test_top.e0.a0.m0 [MON] Detected input xact
+# data_in = 0, data_out = 1, init_val = x, scr_en = 1
+# UVM_INFO /home/user/task1_tb/UVM_tb/monitor.sv(47) @ 43010: uvm_test_top.e0.a0.m0 [MON] Detected input xact
+# data_in = 1, data_out = 0, init_val = x, scr_en = 1
+# UVM_INFO /home/user/task1_tb/UVM_tb/monitor.sv(47) @ 43050: uvm_test_top.e0.a0.m0 [MON] Detected input xact
+# data_in = 1, data_out = 0, init_val = x, scr_en = 1
+# UVM_INFO /home/user/task1_tb/UVM_tb/monitor.sv(47) @ 43230: uvm_test_top.e0.a0.m0 [MON] Detected input xact
+# data_in = 1, data_out = 0, init_val = x, scr_en = 1
+# UVM_INFO /home/user/task1_tb/UVM_tb/monitor.sv(47) @ 43310: uvm_test_top.e0.a0.m0 [MON] Detected input xact
+# data_in = 1, data_out = 0, init_val = x, scr_en = 1
+# UVM_INFO /home/user/task1_tb/UVM_tb/monitor.sv(47) @ 43370: uvm_test_top.e0.a0.m0 [MON] Detected input xact
+# data_in = 1, data_out = 1, init_val = x, scr_en = 0
+# UVM_INFO /home/user/task1_tb/UVM_tb/monitor.sv(47) @ 43430: uvm_test_top.e0.a0.m0 [MON] Detected input xact
+# data_in = 1, data_out = 0, init_val = x, scr_en = 1
+# UVM_INFO /home/user/task1_tb/UVM_tb/monitor.sv(47) @ 43650: uvm_test_top.e0.a0.m0 [MON] Detected input xact
+# data_in = 1, data_out = 1, init_val = x, scr_en = 1
+# UVM_INFO /home/user/task1_tb/UVM_tb/monitor.sv(47) @ 43790: uvm_test_top.e0.a0.m0 [MON] Detected input xact
+# data_in = 1, data_out = 1, init_val = x, scr_en = 1
+# UVM_INFO /home/user/task1_tb/UVM_tb/monitor.sv(47) @ 43990: uvm_test_top.e0.a0.m0 [MON] Detected input xact
+# data_in = 1, data_out = 1, init_val = x, scr_en = 1
+# UVM_INFO /home/user/task1_tb/UVM_tb/monitor.sv(47) @ 44030: uvm_test_top.e0.a0.m0 [MON] Detected input xact
+# data_in = 0, data_out = 0, init_val = x, scr_en = 1
+# UVM_INFO /home/user/task1_tb/UVM_tb/monitor.sv(47) @ 44250: uvm_test_top.e0.a0.m0 [MON] Detected input xact
+# data_in = 1, data_out = 0, init_val = x, scr_en = 1
+# UVM_INFO /home/user/task1_tb/UVM_tb/monitor.sv(47) @ 44470: uvm_test_top.e0.a0.m0 [MON] Detected input xact
+# data_in = 1, data_out = 0, init_val = x, scr_en = 1
+# UVM_INFO /home/user/task1_tb/UVM_tb/monitor.sv(47) @ 44570: uvm_test_top.e0.a0.m0 [MON] Detected input xact
+# data_in = 1, data_out = 0, init_val = x, scr_en = 1
+# UVM_INFO /home/user/task1_tb/UVM_tb/monitor.sv(47) @ 44710: uvm_test_top.e0.a0.m0 [MON] Detected input xact
+# data_in = 1, data_out = 1, init_val = x, scr_en = 1
+# UVM_INFO /home/user/task1_tb/UVM_tb/monitor.sv(47) @ 44830: uvm_test_top.e0.a0.m0 [MON] Detected input xact
+# data_in = 1, data_out = 1, init_val = x, scr_en = 0
+# UVM_INFO /home/user/task1_tb/UVM_tb/monitor.sv(47) @ 45010: uvm_test_top.e0.a0.m0 [MON] Detected input xact
+# data_in = 1, data_out = 0, init_val = x, scr_en = 1
+# UVM_INFO /home/user/task1_tb/UVM_tb/monitor.sv(47) @ 45150: uvm_test_top.e0.a0.m0 [MON] Detected input xact
+# data_in = 0, data_out = 0, init_val = x, scr_en = 1
+# UVM_INFO /home/user/task1_tb/UVM_tb/monitor.sv(47) @ 45390: uvm_test_top.e0.a0.m0 [MON] Detected input xact
+# data_in = 0, data_out = 1, init_val = x, scr_en = 1
+# UVM_INFO /home/user/task1_tb/UVM_tb/monitor.sv(47) @ 45630: uvm_test_top.e0.a0.m0 [MON] Detected input xact
+# data_in = 1, data_out = 0, init_val = x, scr_en = 1
+# UVM_INFO /home/user/task1_tb/UVM_tb/monitor.sv(47) @ 45670: uvm_test_top.e0.a0.m0 [MON] Detected input xact
+# data_in = 0, data_out = 0, init_val = x, scr_en = 1
+# UVM_INFO /home/user/task1_tb/UVM_tb/monitor.sv(47) @ 45850: uvm_test_top.e0.a0.m0 [MON] Detected input xact
+# data_in = 1, data_out = 0, init_val = x, scr_en = 1
+# UVM_INFO /home/user/task1_tb/UVM_tb/monitor.sv(47) @ 45990: uvm_test_top.e0.a0.m0 [MON] Detected input xact
+# data_in = 0, data_out = 0, init_val = x, scr_en = 1
+# UVM_INFO /home/user/task1_tb/UVM_tb/monitor.sv(47) @ 46190: uvm_test_top.e0.a0.m0 [MON] Detected input xact
+# data_in = 0, data_out = 1, init_val = x, scr_en = 1
+# UVM_INFO /home/user/task1_tb/UVM_tb/monitor.sv(47) @ 46410: uvm_test_top.e0.a0.m0 [MON] Detected input xact
+# data_in = 1, data_out = 0, init_val = x, scr_en = 1
+# UVM_INFO /home/user/task1_tb/UVM_tb/monitor.sv(47) @ 46470: uvm_test_top.e0.a0.m0 [MON] Detected input xact
+# data_in = 0, data_out = 0, init_val = x, scr_en = 1
+# UVM_INFO /home/user/task1_tb/UVM_tb/monitor.sv(47) @ 46570: uvm_test_top.e0.a0.m0 [MON] Detected input xact
+# data_in = 0, data_out = 0, init_val = x, scr_en = 0
+# UVM_INFO /home/user/task1_tb/UVM_tb/monitor.sv(47) @ 46710: uvm_test_top.e0.a0.m0 [MON] Detected input xact
+# data_in = 1, data_out = 0, init_val = x, scr_en = 1
+# UVM_INFO /home/user/task1_tb/UVM_tb/monitor.sv(47) @ 46930: uvm_test_top.e0.a0.m0 [MON] Detected input xact
+# data_in = 1, data_out = 0, init_val = x, scr_en = 1
+# UVM_INFO /home/user/task1_tb/UVM_tb/monitor.sv(47) @ 47130: uvm_test_top.e0.a0.m0 [MON] Detected input xact
+# data_in = 0, data_out = 1, init_val = x, scr_en = 1
+# UVM_INFO /home/user/task1_tb/UVM_tb/monitor.sv(47) @ 47330: uvm_test_top.e0.a0.m0 [MON] Detected input xact
+# data_in = 1, data_out = 0, init_val = x, scr_en = 1
+# UVM_INFO /home/user/task1_tb/UVM_tb/monitor.sv(47) @ 47390: uvm_test_top.e0.a0.m0 [MON] Detected input xact
+# data_in = 0, data_out = 1, init_val = x, scr_en = 1
+# UVM_INFO /home/user/task1_tb/UVM_tb/monitor.sv(47) @ 47590: uvm_test_top.e0.a0.m0 [MON] Detected input xact
+# data_in = 0, data_out = 0, init_val = x, scr_en = 1
+# UVM_INFO /home/user/task1_tb/UVM_tb/monitor.sv(47) @ 47810: uvm_test_top.e0.a0.m0 [MON] Detected input xact
+# data_in = 1, data_out = 1, init_val = x, scr_en = 1
+# UVM_INFO /home/user/task1_tb/UVM_tb/monitor.sv(47) @ 47850: uvm_test_top.e0.a0.m0 [MON] Detected input xact
+# data_in = 0, data_out = 1, init_val = x, scr_en = 1
+# UVM_INFO /home/user/task1_tb/UVM_tb/monitor.sv(47) @ 47950: uvm_test_top.e0.a0.m0 [MON] Detected input xact
+# data_in = 1, data_out = 0, init_val = x, scr_en = 1
+# UVM_INFO /home/user/task1_tb/UVM_tb/monitor.sv(47) @ 48170: uvm_test_top.e0.a0.m0 [MON] Detected input xact
+# data_in = 1, data_out = 1, init_val = x, scr_en = 1
+# UVM_INFO /home/user/task1_tb/UVM_tb/monitor.sv(47) @ 48370: uvm_test_top.e0.a0.m0 [MON] Detected input xact
+# data_in = 0, data_out = 0, init_val = x, scr_en = 1
+# UVM_INFO /home/user/task1_tb/UVM_tb/monitor.sv(47) @ 48610: uvm_test_top.e0.a0.m0 [MON] Detected input xact
+# data_in = 0, data_out = 0, init_val = x, scr_en = 1
+# UVM_INFO /home/user/task1_tb/UVM_tb/monitor.sv(47) @ 48710: uvm_test_top.e0.a0.m0 [MON] Detected input xact
+# data_in = 1, data_out = 0, init_val = x, scr_en = 1
+# UVM_INFO /home/user/task1_tb/UVM_tb/monitor.sv(47) @ 48950: uvm_test_top.e0.a0.m0 [MON] Detected input xact
+# data_in = 1, data_out = 0, init_val = x, scr_en = 1
+# UVM_INFO /home/user/task1_tb/UVM_tb/monitor.sv(47) @ 48990: uvm_test_top.e0.a0.m0 [MON] Detected input xact
+# data_in = 1, data_out = 0, init_val = x, scr_en = 1
+# UVM_INFO /home/user/task1_tb/UVM_tb/monitor.sv(47) @ 49210: uvm_test_top.e0.a0.m0 [MON] Detected input xact
+# data_in = 0, data_out = 0, init_val = x, scr_en = 1
+# UVM_INFO /home/user/task1_tb/UVM_tb/monitor.sv(47) @ 49350: uvm_test_top.e0.a0.m0 [MON] Detected input xact
+# data_in = 1, data_out = 1, init_val = x, scr_en = 1
+# UVM_INFO /home/user/task1_tb/UVM_tb/monitor.sv(47) @ 49590: uvm_test_top.e0.a0.m0 [MON] Detected input xact
+# data_in = 1, data_out = 1, init_val = x, scr_en = 1
+# UVM_INFO /home/user/task1_tb/UVM_tb/monitor.sv(47) @ 49730: uvm_test_top.e0.a0.m0 [MON] Detected input xact
+# data_in = 0, data_out = 1, init_val = x, scr_en = 1
+# UVM_INFO /home/user/task1_tb/UVM_tb/monitor.sv(47) @ 49870: uvm_test_top.e0.a0.m0 [MON] Detected input xact
+# data_in = 1, data_out = 1, init_val = x, scr_en = 1
+# UVM_INFO /home/user/task1_tb/UVM_tb/monitor.sv(47) @ 50010: uvm_test_top.e0.a0.m0 [MON] Detected input xact
+# data_in = 0, data_out = 0, init_val = x, scr_en = 1
+# UVM_INFO /home/user/task1_tb/UVM_tb/monitor.sv(47) @ 50050: uvm_test_top.e0.a0.m0 [MON] Detected input xact
+# data_in = 0, data_out = 1, init_val = x, scr_en = 1
+# UVM_INFO /home/user/task1_tb/UVM_tb/monitor.sv(47) @ 50130: uvm_test_top.e0.a0.m0 [MON] Detected input xact
+# data_in = 1, data_out = 1, init_val = x, scr_en = 1
+# UVM_INFO /home/user/task1_tb/UVM_tb/monitor.sv(47) @ 50170: uvm_test_top.e0.a0.m0 [MON] Detected input xact
+# data_in = 0, data_out = 0, init_val = x, scr_en = 1
+# UVM_INFO /home/user/task1_tb/UVM_tb/monitor.sv(47) @ 50330: uvm_test_top.e0.a0.m0 [MON] Detected input xact
+# data_in = 1, data_out = 0, init_val = x, scr_en = 1
+# UVM_INFO /home/user/task1_tb/UVM_tb/monitor.sv(47) @ 50430: uvm_test_top.e0.a0.m0 [MON] Detected input xact
+# data_in = 1, data_out = 0, init_val = x, scr_en = 1
+# UVM_INFO /home/user/task1_tb/UVM_tb/monitor.sv(47) @ 50530: uvm_test_top.e0.a0.m0 [MON] Detected input xact
+# data_in = 0, data_out = 0, init_val = x, scr_en = 1
+# UVM_INFO /home/user/task1_tb/UVM_tb/monitor.sv(47) @ 50770: uvm_test_top.e0.a0.m0 [MON] Detected input xact
+# data_in = 1, data_out = 0, init_val = x, scr_en = 1
+# UVM_INFO /home/user/task1_tb/UVM_tb/monitor.sv(47) @ 50870: uvm_test_top.e0.a0.m0 [MON] Detected input xact
+# data_in = 1, data_out = 0, init_val = x, scr_en = 1
+# UVM_INFO /home/user/task1_tb/UVM_tb/monitor.sv(47) @ 51030: uvm_test_top.e0.a0.m0 [MON] Detected input xact
+# data_in = 1, data_out = 1, init_val = x, scr_en = 1
+# UVM_INFO /home/user/task1_tb/UVM_tb/monitor.sv(47) @ 51170: uvm_test_top.e0.a0.m0 [MON] Detected input xact
+# data_in = 0, data_out = 1, init_val = x, scr_en = 1
+# UVM_INFO /home/user/task1_tb/UVM_tb/monitor.sv(47) @ 51330: uvm_test_top.e0.a0.m0 [MON] Detected input xact
+# data_in = 1, data_out = 1, init_val = x, scr_en = 1
+# UVM_INFO /home/user/task1_tb/UVM_tb/monitor.sv(47) @ 51490: uvm_test_top.e0.a0.m0 [MON] Detected input xact
+# data_in = 1, data_out = 0, init_val = x, scr_en = 1
+# UVM_INFO /home/user/task1_tb/UVM_tb/monitor.sv(47) @ 51650: uvm_test_top.e0.a0.m0 [MON] Detected input xact
+# data_in = 1, data_out = 0, init_val = x, scr_en = 1
+# UVM_INFO /home/user/task1_tb/UVM_tb/monitor.sv(47) @ 51750: uvm_test_top.e0.a0.m0 [MON] Detected input xact
+# data_in = 1, data_out = 1, init_val = x, scr_en = 1
+# UVM_INFO /home/user/task1_tb/UVM_tb/monitor.sv(47) @ 51810: uvm_test_top.e0.a0.m0 [MON] Detected input xact
+# data_in = 0, data_out = 1, init_val = x, scr_en = 1
+# UVM_INFO /home/user/task1_tb/UVM_tb/monitor.sv(47) @ 52050: uvm_test_top.e0.a0.m0 [MON] Detected input xact
+# data_in = 1, data_out = 0, init_val = x, scr_en = 1
+# UVM_INFO /home/user/task1_tb/UVM_tb/monitor.sv(47) @ 52150: uvm_test_top.e0.a0.m0 [MON] Detected input xact
+# data_in = 0, data_out = 1, init_val = x, scr_en = 1
+# UVM_INFO /home/user/task1_tb/UVM_tb/monitor.sv(47) @ 52190: uvm_test_top.e0.a0.m0 [MON] Detected input xact
+# data_in = 0, data_out = 1, init_val = x, scr_en = 1
+# UVM_INFO /home/user/task1_tb/UVM_tb/monitor.sv(47) @ 52330: uvm_test_top.e0.a0.m0 [MON] Detected input xact
+# data_in = 1, data_out = 1, init_val = x, scr_en = 1
+# UVM_INFO /home/user/task1_tb/UVM_tb/monitor.sv(47) @ 52370: uvm_test_top.e0.a0.m0 [MON] Detected input xact
+# data_in = 1, data_out = 0, init_val = x, scr_en = 1
+# UVM_INFO /home/user/task1_tb/UVM_tb/monitor.sv(47) @ 52470: uvm_test_top.e0.a0.m0 [MON] Detected input xact
+# data_in = 0, data_out = 1, init_val = x, scr_en = 1
+# UVM_INFO /home/user/task1_tb/UVM_tb/monitor.sv(47) @ 52690: uvm_test_top.e0.a0.m0 [MON] Detected input xact
+# data_in = 1, data_out = 1, init_val = x, scr_en = 1
+# UVM_INFO /home/user/task1_tb/UVM_tb/monitor.sv(47) @ 52850: uvm_test_top.e0.a0.m0 [MON] Detected input xact
+# data_in = 1, data_out = 1, init_val = x, scr_en = 0
+# UVM_INFO /home/user/task1_tb/UVM_tb/monitor.sv(47) @ 52930: uvm_test_top.e0.a0.m0 [MON] Detected input xact
+# data_in = 1, data_out = 0, init_val = x, scr_en = 1
+# UVM_INFO /home/user/task1_tb/UVM_tb/monitor.sv(47) @ 53070: uvm_test_top.e0.a0.m0 [MON] Detected input xact
+# data_in = 1, data_out = 1, init_val = x, scr_en = 1
+# UVM_INFO /home/user/task1_tb/UVM_tb/monitor.sv(47) @ 53310: uvm_test_top.e0.a0.m0 [MON] Detected input xact
+# data_in = 1, data_out = 0, init_val = x, scr_en = 1
+# UVM_INFO /home/user/task1_tb/UVM_tb/monitor.sv(47) @ 53370: uvm_test_top.e0.a0.m0 [MON] Detected input xact
+# data_in = 0, data_out = 0, init_val = x, scr_en = 1
+# UVM_INFO /home/user/task1_tb/UVM_tb/monitor.sv(47) @ 53510: uvm_test_top.e0.a0.m0 [MON] Detected input xact
+# data_in = 1, data_out = 1, init_val = x, scr_en = 0
+# UVM_INFO /home/user/task1_tb/UVM_tb/monitor.sv(47) @ 53570: uvm_test_top.e0.a0.m0 [MON] Detected input xact
+# data_in = 1, data_out = 1, init_val = x, scr_en = 1
+# UVM_INFO /home/user/task1_tb/UVM_tb/monitor.sv(47) @ 53630: uvm_test_top.e0.a0.m0 [MON] Detected input xact
+# data_in = 0, data_out = 1, init_val = x, scr_en = 1
+# UVM_INFO /home/user/task1_tb/UVM_tb/monitor.sv(47) @ 53750: uvm_test_top.e0.a0.m0 [MON] Detected input xact
+# data_in = 0, data_out = 1, init_val = x, scr_en = 1
+# UVM_INFO /home/user/task1_tb/UVM_tb/monitor.sv(47) @ 53950: uvm_test_top.e0.a0.m0 [MON] Detected input xact
+# data_in = 1, data_out = 0, init_val = x, scr_en = 1
+# UVM_INFO /home/user/task1_tb/UVM_tb/monitor.sv(47) @ 54070: uvm_test_top.e0.a0.m0 [MON] Detected input xact
+# data_in = 0, data_out = 0, init_val = x, scr_en = 0
+# UVM_INFO /home/user/task1_tb/UVM_tb/monitor.sv(47) @ 54190: uvm_test_top.e0.a0.m0 [MON] Detected input xact
+# data_in = 1, data_out = 1, init_val = x, scr_en = 0
+# UVM_INFO /home/user/task1_tb/UVM_tb/monitor.sv(47) @ 54350: uvm_test_top.e0.a0.m0 [MON] Detected input xact
+# data_in = 0, data_out = 1, init_val = x, scr_en = 1
+# UVM_INFO /home/user/task1_tb/UVM_tb/monitor.sv(47) @ 54470: uvm_test_top.e0.a0.m0 [MON] Detected input xact
+# data_in = 1, data_out = 1, init_val = x, scr_en = 0
+# UVM_INFO /home/user/task1_tb/UVM_tb/monitor.sv(47) @ 54530: uvm_test_top.e0.a0.m0 [MON] Detected input xact
+# data_in = 1, data_out = 1, init_val = x, scr_en = 1
+# UVM_INFO /home/user/task1_tb/UVM_tb/monitor.sv(47) @ 54670: uvm_test_top.e0.a0.m0 [MON] Detected input xact
+# data_in = 1, data_out = 1, init_val = x, scr_en = 1
+# UVM_INFO /home/user/task1_tb/UVM_tb/monitor.sv(47) @ 54830: uvm_test_top.e0.a0.m0 [MON] Detected input xact
+# data_in = 0, data_out = 0, init_val = x, scr_en = 1
+# UVM_INFO /home/user/task1_tb/UVM_tb/monitor.sv(47) @ 55050: uvm_test_top.e0.a0.m0 [MON] Detected input xact
+# data_in = 1, data_out = 0, init_val = x, scr_en = 1
+# UVM_INFO /home/user/task1_tb/UVM_tb/monitor.sv(47) @ 55130: uvm_test_top.e0.a0.m0 [MON] Detected input xact
+# data_in = 0, data_out = 1, init_val = x, scr_en = 1
+# UVM_INFO /home/user/task1_tb/UVM_tb/monitor.sv(47) @ 55270: uvm_test_top.e0.a0.m0 [MON] Detected input xact
+# data_in = 0, data_out = 0, init_val = x, scr_en = 1
+# UVM_INFO /home/user/task1_tb/UVM_tb/monitor.sv(47) @ 55390: uvm_test_top.e0.a0.m0 [MON] Detected input xact
+# data_in = 0, data_out = 1, init_val = x, scr_en = 1
+# UVM_INFO /home/user/task1_tb/UVM_tb/monitor.sv(47) @ 55470: uvm_test_top.e0.a0.m0 [MON] Detected input xact
+# data_in = 0, data_out = 0, init_val = x, scr_en = 1
+# UVM_INFO /home/user/task1_tb/UVM_tb/monitor.sv(47) @ 55630: uvm_test_top.e0.a0.m0 [MON] Detected input xact
+# data_in = 0, data_out = 0, init_val = x, scr_en = 1
+# UVM_INFO /home/user/task1_tb/UVM_tb/monitor.sv(47) @ 55770: uvm_test_top.e0.a0.m0 [MON] Detected input xact
+# data_in = 0, data_out = 0, init_val = x, scr_en = 1
+# UVM_INFO /home/user/task1_tb/UVM_tb/monitor.sv(47) @ 55890: uvm_test_top.e0.a0.m0 [MON] Detected input xact
+# data_in = 0, data_out = 1, init_val = x, scr_en = 1
+# UVM_INFO /home/user/task1_tb/UVM_tb/sequence.sv(22) @ 55970: uvm_test_top.e0.a0.s0@@seq [SEQ] Done generation of 381 items
+# UVM_INFO verilog_src/uvm-1.1d/src/base/uvm_objection.svh(1267) @ 55970: reporter [TEST_DONE] 'run' phase is ready to proceed to the 'extract' phase
+# 
+# --- UVM Report Summary ---
+# 
+# ** Report counts by severity
+# UVM_INFO :  381
+# UVM_WARNING :    0
+# UVM_ERROR :    0
+# UVM_FATAL :    0
+# ** Report counts by id
+# [MON]   376
+# [Questa UVM]     2
+# [RNTST]     1
+# [SEQ]     1
+# [TEST_DONE]     1
+# ** Note: $finish    : /home/user/questasim/questasim/linux_x86_64/../verilog_src/uvm-1.1d/src/base/uvm_root.svh(430)
+#    Time: 55970 ns  Iteration: 61  Instance: /top
+# 1
+# Break in Task uvm_pkg/uvm_root::run_test at /home/user/questasim/questasim/linux_x86_64/../verilog_src/uvm-1.1d/src/base/uvm_root.svh line 430
+run -all
+# Break key hit
+# Simulation stop requested.
+# End time: 20:52:13 on May 04,2025, Elapsed time: 0:01:18
+# Errors: 0, Warnings: 0

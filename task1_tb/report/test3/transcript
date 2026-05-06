@@ -1,0 +1,109 @@
+# //  Questa Sim-64
+# //  Version 10.7c linux_x86_64 Aug 17 2018
+# //
+# //  Copyright 1991-2018 Mentor Graphics Corporation
+# //  All Rights Reserved.
+# //
+# //  QuestaSim and its associated documentation contain trade
+# //  secrets and commercial or financial information that are the property of
+# //  Mentor Graphics Corporation and are privileged, confidential,
+# //  and exempt from disclosure under the Freedom of Information Act,
+# //  5 U.S.C. Section 552. Furthermore, this information
+# //  is prohibited from disclosure under the Trade Secrets Act,
+# //  18 U.S.C. Section 1905.
+# //
+# vsim build.top "+UVM_TESTNAME=scr_test" -voptargs="+acc" 
+# Start time: 20:17:06 on May 04,2025
+# ** Note: (vsim-3812) Design is being optimized...
+# Loading sv_std.std
+# Loading work.scr_if(fast)
+# Loading mtiUvm.uvm_pkg
+# Loading work.scr_pkg(fast)
+# Loading work.top(fast)
+# Loading work.scr_if(fast)
+# Loading work.scr_1dim_core(fast)
+# Loading mtiUvm.questa_uvm_pkg(fast)
+# Loading /home/user/questasim/questasim/uvm-1.1d/linux_x86_64/uvm_dpi.so
+add wave -position insertpoint sim:/top/u0/*
+run -all
+# ----------------------------------------------------------------
+# UVM-1.1d
+# (C) 2007-2013 Mentor Graphics Corporation
+# (C) 2007-2013 Cadence Design Systems, Inc.
+# (C) 2006-2013 Synopsys, Inc.
+# (C) 2011-2013 Cypress Semiconductor Corp.
+# ----------------------------------------------------------------
+# 
+#   ***********       IMPORTANT RELEASE NOTES         ************
+# 
+#   You are using a version of the UVM library that has been compiled
+#   with `UVM_NO_DEPRECATED undefined.
+#   See http://www.eda.org/svdb/view.php?id=3313 for more details.
+# 
+#   You are using a version of the UVM library that has been compiled
+#   with `UVM_OBJECT_MUST_HAVE_CONSTRUCTOR undefined.
+#   See http://www.eda.org/svdb/view.php?id=3770 for more details.
+# 
+#       (Specify +UVM_NO_RELNOTES to turn off this notice)
+# 
+# UVM_INFO verilog_src/questa_uvm_pkg-1.2/src/questa_uvm_pkg.sv(215) @ 0: reporter [Questa UVM] QUESTA_UVM-1.2.3
+# UVM_INFO verilog_src/questa_uvm_pkg-1.2/src/questa_uvm_pkg.sv(216) @ 0: reporter [Questa UVM]  questa_uvm::init(+struct)
+# UVM_INFO @ 0: reporter [RNTST] Running test scr_test...
+# UVM_INFO /home/user/task1_tb/UVM_tb/monitor.sv(47) @ 210: uvm_test_top.e0.a0.m0 [MON] Detected input xact
+# data_in = 0, data_out = 0, init_val = x, scr_en = 1
+# UVM_INFO /home/user/task1_tb/UVM_tb/monitor.sv(47) @ 330: uvm_test_top.e0.a0.m0 [MON] Detected input xact
+# data_in = 1, data_out = 1, init_val = x, scr_en = 1
+# UVM_INFO /home/user/task1_tb/UVM_tb/monitor.sv(47) @ 550: uvm_test_top.e0.a0.m0 [MON] Detected input xact
+# data_in = 0, data_out = 0, init_val = x, scr_en = 1
+# UVM_INFO /home/user/task1_tb/UVM_tb/monitor.sv(47) @ 790: uvm_test_top.e0.a0.m0 [MON] Detected input xact
+# data_in = 1, data_out = 1, init_val = x, scr_en = 1
+# UVM_INFO /home/user/task1_tb/UVM_tb/monitor.sv(47) @ 890: uvm_test_top.e0.a0.m0 [MON] Detected input xact
+# data_in = 1, data_out = 1, init_val = x, scr_en = 1
+# UVM_INFO /home/user/task1_tb/UVM_tb/monitor.sv(47) @ 1030: uvm_test_top.e0.a0.m0 [MON] Detected input xact
+# data_in = 0, data_out = 0, init_val = x, scr_en = 1
+# UVM_INFO /home/user/task1_tb/UVM_tb/monitor.sv(47) @ 1130: uvm_test_top.e0.a0.m0 [MON] Detected input xact
+# data_in = 1, data_out = 1, init_val = x, scr_en = 1
+# UVM_INFO /home/user/task1_tb/UVM_tb/monitor.sv(47) @ 1330: uvm_test_top.e0.a0.m0 [MON] Detected input xact
+# data_in = 0, data_out = 0, init_val = x, scr_en = 1
+# UVM_INFO /home/user/task1_tb/UVM_tb/monitor.sv(47) @ 1390: uvm_test_top.e0.a0.m0 [MON] Detected input xact
+# data_in = 0, data_out = 0, init_val = x, scr_en = 1
+# UVM_INFO /home/user/task1_tb/UVM_tb/monitor.sv(47) @ 1630: uvm_test_top.e0.a0.m0 [MON] Detected input xact
+# data_in = 1, data_out = 1, init_val = x, scr_en = 1
+# UVM_INFO /home/user/task1_tb/UVM_tb/monitor.sv(47) @ 1830: uvm_test_top.e0.a0.m0 [MON] Detected input xact
+# data_in = 1, data_out = 1, init_val = x, scr_en = 1
+# UVM_INFO /home/user/task1_tb/UVM_tb/monitor.sv(47) @ 1990: uvm_test_top.e0.a0.m0 [MON] Detected input xact
+# data_in = 1, data_out = 1, init_val = x, scr_en = 1
+# UVM_INFO /home/user/task1_tb/UVM_tb/monitor.sv(47) @ 2190: uvm_test_top.e0.a0.m0 [MON] Detected input xact
+# data_in = 0, data_out = 0, init_val = x, scr_en = 1
+# UVM_INFO /home/user/task1_tb/UVM_tb/monitor.sv(47) @ 2390: uvm_test_top.e0.a0.m0 [MON] Detected input xact
+# data_in = 1, data_out = 1, init_val = x, scr_en = 1
+# UVM_INFO /home/user/task1_tb/UVM_tb/monitor.sv(47) @ 2450: uvm_test_top.e0.a0.m0 [MON] Detected input xact
+# data_in = 1, data_out = 1, init_val = x, scr_en = 1
+# UVM_INFO /home/user/task1_tb/UVM_tb/monitor.sv(47) @ 2530: uvm_test_top.e0.a0.m0 [MON] Detected input xact
+# data_in = 0, data_out = 0, init_val = x, scr_en = 1
+# UVM_INFO /home/user/task1_tb/UVM_tb/monitor.sv(47) @ 2730: uvm_test_top.e0.a0.m0 [MON] Detected input xact
+# data_in = 0, data_out = 0, init_val = x, scr_en = 1
+# UVM_INFO /home/user/task1_tb/UVM_tb/monitor.sv(47) @ 2950: uvm_test_top.e0.a0.m0 [MON] Detected input xact
+# data_in = 1, data_out = 1, init_val = x, scr_en = 1
+# UVM_FATAL /home/user/task1_tb/UVM_tb/sb.sv(23) @ 2990: uvm_test_top.e0.sb0 [SB] Invalid output
+# Transaction: data_in = 0, data_out = 0, init_val = x, scr_en = 1
+# Predicted value: 1
+# 
+# --- UVM Report Summary ---
+# 
+# ** Report counts by severity
+# UVM_INFO :   21
+# UVM_WARNING :    0
+# UVM_ERROR :    0
+# UVM_FATAL :    1
+# ** Report counts by id
+# [MON]    18
+# [Questa UVM]     2
+# [RNTST]     1
+# [SB]     1
+# ** Note: $finish    : /home/user/questasim/questasim/linux_x86_64/../verilog_src/uvm-1.1d/src/base/uvm_report_object.svh(292)
+#    Time: 2990 ns  Iteration: 1  Region: /uvm_pkg::uvm_task_phase::execute
+# 1
+# Break in Function uvm_pkg/uvm_report_object::die at /home/user/questasim/questasim/linux_x86_64/../verilog_src/uvm-1.1d/src/base/uvm_report_object.svh line 292
+# End time: 20:31:15 on May 04,2025, Elapsed time: 0:14:09
+# Errors: 0, Warnings: 0

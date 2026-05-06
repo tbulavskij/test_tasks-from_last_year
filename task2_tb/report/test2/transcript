@@ -1,0 +1,98 @@
+# //  Questa Sim-64
+# //  Version 10.7c linux_x86_64 Aug 17 2018
+# //
+# //  Copyright 1991-2018 Mentor Graphics Corporation
+# //  All Rights Reserved.
+# //
+# //  QuestaSim and its associated documentation contain trade
+# //  secrets and commercial or financial information that are the property of
+# //  Mentor Graphics Corporation and are privileged, confidential,
+# //  and exempt from disclosure under the Freedom of Information Act,
+# //  5 U.S.C. Section 552. Furthermore, this information
+# //  is prohibited from disclosure under the Trade Secrets Act,
+# //  18 U.S.C. Section 1905.
+# //
+# vsim build.top "+UVM_TESTNAME=fulladder_test" -voptargs="+acc" -coverage -sv_seed 2206573399 
+# Start time: 00:45:30 on May 06,2025
+# ** Note: (vsim-3812) Design is being optimized...
+# Loading sv_std.std
+# Loading work.fulladder_if(fast)
+# Loading mtiUvm.uvm_pkg
+# Loading work.fulladder_pkg(fast)
+# Loading work.top(fast)
+# Loading work.fulladder_if(fast)
+# Loading work.fulladder_sync(fast)
+# Loading mtiUvm.questa_uvm_pkg(fast)
+# Loading /home/user/questasim/questasim/uvm-1.1d/linux_x86_64/uvm_dpi.so
+add wave -position insertpoint sim:/top/_if/*
+run -all
+# ----------------------------------------------------------------
+# UVM-1.1d
+# (C) 2007-2013 Mentor Graphics Corporation
+# (C) 2007-2013 Cadence Design Systems, Inc.
+# (C) 2006-2013 Synopsys, Inc.
+# (C) 2011-2013 Cypress Semiconductor Corp.
+# ----------------------------------------------------------------
+# 
+#   ***********       IMPORTANT RELEASE NOTES         ************
+# 
+#   You are using a version of the UVM library that has been compiled
+#   with `UVM_NO_DEPRECATED undefined.
+#   See http://www.eda.org/svdb/view.php?id=3313 for more details.
+# 
+#   You are using a version of the UVM library that has been compiled
+#   with `UVM_OBJECT_MUST_HAVE_CONSTRUCTOR undefined.
+#   See http://www.eda.org/svdb/view.php?id=3770 for more details.
+# 
+#       (Specify +UVM_NO_RELNOTES to turn off this notice)
+# 
+# UVM_INFO verilog_src/questa_uvm_pkg-1.2/src/questa_uvm_pkg.sv(215) @ 0: reporter [Questa UVM] QUESTA_UVM-1.2.3
+# UVM_INFO verilog_src/questa_uvm_pkg-1.2/src/questa_uvm_pkg.sv(216) @ 0: reporter [Questa UVM]  questa_uvm::init(+struct)
+# UVM_INFO @ 0: reporter [RNTST] Running test fulladder_test...
+# UVM_INFO /home/user/task2_tb/UVM_tb/driver.sv(29) @ 10: uvm_test_top.e0.a0.d0 [DRV] Generated xact
+# A_i = 1, B_i = 1, Cin_i= 1, S_o = x, Cout_o = x, areset_i = 1
+# UVM_INFO /home/user/task2_tb/UVM_tb/driver.sv(29) @ 30: uvm_test_top.e0.a0.d0 [DRV] Generated xact
+# A_i = 0, B_i = 0, Cin_i= 1, S_o = x, Cout_o = x, areset_i = 0
+# UVM_INFO /home/user/task2_tb/UVM_tb/monitor.sv(39) @ 30: uvm_test_top.e0.a0.m0 [MON] Detected input xact
+# A_i = 0, B_i = 0, Cin_i= 0, S_o = 0, Cout_o = 0, areset_i = 1
+# UVM_INFO /home/user/task2_tb/UVM_tb/driver.sv(29) @ 50: uvm_test_top.e0.a0.d0 [DRV] Generated xact
+# A_i = 0, B_i = 1, Cin_i= 1, S_o = x, Cout_o = x, areset_i = 1
+# UVM_INFO /home/user/task2_tb/UVM_tb/monitor.sv(39) @ 50: uvm_test_top.e0.a0.m0 [MON] Detected input xact
+# A_i = 1, B_i = 1, Cin_i= 1, S_o = 1, Cout_o = 1, areset_i = 1
+# UVM_INFO /home/user/task2_tb/UVM_tb/driver.sv(29) @ 70: uvm_test_top.e0.a0.d0 [DRV] Generated xact
+# A_i = 1, B_i = 1, Cin_i= 1, S_o = x, Cout_o = x, areset_i = 1
+# UVM_INFO /home/user/task2_tb/UVM_tb/monitor.sv(39) @ 70: uvm_test_top.e0.a0.m0 [MON] Detected input xact
+# A_i = 0, B_i = 0, Cin_i= 1, S_o = 1, Cout_o = 0, areset_i = 1
+# UVM_INFO /home/user/task2_tb/UVM_tb/driver.sv(29) @ 90: uvm_test_top.e0.a0.d0 [DRV] Generated xact
+# A_i = 0, B_i = 1, Cin_i= 0, S_o = x, Cout_o = x, areset_i = 0
+# UVM_INFO /home/user/task2_tb/UVM_tb/monitor.sv(39) @ 90: uvm_test_top.e0.a0.m0 [MON] Detected input xact
+# A_i = 0, B_i = 1, Cin_i= 1, S_o = 0, Cout_o = 0, areset_i = 1
+# UVM_INFO /home/user/task2_tb/UVM_tb/driver.sv(29) @ 110: uvm_test_top.e0.a0.d0 [DRV] Generated xact
+# A_i = 1, B_i = 0, Cin_i= 1, S_o = x, Cout_o = x, areset_i = 0
+# UVM_INFO /home/user/task2_tb/UVM_tb/monitor.sv(39) @ 110: uvm_test_top.e0.a0.m0 [MON] Detected input xact
+# A_i = 1, B_i = 1, Cin_i= 1, S_o = 1, Cout_o = 1, areset_i = 1
+# UVM_INFO /home/user/task2_tb/UVM_tb/driver.sv(29) @ 130: uvm_test_top.e0.a0.d0 [DRV] Generated xact
+# A_i = 1, B_i = 0, Cin_i= 1, S_o = x, Cout_o = x, areset_i = 1
+# UVM_FATAL /home/user/task2_tb/UVM_tb/scoreboard.sv(33) @ 130: uvm_test_top.e0.sb0 [SB] Invalid Carry bit
+# Transaction: A_i = 0, B_i = 1, Cin_i= 0, S_o = 1, Cout_o = 1, areset_i = 1
+# Predicted value: 0
+# 
+# --- UVM Report Summary ---
+# 
+# ** Report counts by severity
+# UVM_INFO :   15
+# UVM_WARNING :    0
+# UVM_ERROR :    0
+# UVM_FATAL :    1
+# ** Report counts by id
+# [DRV]     7
+# [MON]     5
+# [Questa UVM]     2
+# [RNTST]     1
+# [SB]     1
+# ** Note: $finish    : /home/user/questasim/questasim/linux_x86_64/../verilog_src/uvm-1.1d/src/base/uvm_report_object.svh(292)
+#    Time: 130 ns  Iteration: 1  Region: /fulladder_pkg::monitor::run_phase
+# 1
+# Break in Function uvm_pkg/uvm_report_object::die at /home/user/questasim/questasim/linux_x86_64/../verilog_src/uvm-1.1d/src/base/uvm_report_object.svh line 292
+# End time: 00:48:23 on May 06,2025, Elapsed time: 0:02:53
+# Errors: 0, Warnings: 0

@@ -1,0 +1,107 @@
+
+<html>
+<head>
+  <meta http-equiv="Content-Type" content="text/html;charset=utf-8"/>
+  <title>Questa Coverage Report</title>
+  <link rel="StyleSheet" media="screen" href="../css/hdl2html.css"/>
+</head>
+<body id="hdl2html">
+  <tt>
+<pre>
+<a name="1"><q-n>     1  </q-n></a><q-m>/*************************************************************************************</q-m>
+<a name="2"><q-n>     2  </q-n></a><q-m> *                                                                                   *</q-m>
+<a name="3"><q-n>     3  </q-n></a><q-m> *       Description:                                                                *</q-m>
+<a name="4"><q-n>     4  </q-n></a><q-m> *                                                                                   *</q-m>
+<a name="5"><q-n>     5  </q-n></a><q-m> *                    1-dimensional Scrambler                                       *</q-m>
+<a name="6"><q-n>     6  </q-n></a><q-m> *************************************************************************************/</q-m>
+<a name="7"><q-n>     7  </q-n></a> (* keep_hierarchy = <q-l>"yes"</q-l> *)
+<a name="8"><q-n>     8  </q-n></a>    <q-w>module</q-w> scr_1dim_core
+<a name="9"><q-n>     9  </q-n></a>     #(
+<a name="10"><q-n>     10  </q-n></a>             <q-w>parameter</q-w> DATA_WIDTH    = 1,
+<a name="11"><q-n>     11  </q-n></a>             <q-w>parameter</q-w> SCR_WIDTH     = 7
+<a name="12"><q-n>     12  </q-n></a>     )
+<a name="13"><q-n>     13  </q-n></a>         (
+<a name="14"><q-n>     14  </q-n></a>             <q-w>input</q-w>                           clk,
+<a name="15"><q-n>     15  </q-n></a>             <q-w>input</q-w>                           kill,
+<a name="16"><q-n>     16  </q-n></a>             <q-w>input</q-w>                           scr_en,
+<a name="17"><q-n>     17  </q-n></a>             <q-w>input</q-w>   [DATA_WIDTH-1:0]        data_in,
+<a name="18"><q-n>     18  </q-n></a>             <q-w>input</q-w>                           data_in_en,
+<a name="19"><q-n>     19  </q-n></a>             <q-w>input</q-w>   [SCR_WIDTH-1:0]         init_val,
+<a name="20"><q-n>     20  </q-n></a>             <q-w>input</q-w>                           init_val_en,
+<a name="21"><q-n>     21  </q-n></a>             <q-w>output</q-w> <q-w>logic</q-w> [DATA_WIDTH-1:0]   data_out,
+<a name="22"><q-n>     22  </q-n></a>             <q-w>output</q-w> <q-w>logic</q-w>                    data_out_en
+<a name="23"><q-n>     23  </q-n></a>         );
+<a name="24"><q-n>     24  </q-n></a>
+<a name="25"><q-n>     25  </q-n></a><q-m>/*******************************************************</q-m>
+<a name="26"><q-n>     26  </q-n></a><q-m> *               LOCAL REGS AND WIRES                  *</q-m>
+<a name="27"><q-n>     27  </q-n></a><q-m> *******************************************************/</q-m>
+<a name="28"><q-n>     28  </q-n></a>
+<a name="29"><q-n>     29  </q-n></a> <q-w>logic</q-w>    [SCR_WIDTH-1:0]     scr_reg         = '0;
+<a name="30"><q-n>     30  </q-n></a> <q-w>logic</q-w>    [SCR_WIDTH-1:0]     next_scr_reg;
+<a name="31"><q-n>     31  </q-n></a> <q-w>logic</q-w>    [DATA_WIDTH-1:0]    scr_data_out;
+<a name="32"><q-n>     32  </q-n></a>
+<a name="33"><q-n>     33  </q-n></a> <q-w>logic</q-w>                        data_in_en_reg = 0;
+<a name="34"><q-n>     34  </q-n></a>
+<a name="35"><q-n>     35  </q-n></a>
+<a name="36"><q-n>     36  </q-n></a><q-m>/*******************************************************</q-m>
+<a name="37"><q-n>     37  </q-n></a><q-m> *               SCRAMBLING CORE                       *</q-m>
+<a name="38"><q-n>     38  </q-n></a><q-m> *******************************************************/</q-m>
+<a name="39"><q-n>     39  </q-n></a> <q-w>assign</q-w> next_scr_reg[0] = scr_reg[5] ^ scr_reg[6];
+<a name="40"><q-n>     40  </q-n></a> <q-w>assign</q-w> next_scr_reg[1] = scr_reg[0];
+<a name="41"><q-n>     41  </q-n></a> <q-w>assign</q-w> next_scr_reg[2] = scr_reg[1];
+<a name="42"><q-n>     42  </q-n></a> <q-w>assign</q-w> next_scr_reg[3] = scr_reg[2];
+<a name="43"><q-n>     43  </q-n></a> <q-w>assign</q-w> next_scr_reg[4] = scr_reg[3];
+<a name="44"><q-n>     44  </q-n></a> <q-w>assign</q-w> next_scr_reg[5] = scr_reg[4];
+<a name="45"><q-n>     45  </q-n></a> <q-w>assign</q-w> next_scr_reg[6] = scr_reg[5];
+<a name="46"><q-n>     46  </q-n></a>
+<a name="47"><q-n>     47  </q-n></a> <q-m>// Scrambler register</q-m>
+<a name="48"><q-n>     48  </q-n></a> <q-w>always</q-w> @(<q-a>posedge</q-w> clk)
+<a name="49"><q-n>     49  </q-n></a>    <q-w>if</q-w>(kill)
+<a name="50"><q-n>     50  </q-n></a>        scr_reg     &lt;= '0;
+<a name="51"><q-n>     51  </q-n></a>    <q-w>else</q-w> <q-w>if</q-w>(init_val_en)
+<a name="52"><q-n>     52  </q-n></a>        scr_reg     &lt;= (data_in_en) ? ((init_val &lt;&lt; 1) | (init_val[5] ^ init_val[6])) : (init_val);
+<a name="53"><q-n>     53  </q-n></a>    <q-w>else</q-w> <q-w>if</q-w>(data_in_en)
+<a name="54"><q-n>     54  </q-n></a>        scr_reg     &lt;= next_scr_reg;
+<a name="55"><q-n>     55  </q-n></a>
+<a name="56"><q-n>     56  </q-n></a>    <q-w>always_comb</q-w> <q-w>begin</q-w>
+<a name="57"><q-n>     57  </q-n></a>        <q-w>if</q-w> (scr_en) <q-w>begin</q-w>
+<a name="58"><q-n>     58  </q-n></a>            <q-w>if</q-w> (init_val_en) <q-w>begin</q-w>
+<a name="59"><q-n>     59  </q-n></a>                scr_data_out = data_in ^ init_val[0];
+<a name="60"><q-n>     60  </q-n></a>            <q-w>end</q-w> <q-w>else</q-w> <q-w>begin</q-w>
+<a name="61"><q-n>     61  </q-n></a>                scr_data_out = data_in ^ scr_reg[0];
+<a name="62"><q-n>     62  </q-n></a>            <q-w>end</q-w>
+<a name="63"><q-n>     63  </q-n></a>        <q-w>end</q-w> <q-w>else</q-w> <q-w>begin</q-w>
+<a name="64"><q-n>     64  </q-n></a>        scr_data_out = data_in;
+<a name="65"><q-n>     65  </q-n></a>        <q-w>end</q-w>
+<a name="66"><q-n>     66  </q-n></a>    <q-w>end</q-w>
+<a name="67"><q-n>     67  </q-n></a>
+<a name="68"><q-n>     68  </q-n></a><q-m>/*******************************************************</q-m>
+<a name="69"><q-n>     69  </q-n></a><q-m> *               SCRAMBLING DATA OUTPUT                *</q-m>
+<a name="70"><q-n>     70  </q-n></a><q-m> *******************************************************/</q-m>
+<a name="71"><q-n>     71  </q-n></a> <q-w>always</q-w> @(<q-a>posedge</q-w> clk)
+<a name="72"><q-n>     72  </q-n></a>    data_in_en_reg &lt;= data_in_en;
+<a name="73"><q-n>     73  </q-n></a> 
+<a name="74"><q-n>     74  </q-n></a> <q-w>always</q-w> @(<q-a>posedge</q-w> clk)
+<a name="75"><q-n>     75  </q-n></a>    <q-w>if</q-w>(kill)
+<a name="76"><q-n>     76  </q-n></a>        <q-w>begin</q-w>
+<a name="77"><q-n>     77  </q-n></a>             data_out    &lt;= '0;
+<a name="78"><q-n>     78  </q-n></a>             data_out_en &lt;= '0;
+<a name="79"><q-n>     79  </q-n></a>        <q-w>end</q-w>
+<a name="80"><q-n>     80  </q-n></a>    <q-w>else</q-w> <q-w>if</q-w>(data_in_en)
+<a name="81"><q-n>     81  </q-n></a>        <q-w>begin</q-w>
+<a name="82"><q-n>     82  </q-n></a>             data_out    &lt;= scr_data_out;
+<a name="83"><q-n>     83  </q-n></a>             data_out_en &lt;= data_in_en;
+<a name="84"><q-n>     84  </q-n></a>        <q-w>end</q-w>
+<a name="85"><q-n>     85  </q-n></a>    <q-w>else</q-w>
+<a name="86"><q-n>     86  </q-n></a>        <q-w>begin</q-w>
+<a name="87"><q-n>     87  </q-n></a>             data_out    &lt;= '0;
+<a name="88"><q-n>     88  </q-n></a>             data_out_en &lt;= '0;
+<a name="89"><q-n>     89  </q-n></a>        <q-w>end</q-w>
+<a name="90"><q-n>     90  </q-n></a>
+<a name="91"><q-n>     91  </q-n></a><q-w>endmodule</q-w>
+</pre>
+</tt>
+
+  
+</body>
+</html>

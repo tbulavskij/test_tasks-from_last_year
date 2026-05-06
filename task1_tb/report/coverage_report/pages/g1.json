@@ -1,0 +1,22 @@
+var g_data = {
+g788:[{dummy:0},
+{name:'cg',f:1,type:1,id:793,tb:'15',h:'15',m:'0',hp:'100.00%',cov:['100.00%','G'],g:'100.00%',gp:['100.00%','G'],opts:[[],['merge_instance','auto(true)']],lnk:'__HDL_srcfile_5.htm#7',parent:'788'}],
+c793:{name:'cg',type:1,pHash:'788',pPath:'/scr_pkg/coverage_collector',totals:[11,11,'100.00%','G',4,4,'100.00%','G'],cvp:[{dummy:0},
+{name:'cp_data_in',f:1,type:4,id:794,tb:'2',h:'2',m:'0',hp:'100.00%',cov:['100.00%','G'],g:'100.00%',gp:['100.00%','G'],hasb:1,lnk:'__HDL_srcfile_5.htm#8',parent:'793'},
+{name:'cp_data_out',f:1,type:4,id:795,tb:'2',h:'2',m:'0',hp:'100.00%',cov:['100.00%','G'],g:'100.00%',gp:['100.00%','G'],hasb:1,lnk:'__HDL_srcfile_5.htm#12',parent:'793'},
+{name:'cp_scr_en',f:1,type:4,id:796,tb:'2',h:'2',m:'0',hp:'100.00%',cov:['100.00%','G'],g:'100.00%',gp:['100.00%','G'],hasb:1,lnk:'__HDL_srcfile_5.htm#16',parent:'793'},
+{name:'cp_init_val',f:1,type:4,id:797,tb:'3',h:'3',m:'0',hp:'100.00%',cov:['100.00%','G'],g:'100.00%',gp:['100.00%','G'],hasb:1,lnk:'__HDL_srcfile_5.htm#20',parent:'793'},
+{name:'cp_kill',f:1,type:4,id:798,tb:'2',h:'2',m:'0',hp:'100.00%',cov:['100.00%','G'],g:'100.00%',gp:['100.00%','G'],hasb:1,lnk:'__HDL_srcfile_5.htm#25',parent:'793'}],crx:[{dummy:0},
+{name:'input_cross',f:1,type:5,id:799,tb:'4',h:'4',m:'0',hp:'100.00%',cov:['100.00%','G'],g:'100.00%',gp:['100.00%','G'],hasb:1,lnk:'__HDL_srcfile_5.htm#29',parent:'793',cross:['cp_data_in','cp_scr_en']}]},
+g946:[{dummy:0},
+{name:'cg',f:1,type:1,id:951,tb:'15',h:'15',m:'0',hp:'100.00%',cov:['100.00%','G'],g:'100.00%',gp:['100.00%','G'],opts:[[],['merge_instance','true']],lnk:'__HDL_srcfile_5.htm#7',parent:'946'}],
+c951:{name:'cg',type:1,pHash:'946',pPath:'work.scr_pkg::coverage_collector',totals:[11,11,'100.00%','G',4,4,'100.00%','G'],cvp:[{dummy:0},
+{name:'cp_data_in',f:1,type:4,id:952,tb:'2',h:'2',m:'0',hp:'100.00%',cov:['100.00%','G'],g:'100.00%',gp:['100.00%','G'],hasb:1,lnk:'__HDL_srcfile_5.htm#8',parent:'951'},
+{name:'cp_data_out',f:1,type:4,id:953,tb:'2',h:'2',m:'0',hp:'100.00%',cov:['100.00%','G'],g:'100.00%',gp:['100.00%','G'],hasb:1,lnk:'__HDL_srcfile_5.htm#12',parent:'951'},
+{name:'cp_scr_en',f:1,type:4,id:954,tb:'2',h:'2',m:'0',hp:'100.00%',cov:['100.00%','G'],g:'100.00%',gp:['100.00%','G'],hasb:1,lnk:'__HDL_srcfile_5.htm#16',parent:'951'},
+{name:'cp_init_val',f:1,type:4,id:955,tb:'3',h:'3',m:'0',hp:'100.00%',cov:['100.00%','G'],g:'100.00%',gp:['100.00%','G'],hasb:1,lnk:'__HDL_srcfile_5.htm#20',parent:'951'},
+{name:'cp_kill',f:1,type:4,id:956,tb:'2',h:'2',m:'0',hp:'100.00%',cov:['100.00%','G'],g:'100.00%',gp:['100.00%','G'],hasb:1,lnk:'__HDL_srcfile_5.htm#25',parent:'951'}],crx:[{dummy:0},
+{name:'input_cross',f:1,type:5,id:957,tb:'4',h:'4',m:'0',hp:'100.00%',cov:['100.00%','G'],g:'100.00%',gp:['100.00%','G'],hasb:1,lnk:'__HDL_srcfile_5.htm#29',parent:'951',cross:['cp_data_in','cp_scr_en']}]},
+dummyEnd:0
+};
+processCovergroupsData(g_data);

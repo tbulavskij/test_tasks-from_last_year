@@ -1,0 +1,13 @@
+DUT/fulladder_sync.sv
+UVM_tb/agent.sv
+UVM_tb/coverage_collector.sv
+UVM_tb/driver.sv
+UVM_tb/env.sv
+UVM_tb/fulladder_if.sv
+UVM_tb/fulladder_pkg.sv
+UVM_tb/item.sv
+UVM_tb/monitor.sv
+UVM_tb/scoreboard.sv
+UVM_tb/sequence.sv
+UVM_tb/test.sv
+UVM_tb/top.sv

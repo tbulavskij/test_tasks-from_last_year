@@ -1,0 +1,20 @@
+var g_data = {
+c747:[4,'cp_A_i',[],,'746',1,1,'cg','741','/fulladder_pkg/coverage_collector',[[],[0,'1','571',,'lo'],[0,'1','565',,'hi']],[]],
+c748:[4,'cp_B_i',[],,'746',1,1,'cg','741','/fulladder_pkg/coverage_collector',[[],[0,'1','569',,'lo'],[0,'1','567',,'hi']],[]],
+c749:[4,'cp_Cin_i',[],,'746',1,1,'cg','741','/fulladder_pkg/coverage_collector',[[],[0,'1','334',,'lo'],[0,'1','802',,'hi']],[]],
+c750:[4,'cp_S_o',[],,'746',1,1,'cg','741','/fulladder_pkg/coverage_collector',[[],[0,'1','701',,'lo'],[0,'1','435',,'hi']],[]],
+c751:[4,'cp_Cout_o',[],,'746',1,1,'cg','741','/fulladder_pkg/coverage_collector',[[],[0,'1','564',,'lo'],[0,'1','572',,'hi']],[]],
+c752:[4,'cp_areset_i',[],,'746',1,1,'cg','741','/fulladder_pkg/coverage_collector',[[],[0,'1','216',,'lo'],[0,'1','1136',,'hi']],[]],
+c753:[5,'input_cross',['cp_A_i','cp_B_i','cp_Cin_i'],,'746',1,1,'cg','741','/fulladder_pkg/coverage_collector',[[],[4,'1','97',,'lo','lo','lo'],[4,'1','75',,'hi','lo','lo'],[4,'1','72',,'lo','hi','lo'],[4,'1','90',,'hi','hi','lo'],[4,'1','195',,'lo','lo','hi'],[4,'1','202',,'hi','lo','hi'],[4,'1','207',,'lo','hi','hi'],[4,'1','198',,'hi','hi','hi']],[[]]],
+c754:[5,'output_cross',['cp_S_o','cp_Cout_o'],,'746',1,1,'cg','741','/fulladder_pkg/coverage_collector',[[],[4,'1','295',,'lo','lo'],[4,'1','269',,'hi','lo'],[4,'1','406',,'lo','hi'],[4,'1','166',,'hi','hi']],[[]]],
+c906:[4,'cp_A_i',[],,'905',1,1,'cg','900','work.fulladder_pkg::coverage_collector',[[],[0,'1','571',,'lo'],[0,'1','565',,'hi']],[]],
+c907:[4,'cp_B_i',[],,'905',1,1,'cg','900','work.fulladder_pkg::coverage_collector',[[],[0,'1','569',,'lo'],[0,'1','567',,'hi']],[]],
+c908:[4,'cp_Cin_i',[],,'905',1,1,'cg','900','work.fulladder_pkg::coverage_collector',[[],[0,'1','334',,'lo'],[0,'1','802',,'hi']],[]],
+c909:[4,'cp_S_o',[],,'905',1,1,'cg','900','work.fulladder_pkg::coverage_collector',[[],[0,'1','701',,'lo'],[0,'1','435',,'hi']],[]],
+c910:[4,'cp_Cout_o',[],,'905',1,1,'cg','900','work.fulladder_pkg::coverage_collector',[[],[0,'1','564',,'lo'],[0,'1','572',,'hi']],[]],
+c911:[4,'cp_areset_i',[],,'905',1,1,'cg','900','work.fulladder_pkg::coverage_collector',[[],[0,'1','216',,'lo'],[0,'1','1136',,'hi']],[]],
+c912:[5,'input_cross',['cp_A_i','cp_B_i','cp_Cin_i'],,'905',1,1,'cg','900','work.fulladder_pkg::coverage_collector',[[],[4,'1','97',,'lo','lo','lo'],[4,'1','75',,'hi','lo','lo'],[4,'1','72',,'lo','hi','lo'],[4,'1','90',,'hi','hi','lo'],[4,'1','195',,'lo','lo','hi'],[4,'1','202',,'hi','lo','hi'],[4,'1','207',,'lo','hi','hi'],[4,'1','198',,'hi','hi','hi']],[[]]],
+c913:[5,'output_cross',['cp_S_o','cp_Cout_o'],,'905',1,1,'cg','900','work.fulladder_pkg::coverage_collector',[[],[4,'1','295',,'lo','lo'],[4,'1','269',,'hi','lo'],[4,'1','406',,'lo','hi'],[4,'1','166',,'hi','hi']],[[]]],
+dummyEnd:0
+};
+processCovergroupsData(g_data);

@@ -1,0 +1,16 @@
+var g_data = {
+c794:[4,'cp_data_in',[],,'793',1,1,'cg','788','/scr_pkg/coverage_collector',[[],[0,'1','329',,'lo'],[0,'1','373',,'hi']],[]],
+c795:[4,'cp_data_out',[],,'793',1,1,'cg','788','/scr_pkg/coverage_collector',[[],[0,'1','358',,'lo'],[0,'1','344',,'hi']],[]],
+c796:[4,'cp_scr_en',[],,'793',1,1,'cg','788','/scr_pkg/coverage_collector',[[],[0,'1','33',,'lo'],[0,'1','669',,'hi']],[]],
+c797:[4,'cp_init_val',[],,'793',1,1,'cg','788','/scr_pkg/coverage_collector',[[],[0,'1','472',,'lo'],[0,'1','170',,'mid'],[0,'1','1',,'hi']],[]],
+c798:[4,'cp_kill',[],,'793',1,1,'cg','788','/scr_pkg/coverage_collector',[[],[0,'1','702',,'lo'],[0,'1','470',,'hi']],[]],
+c799:[5,'input_cross',['cp_data_in','cp_scr_en'],,'793',1,1,'cg','788','/scr_pkg/coverage_collector',[[],[4,'1','15',,'lo','lo'],[4,'1','18',,'hi','lo'],[4,'1','314',,'lo','hi'],[4,'1','355',,'hi','hi']],[[]]],
+c952:[4,'cp_data_in',[],,'951',1,1,'cg','946','work.scr_pkg::coverage_collector',[[],[0,'1','329',,'lo'],[0,'1','373',,'hi']],[]],
+c953:[4,'cp_data_out',[],,'951',1,1,'cg','946','work.scr_pkg::coverage_collector',[[],[0,'1','358',,'lo'],[0,'1','344',,'hi']],[]],
+c954:[4,'cp_scr_en',[],,'951',1,1,'cg','946','work.scr_pkg::coverage_collector',[[],[0,'1','33',,'lo'],[0,'1','669',,'hi']],[]],
+c955:[4,'cp_init_val',[],,'951',1,1,'cg','946','work.scr_pkg::coverage_collector',[[],[0,'1','472',,'lo'],[0,'1','170',,'mid'],[0,'1','1',,'hi']],[]],
+c956:[4,'cp_kill',[],,'951',1,1,'cg','946','work.scr_pkg::coverage_collector',[[],[0,'1','702',,'lo'],[0,'1','470',,'hi']],[]],
+c957:[5,'input_cross',['cp_data_in','cp_scr_en'],,'951',1,1,'cg','946','work.scr_pkg::coverage_collector',[[],[4,'1','15',,'lo','lo'],[4,'1','18',,'hi','lo'],[4,'1','314',,'lo','hi'],[4,'1','355',,'hi','hi']],[[]]],
+dummyEnd:0
+};
+processCovergroupsData(g_data);

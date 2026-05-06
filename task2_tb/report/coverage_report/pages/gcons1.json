@@ -1,0 +1,5 @@
+var g_db_data = [
+{dummy:0},
+{name:'cg',f:1,type:6,id:746,tb:'24',h:'24',m:'0',hp:'100.00%',cov:['100.00%','G'],g:'100.00%',gp:['100.00%','G'],opts:[[],['merge_instance','auto(true)']],lnk:'__HDL_srcfile_5.htm#7',hdlPath:'/fulladder_pkg/coverage_collector',parent:'741'},
+{name:'cg',f:1,type:6,id:905,tb:'24',h:'24',m:'0',hp:'100.00%',cov:['100.00%','G'],g:'100.00%',gp:['100.00%','G'],opts:[[],['merge_instance','true']],lnk:'__HDL_srcfile_5.htm#7',hdlPath:'work.fulladder_pkg::coverage_collector',parent:'900'}];
+processConsCovergroupsData(g_db_data);

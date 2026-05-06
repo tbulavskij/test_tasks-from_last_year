@@ -1,0 +1,51 @@
+
+<html>
+<head>
+  <meta http-equiv="Content-Type" content="text/html;charset=utf-8"/>
+  <title>Questa Coverage Report</title>
+  <link rel="StyleSheet" media="screen" href="../css/hdl2html.css"/>
+</head>
+<body id="hdl2html">
+  <tt>
+<pre>
+<a name="1"><q-n>     1  </q-n></a><q-w>class</q-w> item <q-w>extends</q-w> uvm_sequence_item;
+<a name="2"><q-n>     2  </q-n></a>  `uvm_object_utils(item)
+<a name="3"><q-n>     3  </q-n></a>
+<a name="4"><q-n>     4  </q-n></a>  <q-w>rand</q-w> <q-w>int</q-w> delay;
+<a name="5"><q-n>     5  </q-n></a>  <q-w>rand</q-w> <q-w>logic</q-w>  [DATA_WIDTH-1:0]        data_in;
+<a name="6"><q-n>     6  </q-n></a>
+<a name="7"><q-n>     7  </q-n></a>  <q-w>rand</q-w> <q-w>logic</q-w>  [SCR_WIDTH-1:0]         init_val;
+<a name="8"><q-n>     8  </q-n></a>  <q-w>rand</q-w> <q-w>logic</q-w>                          init_val_en;
+<a name="9"><q-n>     9  </q-n></a>
+<a name="10"><q-n>     10  </q-n></a>  <q-w>logic</q-w>  [DATA_WIDTH-1:0]             data_out;
+<a name="11"><q-n>     11  </q-n></a>
+<a name="12"><q-n>     12  </q-n></a>  <q-w>rand</q-w> <q-w>logic</q-w>                          kill;
+<a name="13"><q-n>     13  </q-n></a>  <q-w>rand</q-w> <q-w>int</q-w>                            kill_delay;
+<a name="14"><q-n>     14  </q-n></a>  <q-w>rand</q-w> <q-w>int</q-w>                            kill_duration;
+<a name="15"><q-n>     15  </q-n></a>
+<a name="16"><q-n>     16  </q-n></a>  <q-w>rand</q-w> <q-w>logic</q-w>                          scr_en;
+<a name="17"><q-n>     17  </q-n></a>
+<a name="18"><q-n>     18  </q-n></a>  <q-w>function</q-w> <q-w>new</q-w>(<q-w>string</q-w> name = <q-l>"item"</q-l>);
+<a name="19"><q-n>     19  </q-n></a>    <q-w>super</q-w>.<q-w>new</q-w>(name);
+<a name="20"><q-n>     20  </q-n></a>  <q-w>endfunction</q-w>
+<a name="21"><q-n>     21  </q-n></a>
+<a name="22"><q-n>     22  </q-n></a>  <q-w>virtual</q-w> <q-w>function</q-w> <q-w>string</q-w> convert2string();
+<a name="23"><q-n>     23  </q-n></a>    <q-w>return</q-w> $sformatf(<q-l>"data_in = %0d, data_out = %0d, init_val = %0d, scr_en = %0d"</q-l>, data_in, data_out, init_val, scr_en);
+<a name="24"><q-n>     24  </q-n></a>  <q-w>endfunction</q-w>
+<a name="25"><q-n>     25  </q-n></a>
+<a name="26"><q-n>     26  </q-n></a>  <q-w>constraint</q-w> item_c{
+<a name="27"><q-n>     27  </q-n></a>    delay <q-w>inside</q-w> {[0 : 10]};
+<a name="28"><q-n>     28  </q-n></a>    kill_delay <q-w>inside</q-w> {[0 : 10]};
+<a name="29"><q-n>     29  </q-n></a>    kill_duration <q-w>inside</q-w> {[0 : 10]};
+<a name="30"><q-n>     30  </q-n></a>    kill <q-w>dist</q-w> {0:= 90, 1:=10};
+<a name="31"><q-n>     31  </q-n></a>    scr_en <q-w>dist</q-w> {0:=5, 1:=95};
+<a name="32"><q-n>     32  </q-n></a>    init_val_en <q-w>dist</q-w> {0:=80, 1:=20};
+<a name="33"><q-n>     33  </q-n></a>
+<a name="34"><q-n>     34  </q-n></a>  }
+<a name="35"><q-n>     35  </q-n></a><q-w>endclass</q-w>
+</pre>
+</tt>
+
+  
+</body>
+</html>

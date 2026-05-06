@@ -1,0 +1,78 @@
+
+<html>
+<head>
+  <meta http-equiv="Content-Type" content="text/html;charset=utf-8"/>
+  <title>Questa Coverage Report</title>
+  <link rel="StyleSheet" media="screen" href="../css/hdl2html.css"/>
+</head>
+<body id="hdl2html">
+  <tt>
+<pre>
+<a name="1"><q-n>     1  </q-n></a><q-w>class</q-w> coverage_collector <q-w>extends</q-w> uvm_subscriber #(item);
+<a name="2"><q-n>     2  </q-n></a>
+<a name="3"><q-n>     3  </q-n></a>   `uvm_component_utils(coverage_collector)
+<a name="4"><q-n>     4  </q-n></a>
+<a name="5"><q-n>     5  </q-n></a>   uvm_analysis_imp #(item, coverage_collector) m_analysis_imp;
+<a name="6"><q-n>     6  </q-n></a>
+<a name="7"><q-n>     7  </q-n></a>   <q-w>covergroup</q-w> cg <q-w>with</q-w> <q-w>function</q-w> sample(item m_item);
+<a name="8"><q-n>     8  </q-n></a>    cp_data_in: <q-w>coverpoint</q-w> m_item.data_in{
+<a name="9"><q-n>     9  </q-n></a>      <q-w>bins</q-w> lo = {'0};
+<a name="10"><q-n>     10  </q-n></a>      <q-w>bins</q-w> hi = {'1};
+<a name="11"><q-n>     11  </q-n></a>    }
+<a name="12"><q-n>     12  </q-n></a>    cp_data_out: <q-w>coverpoint</q-w> m_item.data_out{
+<a name="13"><q-n>     13  </q-n></a>      <q-w>bins</q-w> lo = {'0};
+<a name="14"><q-n>     14  </q-n></a>      <q-w>bins</q-w> hi = {'1};
+<a name="15"><q-n>     15  </q-n></a>    }
+<a name="16"><q-n>     16  </q-n></a>    cp_scr_en: <q-w>coverpoint</q-w> m_item.scr_en{
+<a name="17"><q-n>     17  </q-n></a>      <q-w>bins</q-w> lo = {'0};
+<a name="18"><q-n>     18  </q-n></a>      <q-w>bins</q-w> hi = {'1};
+<a name="19"><q-n>     19  </q-n></a>    }
+<a name="20"><q-n>     20  </q-n></a>    cp_init_val: <q-w>coverpoint</q-w> m_item.init_val{
+<a name="21"><q-n>     21  </q-n></a>      <q-w>bins</q-w> lo = {'0};
+<a name="22"><q-n>     22  </q-n></a>      <q-w>bins</q-w> mid ={[1 : '1 - 1]};
+<a name="23"><q-n>     23  </q-n></a>      <q-w>bins</q-w> hi = {'1};
+<a name="24"><q-n>     24  </q-n></a>    }
+<a name="25"><q-n>     25  </q-n></a>    cp_kill: <q-w>coverpoint</q-w> m_item.kill{
+<a name="26"><q-n>     26  </q-n></a>      <q-w>bins</q-w> lo = {0};
+<a name="27"><q-n>     27  </q-n></a>      <q-w>bins</q-w> hi = {1};
+<a name="28"><q-n>     28  </q-n></a>    }
+<a name="29"><q-n>     29  </q-n></a>    input_cross: <q-w>cross</q-w> cp_data_in, cp_scr_en;
+<a name="30"><q-n>     30  </q-n></a>  <q-w>endgroup</q-w>
+<a name="31"><q-n>     31  </q-n></a>
+<a name="32"><q-n>     32  </q-n></a>  <q-w>function</q-w> <q-w>new</q-w>(<q-w>string</q-w> name, uvm_component parent);
+<a name="33"><q-n>     33  </q-n></a>    <q-w>super</q-w>.<q-w>new</q-w>(name, parent);
+<a name="34"><q-n>     34  </q-n></a>    cg = <q-w>new</q-w>();
+<a name="35"><q-n>     35  </q-n></a>    m_analysis_imp = <q-w>new</q-w>(<q-l>"m_analysis_imp"</q-l>, <q-w>this</q-w>);
+<a name="36"><q-n>     36  </q-n></a>  <q-w>endfunction</q-w>
+<a name="37"><q-n>     37  </q-n></a>
+<a name="38"><q-n>     38  </q-n></a>  <q-w>virtual</q-w> <q-w>function</q-w> <q-w>void</q-w> write(item t);
+<a name="39"><q-n>     39  </q-n></a>    cg.sample(t);
+<a name="40"><q-n>     40  </q-n></a>    <q-m>//`uvm_info("CoverageCollector", $sformatf("Sampled item: %s", t.convert2string()), UVM_LOW)</q-m>
+<a name="41"><q-n>     41  </q-n></a>  <q-w>endfunction</q-w>
+<a name="42"><q-n>     42  </q-n></a>
+<a name="43"><q-n>     43  </q-n></a>  <q-w>virtual</q-w> <q-w>function</q-w> <q-w>void</q-w> report_phase(uvm_phase phase);
+<a name="44"><q-n>     44  </q-n></a>    `uvm_info(<q-l>"CoverageReport"</q-l>, $sformatf({<q-l>"\n"</q-l>, 
+<a name="45"><q-n>     45  </q-n></a>    <q-l>"Functional Coverage             = %.2f\n"</q-l>,
+<a name="46"><q-n>     46  </q-n></a>    <q-l>"   1. Data_in coverage          = %.2f\n"</q-l>,
+<a name="47"><q-n>     47  </q-n></a>    <q-l>"   2. Data_out coverage         = %.2f\n"</q-l>,
+<a name="48"><q-n>     48  </q-n></a>    <q-l>"   3. Init_val coverage         = %.2f\n"</q-l>,
+<a name="49"><q-n>     49  </q-n></a>    <q-l>"   4. Scr_en coverage           = %.2f\n"</q-l>,
+<a name="50"><q-n>     50  </q-n></a>    <q-l>"   5. Kill coverage             = %.2f\n"</q-l>,
+<a name="51"><q-n>     51  </q-n></a>    <q-l>"   6. Input cross coverage      = %.2f\n"</q-l>}, 
+<a name="52"><q-n>     52  </q-n></a>    cg.get_coverage(),
+<a name="53"><q-n>     53  </q-n></a>    cg.cp_data_in.get_coverage(),
+<a name="54"><q-n>     54  </q-n></a>    cg.cp_data_out.get_coverage(),
+<a name="55"><q-n>     55  </q-n></a>    cg.cp_init_val.get_coverage(),
+<a name="56"><q-n>     56  </q-n></a>    cg.cp_scr_en.get_coverage(),
+<a name="57"><q-n>     57  </q-n></a>    cg.cp_kill.get_coverage(),
+<a name="58"><q-n>     58  </q-n></a>    cg.input_cross.get_coverage()
+<a name="59"><q-n>     59  </q-n></a>    ), UVM_LOW)
+<a name="60"><q-n>     60  </q-n></a>  <q-w>endfunction</q-w>
+<a name="61"><q-n>     61  </q-n></a><q-w>endclass</q-w>
+<a name="62"><q-n>     62  </q-n></a>
+</pre>
+</tt>
+
+  
+</body>
+</html>

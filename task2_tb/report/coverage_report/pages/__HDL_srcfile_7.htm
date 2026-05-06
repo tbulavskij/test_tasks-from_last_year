@@ -1,0 +1,66 @@
+
+<html>
+<head>
+  <meta http-equiv="Content-Type" content="text/html;charset=utf-8"/>
+  <title>Questa Coverage Report</title>
+  <link rel="StyleSheet" media="screen" href="../css/hdl2html.css"/>
+</head>
+<body id="hdl2html">
+  <tt>
+<pre>
+<a name="1"><q-n>     1  </q-n></a><q-w>class</q-w> monitor <q-w>extends</q-w> uvm_monitor;
+<a name="2"><q-n>     2  </q-n></a>  `uvm_component_utils(monitor)
+<a name="3"><q-n>     3  </q-n></a>  <q-w>function</q-w> <q-w>new</q-w>(<q-w>string</q-w> name=<q-l>"monitor"</q-l>, uvm_component parent=<q-w>null</q-w>);
+<a name="4"><q-n>     4  </q-n></a>    <q-w>super</q-w>.<q-w>new</q-w>(name, parent);
+<a name="5"><q-n>     5  </q-n></a>  <q-w>endfunction</q-w>
+<a name="6"><q-n>     6  </q-n></a>
+<a name="7"><q-n>     7  </q-n></a>  uvm_analysis_port  #(item) mon_analysis_port;
+<a name="8"><q-n>     8  </q-n></a>  <q-w>virtual</q-w> fulladder_if vif;
+<a name="9"><q-n>     9  </q-n></a>  item item_queue[$];
+<a name="10"><q-n>     10  </q-n></a>
+<a name="11"><q-n>     11  </q-n></a>  <q-w>virtual</q-w> <q-w>function</q-w> <q-w>void</q-w> build_phase(uvm_phase phase);
+<a name="12"><q-n>     12  </q-n></a>    <q-w>super</q-w>.build_phase(phase);
+<a name="13"><q-n>     13  </q-n></a>    <q-w>if</q-w> (!uvm_config_db#(<q-w>virtual</q-w> fulladder_if)::get(<q-w>this</q-w>, <q-l>""</q-l>, <q-l>"fulladder_vif"</q-l>, vif))
+<a name="14"><q-n>     14  </q-n></a>      `uvm_fatal(<q-l>"MON"</q-l>, <q-l>"Could not get vif"</q-l>)
+<a name="15"><q-n>     15  </q-n></a>    mon_analysis_port = <q-w>new</q-w>(<q-l>"mon_analysis_port"</q-l>, <q-w>this</q-w>);
+<a name="16"><q-n>     16  </q-n></a>  <q-w>endfunction</q-w>
+<a name="17"><q-n>     17  </q-n></a>
+<a name="18"><q-n>     18  </q-n></a>  <q-w>virtual</q-w> <q-w>task</q-w> run_phase(uvm_phase phase);
+<a name="19"><q-n>     19  </q-n></a>    <q-w>super</q-w>.run_phase(phase);
+<a name="20"><q-n>     20  </q-n></a>    <q-w>fork</q-w>
+<a name="21"><q-n>     21  </q-n></a>      <q-w>begin</q-w>
+<a name="22"><q-n>     22  </q-n></a>        <q-w>forever</q-w> <q-w>begin</q-w>
+<a name="23"><q-n>     23  </q-n></a>          item m_item  = item::type_id::create(<q-l>"m_item"</q-l>);
+<a name="24"><q-n>     24  </q-n></a>          @(<q-a>negedge</q-w> vif.areset_i);
+<a name="25"><q-n>     25  </q-n></a>          m_item.areset_i = 0;
+<a name="26"><q-n>     26  </q-n></a>          mon_analysis_port.write(m_item);  
+<a name="27"><q-n>     27  </q-n></a>        <q-w>end</q-w>
+<a name="28"><q-n>     28  </q-n></a>      <q-w>end</q-w>
+<a name="29"><q-n>     29  </q-n></a>      <q-w>begin</q-w>
+<a name="30"><q-n>     30  </q-n></a>        <q-w>forever</q-w> <q-w>begin</q-w>
+<a name="31"><q-n>     31  </q-n></a>          item m_item  = item::type_id::create(<q-l>"m_item"</q-l>);
+<a name="32"><q-n>     32  </q-n></a>          @(<q-a>posedge</q-w> vif.clk_i);
+<a name="33"><q-n>     33  </q-n></a>          <q-w>if</q-w> (item_queue.size() &gt; 0) <q-w>begin</q-w>
+<a name="34"><q-n>     34  </q-n></a>            item m_item = item_queue.pop_front();
+<a name="35"><q-n>     35  </q-n></a>            m_item.areset_i = vif.areset_i;
+<a name="36"><q-n>     36  </q-n></a>            m_item.Cout_o = vif.Cout_o;
+<a name="37"><q-n>     37  </q-n></a>            m_item.S_o = vif.S_o;
+<a name="38"><q-n>     38  </q-n></a>            mon_analysis_port.write(m_item);  
+<a name="39"><q-n>     39  </q-n></a>            `uvm_info(<q-l>"MON"</q-l>,$sformatf(<q-l>"Detected input xact\n%s"</q-l>, m_item.convert2string()), UVM_LOW);
+<a name="40"><q-n>     40  </q-n></a>          <q-w>end</q-w>
+<a name="41"><q-n>     41  </q-n></a>        
+<a name="42"><q-n>     42  </q-n></a>          m_item.A_i = vif.A_i;
+<a name="43"><q-n>     43  </q-n></a>          m_item.B_i = vif.B_i;
+<a name="44"><q-n>     44  </q-n></a>          m_item.Cin_i = vif.Cin_i;
+<a name="45"><q-n>     45  </q-n></a>          item_queue.push_back(m_item);
+<a name="46"><q-n>     46  </q-n></a>        <q-w>end</q-w>
+<a name="47"><q-n>     47  </q-n></a>      <q-w>end</q-w>
+<a name="48"><q-n>     48  </q-n></a>    <q-w>join</q-w>
+<a name="49"><q-n>     49  </q-n></a>  <q-w>endtask</q-w>
+<a name="50"><q-n>     50  </q-n></a><q-w>endclass</q-w>
+</pre>
+</tt>
+
+  
+</body>
+</html>
